@@ -1,5 +1,5 @@
 ---
-ID: "c76b11e1-9eb6-4c4f-8b61-cac35556ace7"
+ID: "dddcfc5a-964d-4b68-b4d5-fb95762aeb20"
 Parent: "64c4f646-a3fa-4205-b98e-4de2c609b60f"
 Template: "f68f13a6-3395-426a-b9a1-fa2dc60d94eb"
 Path: "/sitecore/system/Languages/ar-SA"
@@ -13,6 +13,9 @@ SharedFields:
 - ID: "8728d8ff-66d9-40c2-8b34-c4fc1466942e"
   Hint: Encoding
   Value: "utf-8"
+- ID: "892975ac-496f-4ac9-8826-087095c68e1d"
+  Hint: Fallback Language
+  Value: "en"
 - ID: "990596ce-0024-43f3-bf4c-a991bfa69b45"
   Hint: Code page
   Value: "65001"
@@ -26,4 +29,4 @@ Languages:
     Fields:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: "20261020T074708Z"
+      Value: "20260603T122319Z"
