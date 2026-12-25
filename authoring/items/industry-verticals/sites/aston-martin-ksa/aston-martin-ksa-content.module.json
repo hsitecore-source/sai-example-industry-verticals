@@ -1,0 +1,17 @@
+{
+  "$schema": "../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.Aston-Martin-KSA-Content",
+  "references": [
+    "Project.IndustryVerticals"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "aston-martin-ksa-data",
+        "path": "/sitecore/content/industry-verticals/aston-martin-ksa/Data",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

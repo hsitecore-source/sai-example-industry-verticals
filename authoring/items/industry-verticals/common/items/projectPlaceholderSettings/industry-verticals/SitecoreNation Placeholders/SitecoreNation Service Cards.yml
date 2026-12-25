@@ -1,0 +1,21 @@
+---
+ID: "0a52db83-a229-5b6f-af9d-54c95c9ec480"
+Parent: "00f3efe3-d696-52b2-8fb7-3ff79a3e97d5"
+Template: "5c547d4e-7111-4995-95b0-6b561751bf2e"
+Path: "/sitecore/layout/Placeholder Settings/Project/industry-verticals/SitecoreNation Placeholders/SitecoreNation Service Cards"
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: "sn-service-cards-{*}"
+- ID: "e391b526-d0c5-439d-803e-17512eae6222"
+  Hint: Allowed Controls
+  Value: |
+    {19BD1A23-C549-52F0-A3A9-8C30F45FB07D}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

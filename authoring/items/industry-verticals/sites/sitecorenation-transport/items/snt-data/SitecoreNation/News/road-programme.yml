@@ -1,0 +1,57 @@
+---
+ID: "a807679b-5117-5e45-8c47-849f77327555"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/road-programme"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "road-programme"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261201T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{9574DEC4-901D-52C3-B25C-D23148A3BE09}\" alt=\"\" />"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{E87E9869-3007-5970-A97C-94FFD7484E9C}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "National road maintenance programme announced"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "Demo announcement about planned road maintenance."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>The ministry has announced a fictional programme to improve road maintenance. Updates will appear in the news section.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "Road maintenance"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "الإعلان عن البرنامج الوطني لصيانة الطرق"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>أعلنت الوزارة عن برنامج تجريبي لتحسين صيانة الطرق. ستُنشر التحديثات في قسم الأخبار.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "صيانة الطرق"

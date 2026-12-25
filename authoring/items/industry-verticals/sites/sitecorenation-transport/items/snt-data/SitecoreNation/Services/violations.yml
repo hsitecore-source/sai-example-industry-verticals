@@ -1,0 +1,75 @@
+---
+ID: "631a33f2-d2fb-5547-b9ea-0fd529c7d5cb"
+Parent: "42895739-f496-53f5-84a3-4b0055480d91"
+Template: "eee1a68a-9c28-5af5-af9b-8502d24b9b2f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Services/violations"
+SharedFields:
+- ID: "95095476-af8e-546c-90ab-54c7874b370b"
+  Hint: Key
+  Value: "violations"
+- ID: "153e18ef-9102-53fd-bb0e-5c4e0f2d81f6"
+  Hint: PageRef
+  Value: "{C64BE4D6-0289-5BF8-B4B9-CCE3F20E1AC9}"
+- ID: "41bdecbb-6513-5480-bc24-0c6ab658f7df"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "651159f3-efc4-52bb-94b9-b64244cdd4d7"
+  Hint: Audience
+  Value: "public"
+- ID: "f6f89b8b-c981-5ac1-8341-086695779487"
+  Hint: Requirements
+  Value: "{8E6D267E-DD97-5C26-91C9-07FCB578153C}"
+- ID: "d1585ba0-ed79-5838-92ce-f5b906307ad1"
+  Hint: Steps
+  Value: "{DE0A8E6B-3100-5251-A2C5-12679223E779}|{402CBC86-6FEA-58A7-B982-835FED882FC4}|{9DB4923F-0CB9-5C0F-BAB2-8D652F1D6C2C}"
+- ID: "f6fbcff3-0764-5916-b6b4-4be29147d356"
+  Hint: Fee
+  Value: "0"
+- ID: "36959b5a-b099-564e-855f-83cf367cd377"
+  Hint: Duration
+  Value: "0"
+- ID: "bddcad4c-9931-597f-a13e-ab005940644a"
+  Hint: ActionMode
+  Value: "lookup"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a607dfca-ff44-545e-80f7-8097857ebd5e"
+      Hint: Title
+      Value: "Check Transport Violations"
+    - ID: "c99e55fe-0a13-5895-8009-1f2b9f404008"
+      Hint: Summary
+      Value: "Check a fictional violation record using a demo reference."
+    - ID: "97148604-0833-5eee-918b-0858f577543b"
+      Hint: FeeLabel
+      Value: "Free"
+    - ID: "3810b85c-7865-5348-a924-25c416248719"
+      Hint: DurationLabel
+      Value: "Immediate"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a607dfca-ff44-545e-80f7-8097857ebd5e"
+      Hint: Title
+      Value: "الاستعلام عن مخالفات النقل"
+    - ID: "c99e55fe-0a13-5895-8009-1f2b9f404008"
+      Hint: Summary
+      Value: "استعلم عن سجل مخالفة تجريبي باستخدام رقم مرجعي تجريبي."
+    - ID: "97148604-0833-5eee-918b-0858f577543b"
+      Hint: FeeLabel
+      Value: "مجاني"
+    - ID: "3810b85c-7865-5348-a924-25c416248719"
+      Hint: DurationLabel
+      Value: "فوري"

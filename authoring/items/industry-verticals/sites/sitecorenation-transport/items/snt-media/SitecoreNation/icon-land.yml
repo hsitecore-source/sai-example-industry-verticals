@@ -1,0 +1,37 @@
+---
+ID: "b215b985-5364-5133-8e31-16ecc3f31cce"
+Parent: "23ea3812-1d13-5e0e-8b4e-c49bb96969f3"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation/icon-land"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/B215B985536451338E3116ECC3F31CCE.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "eb88831f-6c2b-53cc-b128-97556d11edfc"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNGNEY4RjgiLz4KPHJlY3QgeD0iOCIgeT0iMTQiIHdpZHRoPSIyMiIgaGVpZ2h0PSIxNiIgcng9IjMiIGZpbGw9IiMxMjNCNTYiLz48cGF0aCBkPSJNMzAgMTloNmw0IDV2NkgzMHoiIGZpbGw9IiMwMEE2QTAiLz4KPGNpcmNsZSBjeD0iMTUiIGN5PSIzMyIgcj0iMy41IiBmaWxsPSIjMTIzQjU2IiBzdHJva2U9IiNGNEY4RjgiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM0IiBjeT0iMzMiIHI9IjMuNSIgZmlsbD0iIzEyM0I1NiIgc3Ryb2tlPSIjRjRGOEY4IiBzdHJva2Utd2lkdGg9IjIiLz48L3N2Zz4K
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 396
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

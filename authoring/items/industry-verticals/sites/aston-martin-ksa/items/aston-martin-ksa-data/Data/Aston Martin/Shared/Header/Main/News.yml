@@ -1,0 +1,20 @@
+---
+ID: "43b5ffc5-fe45-51a8-9e3a-671a15fda202"
+Parent: "99932265-932f-513d-ae3a-a965ca39fb3f"
+Template: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Shared/Header/Main/News"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "5c872ef2-b623-59f9-9248-7f103a8a9b00"
+      Hint: Link
+      Value: "<link text=\"News\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/news\" anchor=\"\" target=\"\" />"

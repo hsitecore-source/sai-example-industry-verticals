@@ -1,0 +1,1321 @@
+/*
+ * Mazda components, matching mazda.com.sa (captured 16 Dec 2026, see brand-kit/design-tokens.json).
+ * Everything is scoped under .mazda so Gridwell and Bupa keep their own styling.
+ * MazdaType is proprietary; Jost (Google Fonts) stands in for it in this demo.
+ */
+.mazda {
+  --mazda-ink: #101010;
+  --mazda-charcoal: #2b2b2b;
+  --mazda-grey: #999999;
+  --mazda-silver: #d5d5d5;
+  --mazda-muted: #e7e7e7;
+  --mazda-light: #f5f5f5;
+  --mazda-white: #ffffff;
+  --mazda-error: #910a2d;
+  --mazda-container: 1200px;
+  --mazda-radius: 3px;
+  --mazda-track: 0.2em;
+  --mazda-header-h: 125px;
+
+  color: var(--mazda-ink);
+  font-family: 'Jost', 'MazdaType', system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.mazda :is(h1, h2, h3, h4, h5, h6, p, li, a, button, span, figcaption) {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+/* The site theme colours headings and paragraphs globally; Mazda text follows its section (e.g. white on images) */
+.mazda :is(h1, h2, h3, h4, h5, h6, p) {
+  color: inherit;
+}
+
+.mazda *,
+.mazda *::before,
+.mazda *::after {
+  box-sizing: border-box;
+}
+
+.mazda a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.mazda img {
+  display: block;
+  max-width: 100%;
+}
+
+.mazda .is-empty-hint,
+.mazda-empty .is-empty-hint {
+  display: block;
+  padding: 24px;
+  border: 1px dashed var(--mazda-grey);
+  color: var(--mazda-grey);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* ---------- buttons (primary-dark / primary-light / secondary-dark) ---------- */
+.mazda .mazda-btn {
+  display: inline-block;
+  min-width: 170px;
+  max-width: 300px;
+  padding: 14px 23px;
+  border: 2px solid var(--mazda-ink);
+  border-radius: var(--mazda-radius);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: var(--mazda-track);
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.mazda .mazda-btn--dark {
+  background: var(--mazda-ink);
+  color: var(--mazda-white);
+}
+
+.mazda .mazda-btn--dark:hover {
+  background: var(--mazda-white);
+  color: var(--mazda-ink);
+}
+
+.mazda .mazda-btn--grey {
+  background: var(--mazda-grey);
+  border-color: var(--mazda-grey);
+  color: var(--mazda-ink);
+}
+
+.mazda .mazda-btn--grey:hover {
+  background: var(--mazda-white);
+  border-color: var(--mazda-white);
+}
+
+.mazda .mazda-btn--outline {
+  background: transparent;
+  color: var(--mazda-ink);
+}
+
+.mazda .mazda-btn--outline:hover {
+  background: var(--mazda-ink);
+  color: var(--mazda-white);
+}
+
+/* ---------- header ---------- */
+.mazda-header {
+  position: relative;
+  z-index: 60;
+}
+
+.mazda-header__bar {
+  background: var(--mazda-charcoal);
+  height: var(--mazda-header-h);
+  padding: 0 15px;
+}
+
+.mazda-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  max-width: var(--mazda-container);
+  margin: 0 auto;
+  padding: 0 45px;
+}
+
+.mazda-header__logo-link {
+  display: block;
+  flex: none;
+}
+
+.mazda .mazda-header__logo {
+  width: 68px;
+  height: auto;
+}
+
+.mazda-header__menus {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.mazda-header__upper,
+.mazda-header__lower ul,
+.mazda-header__utility {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-header__upper {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 28px;
+  text-transform: uppercase;
+  color: var(--mazda-grey);
+}
+
+.mazda-header__upper a:hover {
+  color: var(--mazda-white);
+}
+
+.mazda-header__lang {
+  display: flex;
+  gap: 12px;
+}
+
+.mazda-header__lang-current {
+  color: var(--mazda-white);
+}
+
+.mazda .mazda-header__menu-btn {
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--mazda-silver);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-header__menu-btn:hover,
+.mazda .mazda-header__menu-btn.is-open {
+  color: var(--mazda-white);
+  border-bottom-color: var(--mazda-white);
+}
+
+.mazda .mazda-header__burger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  width: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.mazda-header__burger span {
+  display: block;
+  height: 2px;
+  background: var(--mazda-white);
+}
+
+/* mega-menu flyout */
+.mazda-flyout {
+  position: absolute;
+  top: var(--mazda-header-h);
+  left: 0;
+  right: 0;
+  background: var(--mazda-light);
+  border-bottom: 1px solid var(--mazda-silver);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.mazda-flyout__inner {
+  max-width: var(--mazda-container);
+  margin: 0 auto;
+  padding: 40px 60px;
+}
+
+.mazda .mazda-flyout__close {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.mazda-flyout__close::before,
+.mazda-flyout__close::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: var(--mazda-ink);
+  transform: rotate(45deg);
+}
+
+.mazda-flyout__close::after {
+  transform: rotate(-45deg);
+}
+
+.mazda-flyout__grid {
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-flyout__grid--vehicles {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.mazda-flyout__grid--icons {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.mazda-flyout__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.mazda-flyout__media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 120px;
+}
+
+.mazda .mazda-flyout__image {
+  width: auto;
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.mazda-flyout__grid--icons .mazda-flyout__image {
+  max-height: 90px;
+}
+
+.mazda-flyout__label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda-flyout__subtitle {
+  color: var(--mazda-grey);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda-flyout__card:hover .mazda-flyout__label {
+  text-decoration: underline;
+}
+
+.mazda-flyout__columns {
+  display: flex;
+  gap: 60px;
+}
+
+.mazda-flyout__column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mazda .mazda-flyout__title {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda .mazda-flyout__description {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.mazda .mazda-flyout__link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.mazda .mazda-flyout__link:hover {
+  text-decoration: underline;
+}
+
+/* mobile menu */
+.mazda-mobile {
+  position: absolute;
+  top: var(--mazda-header-h);
+  left: 0;
+  right: 0;
+  max-height: calc(100vh - var(--mazda-header-h));
+  overflow-y: auto;
+  background: var(--mazda-charcoal);
+  color: var(--mazda-silver);
+  padding: 8px 24px 24px;
+}
+
+.mazda-mobile__group {
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.mazda-mobile__group summary {
+  padding: 16px 0;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.mazda-mobile ul {
+  margin: 0;
+  padding: 0 0 12px;
+  list-style: none;
+}
+
+.mazda-mobile li a {
+  display: block;
+  padding: 8px 0;
+  font-size: 0.875rem;
+}
+
+.mazda-mobile__utility {
+  padding-top: 12px !important;
+  color: var(--mazda-grey);
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+/* ---------- hero ---------- */
+.mazda-hero {
+  position: relative;
+  min-height: 643px;
+  overflow: hidden;
+  color: var(--mazda-white);
+}
+
+.mazda-hero__media {
+  position: absolute;
+  inset: 0;
+}
+
+.mazda .mazda-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mazda .mazda-hero__image--mobile {
+  display: none;
+}
+
+.mazda-hero__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 643px;
+  padding: 60px 20px 40px;
+  text-align: center;
+}
+
+.mazda .mazda-hero__pre-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.54;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-hero__title {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.18;
+  text-transform: uppercase;
+}
+
+/* ---------- vehicle tiles ---------- */
+.mazda-tiles {
+  padding: 0;
+}
+
+.mazda-band--light,
+.mazda-tiles.mazda-band--light {
+  background: var(--mazda-light);
+}
+
+.mazda-tiles__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.mazda-tile__link {
+  display: block;
+  height: 100%;
+}
+
+.mazda-tile__media {
+  display: block;
+  overflow: hidden;
+}
+
+.mazda .mazda-tile__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 420;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.mazda-tile__link:hover .mazda-tile__image {
+  transform: scale(1.04);
+}
+
+.mazda-tile__content {
+  display: block;
+  padding: 24px 16px 36px;
+  text-align: center;
+}
+
+.mazda .mazda-tile__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.54;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-tile__copy {
+  margin: 4px 0 0;
+  font-size: 0.875rem;
+}
+
+/* ---------- 60/40 split ---------- */
+.mazda-split {
+  position: relative;
+  display: flex;
+  background: var(--mazda-muted);
+  overflow: hidden;
+}
+
+.mazda-split--side {
+  min-height: 411px;
+}
+
+.mazda-split--side .mazda-split__media {
+  flex: 0 0 60%;
+  order: 2;
+}
+
+.mazda-split--side.mazda-split--image-left .mazda-split__media {
+  order: 0;
+}
+
+.mazda-split--side .mazda-split__content {
+  flex: 0 0 40%;
+  order: 1;
+}
+
+.mazda .mazda-split--side .mazda-split__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mazda-split--background {
+  min-height: 726px;
+  align-items: center;
+}
+
+.mazda-split--background .mazda-split__media {
+  position: absolute;
+  inset: 0;
+}
+
+.mazda .mazda-split--background .mazda-split__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mazda-split--background .mazda-split__content {
+  position: relative;
+  width: 40%;
+  margin-inline-start: max(5%, calc((100% - var(--mazda-container)) / 2));
+}
+
+.mazda-split--background.mazda-split--image-left .mazda-split__content {
+  margin-inline-start: auto;
+  margin-inline-end: max(5%, calc((100% - var(--mazda-container)) / 2));
+}
+
+.mazda-split__content {
+  display: flex;
+  align-items: center;
+}
+
+.mazda-split__content-inner {
+  padding: 60px 45px;
+}
+
+.mazda .mazda-split__pre-title {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda .mazda-split__title {
+  margin: 0 0 20px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-split__copy,
+.mazda .mazda-split__copy p {
+  margin: 0 0 30px;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.75;
+}
+
+.mazda-split--light {
+  color: var(--mazda-white);
+}
+
+.mazda-split--light.mazda-split--background .mazda-split__content-inner,
+.mazda-banner__inner {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- owners tools ---------- */
+.mazda-tools {
+  background: var(--mazda-muted);
+  padding: 60px 20px 70px;
+}
+
+.mazda-tools__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.mazda .mazda-tools__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.75;
+  text-transform: uppercase;
+}
+
+.mazda-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: var(--mazda-container);
+  margin: 0 auto;
+}
+
+.mazda-tool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.mazda-tool__icon {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 120px;
+  margin-bottom: 12px;
+}
+
+.mazda .mazda-tool__icon img {
+  width: auto;
+  max-height: 110px;
+}
+
+.mazda .mazda-tool__title {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 2.8;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-tool__copy {
+  flex: 1;
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.mazda .mazda-tool__cta {
+  padding: 10px 0;
+  color: var(--mazda-grey);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 25px;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-tool__cta:hover {
+  color: var(--mazda-ink);
+}
+
+/* ---------- spacer ---------- */
+.mazda-spacer {
+  position: relative;
+  height: 80px;
+  background: var(--mazda-light);
+}
+
+.mazda-spacer--muted {
+  background: var(--mazda-muted);
+}
+
+.mazda-spacer__hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mazda-grey);
+  font-size: 0.75rem;
+}
+
+/* ---------- model sub-navigation ---------- */
+.mazda-model-nav {
+  position: sticky;
+  top: var(--mazda-header-h);
+  z-index: 40;
+  background: var(--mazda-white);
+  border-bottom: 1px solid var(--mazda-silver);
+}
+
+.mazda-model-nav__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--mazda-container);
+  min-height: 65px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.mazda-model-nav__links {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda .mazda-model-nav__link {
+  display: block;
+  padding: 0 12px;
+  border-inline-start: 1px solid var(--mazda-silver);
+  color: var(--mazda-grey);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.mazda-model-nav__links li:first-child .mazda-model-nav__link {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.mazda .mazda-model-nav__link.is-active,
+.mazda .mazda-model-nav__link:hover {
+  color: var(--mazda-ink);
+}
+
+.mazda-model-nav__mobile {
+  display: none;
+}
+
+/* ---------- gallery ---------- */
+.mazda-gallery {
+  background: var(--mazda-light);
+  padding: 40px 10px 10px;
+}
+
+.mazda-gallery__header {
+  text-align: center;
+}
+
+.mazda .mazda-gallery__title {
+  margin: 0 0 24px;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.mazda-gallery__tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--mazda-silver);
+}
+
+.mazda .mazda-gallery__tab {
+  margin-bottom: -1px;
+  padding: 10px 52px;
+  border-bottom: 3px solid var(--mazda-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.mazda .mazda-gallery__item {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.mazda .mazda-gallery__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1840 / 1080;
+  object-fit: cover;
+}
+
+.mazda-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(0, 0, 0, 0.92);
+  color: var(--mazda-white);
+}
+
+.mazda-lightbox__figure {
+  max-width: min(1024px, 86vw);
+  margin: 0;
+  text-align: center;
+}
+
+.mazda .mazda-lightbox__image {
+  width: 100%;
+  height: auto;
+}
+
+.mazda-lightbox__figure figcaption {
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+}
+
+.mazda .mazda-lightbox__close,
+.mazda .mazda-lightbox__nav {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--mazda-white);
+}
+
+.mazda .mazda-lightbox__close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 28px;
+  height: 28px;
+}
+
+.mazda-lightbox__close::before,
+.mazda-lightbox__close::after {
+  content: '';
+  position: absolute;
+  top: 13px;
+  left: 0;
+  width: 28px;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.mazda-lightbox__close::after {
+  transform: rotate(-45deg);
+}
+
+.mazda .mazda-lightbox__nav {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+
+.mazda-lightbox__nav::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: auto;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.mazda-lightbox__nav--prev::before {
+  transform: rotate(-135deg);
+}
+
+/* ---------- full-width banner ---------- */
+.mazda-banner {
+  position: relative;
+  min-height: 307px;
+  overflow: hidden;
+  background: var(--mazda-charcoal);
+  color: var(--mazda-white);
+}
+
+.mazda-banner__media {
+  position: absolute;
+  inset: 0;
+}
+
+.mazda .mazda-banner__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mazda-banner__inner {
+  position: relative;
+  max-width: var(--mazda-container);
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.mazda .mazda-banner__pre-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+
+.mazda .mazda-banner__title {
+  margin: 0;
+  padding: 20px 0;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-banner__copy {
+  margin: 0 0 30px;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.mazda-banner__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* ---------- footer ---------- */
+.mazda-footer {
+  background: var(--mazda-charcoal);
+  color: var(--mazda-light);
+  padding: 10px;
+}
+
+.mazda-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  max-width: var(--mazda-container);
+  margin: 0 auto;
+  padding: 40px 20px 30px;
+  text-align: center;
+}
+
+.mazda-footer__social {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda .mazda-footer__social-icon {
+  width: auto;
+  height: 20px;
+  opacity: 0.9;
+}
+
+.mazda-footer__social a:hover .mazda-footer__social-icon {
+  opacity: 1;
+  filter: brightness(1.6);
+}
+
+.mazda-footer__apps {
+  display: flex;
+  gap: 10px;
+}
+
+.mazda .mazda-footer__badge {
+  width: 150px;
+  height: auto;
+}
+
+.mazda-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-footer__nav a,
+.mazda .mazda-footer__copyright {
+  color: var(--mazda-grey);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  line-height: 25px;
+  text-transform: uppercase;
+}
+
+.mazda-footer__nav a:hover {
+  color: var(--mazda-white);
+}
+
+.mazda .mazda-footer__copyright {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.mazda .mazda-footer__disclaimer {
+  max-width: 760px;
+  margin: 0;
+  color: var(--mazda-grey);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.mazda .mazda-footer__distributor {
+  width: 220px;
+  height: auto;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+/* ---------- responsive (source breakpoints 960 / 768) ---------- */
+@media (max-width: 959px) {
+  .mazda {
+    --mazda-header-h: 80px;
+  }
+
+  .mazda-header__inner {
+    padding: 0 10px;
+  }
+
+  .mazda .mazda-header__logo {
+    width: 48px;
+  }
+
+  .mazda-header__menus {
+    display: none;
+  }
+
+  .mazda .mazda-header__burger {
+    display: flex;
+  }
+
+  .mazda-flyout {
+    display: none;
+  }
+
+  .mazda-tools__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .mazda-split--background .mazda-split__content {
+    width: 60%;
+  }
+}
+
+@media (max-width: 767px) {
+  .mazda-hero,
+  .mazda-hero__inner {
+    min-height: 560px;
+  }
+
+  .mazda .mazda-hero__image--desktop {
+    display: none;
+  }
+
+  .mazda .mazda-hero__image--mobile {
+    display: block;
+  }
+
+  .mazda .mazda-hero__title {
+    font-size: 1.75rem;
+  }
+
+  .mazda-tiles__grid,
+  .mazda-gallery__grid,
+  .mazda-tools__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mazda-split,
+  .mazda-split--background {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .mazda-split--side .mazda-split__media,
+  .mazda-split--side .mazda-split__content {
+    flex-basis: auto;
+    order: 0;
+  }
+
+  .mazda-split--background .mazda-split__media {
+    position: relative;
+  }
+
+  .mazda-split--background .mazda-split__content {
+    width: 100%;
+    margin: 0;
+  }
+
+  .mazda-split--light {
+    color: var(--mazda-ink);
+  }
+
+  .mazda-model-nav__mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    padding: 0 20px;
+  }
+
+  .mazda-model-nav__mobile-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: var(--mazda-track);
+    text-transform: uppercase;
+  }
+
+  .mazda .mazda-model-nav__toggle {
+    width: 16px;
+    height: 16px;
+    border: 0;
+    border-right: 2px solid var(--mazda-ink);
+    border-bottom: 2px solid var(--mazda-ink);
+    background: none;
+    transform: rotate(45deg);
+    cursor: pointer;
+  }
+
+  .mazda .mazda-model-nav__toggle.is-open {
+    transform: rotate(-135deg);
+  }
+
+  .mazda-model-nav__container {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 12px 20px 20px;
+  }
+
+  .mazda-model-nav__container.is-open {
+    display: flex;
+  }
+
+  .mazda-model-nav__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .mazda .mazda-model-nav__link {
+    padding: 0;
+    border: 0;
+  }
+}
+
+/* ---------- Feature cards (image + title + teaser, 50/50 lightbox) ---------- */
+.mazda.mazda-feature-cards {
+  padding: 30px 12px 0;
+}
+.mazda .mazda-feature-cards__title {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+.mazda .mazda-feature-cards__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.mazda .mazda-feature-card {
+  text-align: center;
+}
+.mazda .mazda-feature-card__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.mazda .mazda-feature-card__media {
+  aspect-ratio: 439 / 320;
+  overflow: hidden;
+}
+.mazda .mazda-feature-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.mazda .mazda-feature-card__trigger:hover .mazda-feature-card__image {
+  transform: scale(1.04);
+}
+.mazda .mazda-feature-card__title {
+  margin: 30px 20px 15px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+.mazda .mazda-feature-card__teaser {
+  margin: 0 30px 40px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.mazda .mazda-feature-card__modal-fields {
+  margin: 0 20px 30px;
+  padding: 10px;
+  border: 1px dashed var(--mazda-grey);
+  font-size: 0.8125rem;
+  text-align: start;
+}
+.mazda-lightbox--split {
+  padding: 40px;
+}
+.mazda-split-modal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(1100px, 92vw);
+  max-height: 86vh;
+  background: var(--mazda-white);
+  color: var(--mazda-ink);
+}
+.mazda .mazda-split-modal__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mazda-split-modal__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 45px;
+  overflow: auto;
+}
+.mazda .mazda-split-modal__title {
+  margin: 0 0 20px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--mazda-track);
+  text-transform: uppercase;
+}
+.mazda .mazda-split-modal__copy {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+@media (max-width: 767px) {
+  .mazda .mazda-feature-cards__grid,
+  .mazda-split-modal {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Button band ---------- */
+.mazda.mazda-button-band {
+  display: flex;
+  justify-content: center;
+  padding: 45px 20px;
+  background: var(--mazda-white);
+}
+.mazda.mazda-button-band--muted {
+  background: var(--mazda-light);
+}

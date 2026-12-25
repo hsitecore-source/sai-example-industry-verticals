@@ -1,0 +1,13 @@
+---
+ID: "07b0ef5b-b57a-52f6-9b53-199b74e588d2"
+Parent: "4b22f29f-246a-5e9a-82bb-7392db26f3e0"
+Template: "4b40719b-117e-5810-b104-bd7fcf315983"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Aston Martin/Aston Martin Footer/$name"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

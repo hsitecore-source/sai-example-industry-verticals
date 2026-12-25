@@ -1,0 +1,12 @@
+---
+ID: "3810b85c-7865-5348-a924-25c416248719"
+Parent: "9df0fb19-aecb-53a0-8ddf-fad7728b5438"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Service/Data/DurationLabel"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1200"

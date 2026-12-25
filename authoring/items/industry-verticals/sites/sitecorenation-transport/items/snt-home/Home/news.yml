@@ -1,0 +1,72 @@
+---
+ID: "9babfc3c-0ff9-5e2c-baab-b0576fa478af"
+Parent: "bf05666a-9750-5115-9198-55858fa7814f"
+Template: "8eec92a9-4e95-57a6-a345-6b3902ef721d"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/news"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{E1080419-C1DF-5FE9-90EC-E8DE7263E70D}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B7D74370A-3A0C-40EB-9575-A4EF53F1F18A%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{35F40A39-E809-5E15-A8D9-49615A28DC2A}\" ds=\"{566D18F6-A0BC-57E1-BED1-1EDB196D53B0}\" id=\"{F7DC7E84-B06F-528D-B034-C6F31ECE63A2}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BF6561027-0909-487B-9D98-EFEF55324A83%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/news"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{2D77848D-9211-57E5-8E9C-A031B0969490}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "News"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "News listing"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Read the latest ministry announcements."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "News"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Read the latest ministry announcements."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: " "
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "الأخبار"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الأخبار"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "اقرأ أحدث إعلانات الوزارة."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "الأخبار"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "اقرأ أحدث إعلانات الوزارة."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: " "

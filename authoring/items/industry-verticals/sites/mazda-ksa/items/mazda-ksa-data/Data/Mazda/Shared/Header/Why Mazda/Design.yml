@@ -1,0 +1,23 @@
+---
+ID: "d7f3ca18-c1e7-5d51-a91c-9e80bb6fc944"
+Parent: "6d666122-889a-52b4-9c21-3a800964eac9"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/Why Mazda/Design"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Design\" linktype=\"external\" url=\"https://mazda.com.sa/why-mazda-design/\" anchor=\"\" target=\"\" />"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "WHY MAZDA"

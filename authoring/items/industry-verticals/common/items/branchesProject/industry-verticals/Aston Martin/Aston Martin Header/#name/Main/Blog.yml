@@ -1,0 +1,20 @@
+---
+ID: "6e58b89b-c6e8-5fd9-a514-2fda94279d43"
+Parent: "805d3328-a7b7-5174-b014-0f572cc31466"
+Template: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Aston Martin/Aston Martin Header/$name/Main/Blog"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "5c872ef2-b623-59f9-9248-7f103a8a9b00"
+      Hint: Link
+      Value: "<link text=\"Blog\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/blogs\" anchor=\"\" target=\"\" />"

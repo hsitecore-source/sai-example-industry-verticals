@@ -1,0 +1,21 @@
+---
+ID: "f90b32f8-b083-5524-a12c-de4c406075af"
+Parent: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Template: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Feature Cards/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {D365C782-A9EE-55C6-87D3-930A5C75C0A8}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "Exterior"

@@ -1,0 +1,18 @@
+---
+ID: "61153b8d-e508-52ce-b033-2aea2537e0de"
+Parent: "c37eb3f5-6d44-5d9c-bfda-332c443de788"
+Template: "c37eb3f5-6d44-5d9c-bfda-332c443de788"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Model Nav/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {F60BAE5D-4BA6-51A2-9F1E-95BBCBC6DBD8}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

@@ -1,0 +1,32 @@
+---
+ID: "f49ce705-90df-54da-b21e-ab2721f2ffdc"
+Parent: "e77f59b1-7d01-51a2-a9f3-275b82a2a403"
+Template: "6d1cd897-1936-4a3a-a511-289a94c2a7b1"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Dictionary/form/form errorSummary"
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: "form.errorSummary"
+Languages:
+- Language: "en"
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "Please correct the following"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "يرجى تصحيح ما يلي"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

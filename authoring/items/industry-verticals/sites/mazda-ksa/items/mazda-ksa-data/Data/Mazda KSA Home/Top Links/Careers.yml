@@ -1,0 +1,20 @@
+---
+ID: "2cb6a5d1-5c82-5287-82f0-87e86375512e"
+Parent: "c14ccf16-e89c-5aa6-8c37-0306b0955dd6"
+Template: "75696fad-9b8c-5c89-a2cd-1184c20e883a"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda KSA Home/Top Links/Careers"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"Careers\" linktype=\"external\" url=\"https://careers.bupa.com.sa/\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"وظائف\" linktype=\"external\" url=\"https://careers.bupa.com.sa/\" anchor=\"\" target=\"_blank\" />"

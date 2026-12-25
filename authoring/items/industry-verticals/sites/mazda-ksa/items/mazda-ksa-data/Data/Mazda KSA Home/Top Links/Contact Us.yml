@@ -1,0 +1,20 @@
+---
+ID: "e8524d82-8a00-5f60-83b7-cb75ad50d7cb"
+Parent: "c14ccf16-e89c-5aa6-8c37-0306b0955dd6"
+Template: "75696fad-9b8c-5c89-a2cd-1184c20e883a"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda KSA Home/Top Links/Contact Us"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"Contact Us\" linktype=\"external\" url=\"https://www.bupa.com.sa/en/contactus\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"اتصل بنا\" linktype=\"external\" url=\"https://www.bupa.com.sa/ar/contactus\" anchor=\"\" target=\"_blank\" />"

@@ -1,0 +1,24 @@
+---
+ID: "5da14d3a-3046-53d9-bf97-d08ee4b8b682"
+Parent: "6d5e27fc-bbae-5006-a220-39f47e70ad53"
+Template: "6d5e27fc-bbae-5006-a220-39f47e70ad53"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Model Nav/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {B4E3C7FF-DC9F-5C9C-B308-4BC5D9D01A69}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "2f342f72-ca2a-5436-b305-9909d6373a45"
+      Hint: ModelLink
+      Value: "<link text=\"Mazda3 Hatchback\" linktype=\"external\" url=\"/mazda3-hatchback\" anchor=\"\" target=\"\" />"
+    - ID: "c7e54214-e91a-5da8-9dfe-dd609f68e6b5"
+      Hint: CtaLink
+      Value: "<link text=\"Digital Brochure\" linktype=\"external\" url=\"https://www.hha.com.sa/web/brochure/Mazda3_Brochure.pdf\" anchor=\"\" target=\"_blank\" />"

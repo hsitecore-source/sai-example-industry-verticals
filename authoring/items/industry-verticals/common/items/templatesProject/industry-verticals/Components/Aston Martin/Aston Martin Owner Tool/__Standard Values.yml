@@ -1,0 +1,13 @@
+---
+ID: "18c5f4fd-2a7d-5b0c-a977-8e9727abae8a"
+Parent: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Template: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Owner Tool/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

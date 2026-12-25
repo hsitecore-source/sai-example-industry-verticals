@@ -1,0 +1,15 @@
+---
+ID: "7ff1183f-2a9e-5e61-8afb-003593568e89"
+Parent: "ed467f90-39cd-586b-a594-bc5293557188"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Split/Data/ImageLeft"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Checkbox"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1

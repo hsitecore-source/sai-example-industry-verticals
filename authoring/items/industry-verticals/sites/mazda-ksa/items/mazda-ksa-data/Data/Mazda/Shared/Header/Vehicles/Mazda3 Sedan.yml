@@ -1,0 +1,23 @@
+---
+ID: "5cb6c8b1-67e6-5e5f-8ae7-00559667f852"
+Parent: "b24c997c-1dfa-5dd3-9745-408abd9e2e60"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/Vehicles/Mazda3 Sedan"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "d0268dda-87c7-524b-a41e-399a239b117c"
+  Hint: Image
+  Value: "<image mediaid=\"{C2F70C59-990A-43FD-B8C5-C6E74AF2193C}\" alt=\"Mazda3 Sedan\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda3 Sedan\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda3/\" anchor=\"\" target=\"\" />"

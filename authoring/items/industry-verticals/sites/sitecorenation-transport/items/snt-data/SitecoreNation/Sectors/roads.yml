@@ -1,0 +1,60 @@
+---
+ID: "b3f67737-d113-57da-9c9b-b12ad904e771"
+Parent: "fa570caf-8685-561f-a896-64bb8fa3a00f"
+Template: "f3d64e8a-be6e-5dcf-8831-6f4b7e4c159e"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Sectors/roads"
+SharedFields:
+- ID: "b69b1dce-7b19-51f7-a88c-ed238316f31f"
+  Hint: Key
+  Value: "roads"
+- ID: "cfc22cec-96d8-5ac9-88da-7a3443ea7df6"
+  Hint: Icon
+  Value: "<image mediaid=\"{4AC54D72-7D49-5FF9-B6B4-53CC56424FF0}\" alt=\"\" />"
+- ID: "3d2cd1c4-8c67-5f53-a5ab-ff094e9136b0"
+  Hint: Image
+  Value: "<image mediaid=\"{0C27A2A3-7A9D-5528-A0AB-45905E9E5868}\" alt=\"\" />"
+- ID: "2c0265d1-c9df-5be2-bfa3-889d0642f7ef"
+  Hint: ServicesLink
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"sector=roads\" anchor=\"\" id=\"{E63F4081-15E3-56B8-AC24-3DC5DD41A69D}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "Roads"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "Road works and infrastructure guidance."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>Road works and infrastructure guidance.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "Highway curving through a rocky valley"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "الطرق"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "إرشادات أعمال الطرق والبنية التحتية."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>إرشادات أعمال الطرق والبنية التحتية.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "طريق سريع ينعطف عبر وادٍ صخري"

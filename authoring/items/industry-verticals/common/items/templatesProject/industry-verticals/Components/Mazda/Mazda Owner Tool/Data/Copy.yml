@@ -1,0 +1,12 @@
+---
+ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+Parent: "fb8b32f7-317b-5b97-9bd7-ab49913bd3b9"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Owner Tool/Data/Copy"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"

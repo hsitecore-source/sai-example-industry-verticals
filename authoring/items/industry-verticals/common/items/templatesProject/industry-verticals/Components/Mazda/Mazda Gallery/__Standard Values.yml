@@ -1,0 +1,24 @@
+---
+ID: "4d9b191b-ea4f-5c4b-8e13-39ad2364c405"
+Parent: "378726d7-33f4-511b-aaf1-4bf671e229af"
+Template: "378726d7-33f4-511b-aaf1-4bf671e229af"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Gallery/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {3A960BAA-E952-5473-950F-CA642C2B3DDD}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "3ecea062-20fe-56b8-ad41-d801c30d4510"
+      Hint: Title
+      Value: "Exterior Colours"
+    - ID: "7ad243e9-546e-5bd0-aa50-431e388c3972"
+      Hint: TabLabel
+      Value: "Exterior Colours"

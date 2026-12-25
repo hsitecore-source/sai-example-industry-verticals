@@ -1,0 +1,72 @@
+---
+ID: "91dabf75-3ba1-5869-8e4e-e0fdf5adec84"
+Parent: "bf05666a-9750-5115-9198-55858fa7814f"
+Template: "8c5959b5-7908-55bf-955f-fc28fa38a658"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/sectors"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{BF6CE5C9-063B-5824-B539-F64F619023C8}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B7D74370A-3A0C-40EB-9575-A4EF53F1F18A%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{AA7A7822-43F7-5311-83DA-F08397E2E08F}\" ds=\"{FA570CAF-8685-561F-A896-64BB8FA3A00F}\" id=\"{5BFB3BAC-16C8-5979-A906-AF608F58F1D6}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B2729B349-ECED-4CA4-8E28-3B756DE822F7%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/sectors"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{2D77848D-9211-57E5-8E9C-A031B0969490}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "Sectors"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Sector overview"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Explore the ministry's transport sectors."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "Sectors"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Explore the ministry's transport sectors."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: " "
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "القطاعات"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "قطاعات النقل"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "استكشف قطاعات النقل التابعة للوزارة."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "القطاعات"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "استكشف قطاعات النقل التابعة للوزارة."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: " "

@@ -1,0 +1,12 @@
+---
+ID: "0a506002-9024-58e1-8752-d04f6b41524e"
+Parent: "de2797f9-103d-56cc-89c7-d420b5e3a7e7"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Button Band/Data/Link"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "General Link"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

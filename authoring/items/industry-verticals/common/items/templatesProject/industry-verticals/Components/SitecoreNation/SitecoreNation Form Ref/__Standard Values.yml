@@ -1,0 +1,13 @@
+---
+ID: "1e4226cc-130c-5a44-8168-ae0d66bd2efc"
+Parent: "1317bd04-b5b7-5539-be2a-3b56ba502015"
+Template: "1317bd04-b5b7-5539-be2a-3b56ba502015"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Form Ref/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

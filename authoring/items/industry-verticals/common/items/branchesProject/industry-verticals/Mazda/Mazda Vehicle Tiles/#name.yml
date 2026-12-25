@@ -1,0 +1,13 @@
+---
+ID: "a4114c59-471f-51aa-8b96-745f060dff78"
+Parent: "6f1b98d0-2d2a-570e-ab2f-5715b78294db"
+Template: "dab4372b-3e94-52bd-b8ae-44435d35cb3d"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Vehicle Tiles/$name"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

@@ -1,0 +1,17 @@
+---
+ID: "3ccdcc37-02db-5222-b3b6-e1245b83afc5"
+Parent: "7a437f65-da38-58b1-b1ca-441cfe4c046d"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Presentation/Page Designs/Mazda"
+SharedFields:
+- ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
+  Hint: PartialDesigns
+  Value: "98851f53-28ff-588c-aca1-fa5dbfa180ea|ff69dcf4-7915-5bfc-b10a-813eae9fc319"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

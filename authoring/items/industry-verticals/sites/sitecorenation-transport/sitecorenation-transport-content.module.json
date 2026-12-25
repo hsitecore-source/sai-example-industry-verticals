@@ -1,0 +1,35 @@
+{
+  "$schema": "../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.SitecoreNation-Transport-Content",
+  "references": [
+    "Project.IndustryVerticals"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "snt-media",
+        "path": "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "snt-dictionary",
+        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Dictionary",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "snt-data",
+        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "snt-home",
+        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Home",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

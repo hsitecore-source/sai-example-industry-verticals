@@ -1,0 +1,12 @@
+---
+ID: "5ec8a377-236a-5557-bc52-72ef9a79680d"
+Parent: "7a6bb4d7-974e-5d19-b8f9-e4bd1603884b"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Header/Data/LanguageLink"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "General Link"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"

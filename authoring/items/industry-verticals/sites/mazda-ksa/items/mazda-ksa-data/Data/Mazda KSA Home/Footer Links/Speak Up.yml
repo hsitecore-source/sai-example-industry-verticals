@@ -1,0 +1,20 @@
+---
+ID: "3a263af4-3a46-532c-8ce9-9ff05551c314"
+Parent: "7a1c441b-7db0-59d2-b74f-ebbd35a49e18"
+Template: "75696fad-9b8c-5c89-a2cd-1184c20e883a"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda KSA Home/Footer Links/Speak Up"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"Speak Up\" linktype=\"external\" url=\"https://www.bupa.com.sa/en/Sustainability/governance?tab=speakup\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"وصل صوتك\" linktype=\"external\" url=\"https://www.bupa.com.sa/ar/Sustainability/governance?tab=speakup\" anchor=\"\" target=\"_blank\" />"

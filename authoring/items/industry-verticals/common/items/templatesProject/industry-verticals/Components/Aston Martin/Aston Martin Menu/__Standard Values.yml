@@ -1,0 +1,18 @@
+---
+ID: "e6240c7e-4748-5437-bd6b-482962f6d149"
+Parent: "0a604264-8831-5b82-a795-e7b50f16e263"
+Template: "0a604264-8831-5b82-a795-e7b50f16e263"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Menu/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {DC645A93-CFA0-5F51-8276-38AECEB61FCA}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

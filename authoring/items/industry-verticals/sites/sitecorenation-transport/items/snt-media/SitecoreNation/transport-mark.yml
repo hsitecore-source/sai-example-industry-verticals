@@ -1,0 +1,43 @@
+---
+ID: "45206112-9083-555a-9e41-8d960776cf64"
+Parent: "23ea3812-1d13-5e0e-8b4e-c49bb96969f3"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation/transport-mark"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/452061129083555A9E418D960776CF64.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "e4d9b361-990f-5c5e-92f8-a32b913b60c8"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTAgODAiPgo8cGF0aCBmaWxsPSIjMTIzQjU2IiBkPSJNMTIgNTFDMTggMjUgNjAgMTQgOTYgMTFDNTcgMjAgMjggMzUgMTIgNTFaIi8+CjxwYXRoIGZpbGw9IiMwMEE2QTAiIGQ9Ik0wIDc4QzQgNDggNDkgMjMgOTYgMTJDNTYgMjkgMjQgNTEgMjkgNzhaIi8+CjxwYXRoIGZpbGw9IiMxMjNCNTYiIGQ9Ik0zNyA3OEMyOSA1NSA2NyAyNiA5OCAxMkM3MiAzNCA1MSA1NCA2OSA3OFoiLz4KPHBhdGggZmlsbD0iIzAwQTZBMCIgZD0iTTc0IDEwTDExMCAwTDEwMyAxNkw5OSAxMFoiLz4KPC9zdmc+Cg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 334
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Ministry of Transport"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "وزارة النقل"

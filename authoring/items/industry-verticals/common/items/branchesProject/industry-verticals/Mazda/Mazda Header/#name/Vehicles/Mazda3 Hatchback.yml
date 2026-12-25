@@ -1,0 +1,23 @@
+---
+ID: "6a11d216-315d-50ad-9ac6-40f91fe2771b"
+Parent: "5adaeb48-fe52-588b-b600-d70fd2a2367d"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Header/$name/Vehicles/Mazda3 Hatchback"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "d0268dda-87c7-524b-a41e-399a239b117c"
+  Hint: Image
+  Value: "<image mediaid=\"{2B220CD0-4AF4-4EF8-B0CD-D22FFA341916}\" alt=\"Mazda3 Hatchback\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda3 Hatchback\" linktype=\"external\" url=\"/mazda3-hatchback\" anchor=\"\" target=\"\" />"

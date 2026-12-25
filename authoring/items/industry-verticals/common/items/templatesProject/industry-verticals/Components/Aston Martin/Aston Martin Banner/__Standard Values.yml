@@ -1,0 +1,19 @@
+---
+ID: "3130fceb-6826-5af4-a2a7-1f0b63c74055"
+Parent: "630985bc-2a55-5f47-8222-342313b94a69"
+Template: "630985bc-2a55-5f47-8222-342313b94a69"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Banner/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "54894994-9bfb-57bf-89ff-e482d13c9f48"
+      Hint: PreTitle
+      Value: "Aston Martin"
+    - ID: "70af09ba-95c7-5d52-8f2c-3f02f0ecdea7"
+      Hint: Title
+      Value: "We have an unstoppable quest for profound gratification. A desire to capture the pure human emotion of the driving experience."

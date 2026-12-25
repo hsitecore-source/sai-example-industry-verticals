@@ -1,0 +1,1146 @@
+/* Mazda KSA components, matching bupa.com.sa. Logical properties keep RTL and LTR in step. */
+.mazda-ksa {
+  /* Brand palette sampled from bupa.com.sa */
+  --mazda-ksa-blue: #0079c8;
+  --mazda-ksa-blue-hover: #0068ad;
+  --mazda-ksa-blue-deep: #00508f;
+  --mazda-ksa-navy: #0d1846;
+  --mazda-ksa-navy-soft: rgba(13, 24, 70, 0.6);
+  --mazda-ksa-sky: #ddedf8;
+  --mazda-ksa-sky-soft: #f1f7fc;
+  --mazda-ksa-surface: #f3f5f8;
+  --mazda-ksa-ink: #333333;
+  --mazda-ksa-muted: #5f6577;
+  --mazda-ksa-line: #e2e6ee;
+  --mazda-ksa-pink: #d02670;
+  --mazda-ksa-white: #ffffff;
+  --mazda-ksa-radius: 12px;
+  --mazda-ksa-shadow: 0 8px 24px rgba(13, 24, 70, 0.08);
+
+  color: var(--mazda-ksa-ink);
+  font-family: 'Montserrat', 'Cairo', system-ui, sans-serif;
+  line-height: 1.55;
+}
+
+/* bupa.com.sa uses GE SS Two for Arabic; Cairo is the closest freely available match */
+[dir='rtl'] .mazda-ksa,
+.mazda-ksa:lang(ar) {
+  font-family: 'Cairo', 'Montserrat', system-ui, sans-serif;
+}
+
+/* Sites style headings, paragraphs and lists globally; Bupa content keeps its own font and weights */
+.mazda-ksa :is(h1, h2, h3, h4, h5, h6, p, li, a, button, small, strong) {
+  font-family: inherit;
+}
+
+.mazda-ksa :is(p, li) {
+  font-weight: inherit;
+}
+
+.mazda-ksa *,
+.mazda-ksa *::before,
+.mazda-ksa *::after {
+  box-sizing: border-box;
+}
+
+/* :where keeps this reset at class-level specificity so component margins below win */
+.mazda-ksa :where(h1, h2, h3, p) {
+  margin: 0;
+}
+
+.mazda-ksa a {
+  text-decoration: none;
+}
+
+.mazda-ksa-wrap {
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: clamp(16px, 4vw, 48px);
+}
+
+[dir='rtl'] .mazda-ksa-flip-rtl {
+  transform: scaleX(-1);
+}
+
+.mazda-ksa .is-empty-hint {
+  display: block;
+  padding: 24px;
+  color: var(--mazda-ksa-muted);
+  text-align: center;
+}
+
+/* ---------- Shared pieces ---------- */
+.mazda-ksa-section {
+  padding-block: clamp(48px, 6vw, 88px);
+}
+
+.mazda-ksa-section__head {
+  max-width: 760px;
+  margin-block-end: clamp(28px, 4vw, 48px);
+}
+
+.mazda-ksa-section__title {
+  color: var(--mazda-ksa-ink);
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.mazda-ksa-section__intro {
+  margin-block-start: 12px;
+  color: var(--mazda-ksa-muted);
+  font-size: 17px;
+}
+
+.mazda-ksa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 1.5px solid transparent;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.mazda-ksa-btn:focus-visible,
+.mazda-ksa :is(a, button):focus-visible {
+  outline: 3px solid var(--mazda-ksa-pink);
+  outline-offset: 2px;
+}
+
+.mazda-ksa-btn--primary {
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-btn--primary:hover {
+  background: var(--mazda-ksa-blue-hover);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-btn--light {
+  background: var(--mazda-ksa-white);
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-btn--light:hover {
+  background: var(--mazda-ksa-sky);
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-btn--outline {
+  border-color: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-btn--outline:hover {
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-btn--ghost {
+  background: var(--mazda-ksa-surface);
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-btn--ghost:hover {
+  background: var(--mazda-ksa-sky);
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 56px;
+  block-size: 56px;
+  border-radius: 50%;
+  background: var(--mazda-ksa-sky);
+  color: var(--mazda-ksa-blue);
+}
+
+/* ---------- Header ---------- */
+.mazda-ksa-header {
+  position: relative;
+  z-index: 20;
+  background: var(--mazda-ksa-white);
+  box-shadow: 0 1px 0 var(--mazda-ksa-line);
+}
+
+.mazda-ksa-header__top {
+  border-block-end: 1px solid var(--mazda-ksa-line);
+  font-size: 13px;
+}
+
+.mazda-ksa-header__top-inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  min-height: 34px;
+}
+
+.mazda-ksa-header__top-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-ksa-header__top-links a {
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-header__top-links a:hover {
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-header__langs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding-inline-start: 16px;
+  border-inline-start: 1px solid var(--mazda-ksa-line);
+}
+
+.mazda-ksa-header__lang {
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: var(--mazda-ksa-navy-soft);
+  font-weight: 600;
+}
+
+.mazda-ksa-header__lang.is-current {
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+}
+
+a.mazda-ksa-header__lang:hover {
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-header__bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.mazda-ksa-header__logo {
+  flex: none;
+}
+
+.mazda-ksa-header__logo-img {
+  display: block;
+  inline-size: auto;
+  block-size: 52px;
+}
+
+.mazda-ksa-header__wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  inline-size: 64px;
+  block-size: 56px;
+  border-radius: 8px;
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.mazda-ksa-header__wordmark [lang='ar'] {
+  font-family: 'Cairo', sans-serif;
+  font-size: 15px;
+}
+
+.mazda-ksa-header__nav {
+  flex: 1;
+  min-width: 0;
+}
+
+.mazda-ksa-header__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-ksa-header__link {
+  display: inline-block;
+  padding-block: 8px;
+  border-block-end: 2px solid transparent;
+  color: var(--mazda-ksa-navy);
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mazda-ksa-header__link:hover {
+  border-color: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mazda-ksa-header__icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 42px;
+  block-size: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--mazda-ksa-navy);
+  cursor: pointer;
+}
+
+.mazda-ksa-header__icon-btn:hover {
+  background: var(--mazda-ksa-surface);
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-header__account {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mazda-ksa-navy);
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.mazda-ksa-header__account > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.mazda-ksa-header__greeting {
+  color: var(--mazda-ksa-navy-soft);
+}
+
+.mazda-ksa-header__login {
+  color: var(--mazda-ksa-blue);
+  font-weight: 700;
+}
+
+.mazda-ksa-header__toggle {
+  display: none;
+}
+
+@media (max-width: 1480px) {
+  .mazda-ksa-header__account {
+    display: none;
+  }
+}
+
+@media (max-width: 1180px) {
+  .mazda-ksa-header__help,
+  .mazda-ksa-header__account {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .mazda-ksa-header__bar {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    min-height: 68px;
+  }
+
+  .mazda-ksa-header__toggle {
+    display: inline-flex;
+  }
+
+  .mazda-ksa-header__nav {
+    order: 3;
+    display: none;
+    flex-basis: 100%;
+    padding-block-end: 16px;
+  }
+
+  .mazda-ksa-header__nav.is-open {
+    display: block;
+  }
+
+  .mazda-ksa-header__nav ul {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .mazda-ksa-header__link {
+    display: block;
+    padding-block: 12px;
+    border-block-end: 1px solid var(--mazda-ksa-line);
+  }
+
+  .mazda-ksa-header__top-links {
+    display: none;
+  }
+
+  .mazda-ksa-header__langs {
+    border: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .mazda-ksa-header__store span {
+    display: none;
+  }
+
+  .mazda-ksa-header__store {
+    padding-inline: 12px;
+  }
+}
+
+/* ---------- Hero ---------- */
+.mazda-ksa-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 85% 110%, rgba(255, 255, 255, 0.16) 0 220px, transparent 221px),
+    radial-gradient(circle at 92% -20%, rgba(255, 255, 255, 0.1) 0 260px, transparent 261px),
+    linear-gradient(135deg, var(--mazda-ksa-blue) 0%, var(--mazda-ksa-blue-deep) 100%);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-hero__media {
+  position: absolute;
+  inset: 0;
+  opacity: 0.22;
+}
+
+.mazda-ksa-hero__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.mazda-ksa-hero__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 56px);
+  padding-block: clamp(40px, 6vw, 80px);
+}
+
+.mazda-ksa-hero__title {
+  color: var(--mazda-ksa-white);
+  font-size: clamp(30px, 3.6vw, 46px);
+  font-weight: 700;
+  line-height: 1.18;
+}
+
+.mazda-ksa-hero__lead {
+  margin-block: 18px 28px;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}
+
+.mazda-ksa-hero__products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mazda-ksa-product {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--mazda-ksa-radius);
+  background: var(--mazda-ksa-white);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  color: var(--mazda-ksa-ink);
+  transition: transform 0.2s;
+}
+
+.mazda-ksa-product:hover {
+  transform: translateY(-4px);
+}
+
+.mazda-ksa-product__body {
+  flex: 1;
+  padding: 18px 16px 20px;
+}
+
+.mazda-ksa-product__logo {
+  display: block;
+  inline-size: auto;
+  block-size: 36px;
+  margin-block-end: 14px;
+}
+
+.mazda-ksa-product__brand {
+  display: flex;
+  flex-direction: column;
+  margin-block-end: 14px;
+  color: var(--mazda-ksa-blue);
+  line-height: 1.05;
+}
+
+.mazda-ksa-product__brand-name {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.mazda-ksa-product__name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.mazda-ksa-product__text {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mazda-ksa-product__cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 14px 16px;
+  background: var(--mazda-ksa-navy);
+  color: var(--mazda-ksa-white);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.mazda-ksa-product__cta:hover {
+  background: var(--mazda-ksa-blue-deep);
+  color: var(--mazda-ksa-white);
+}
+
+@media (max-width: 1100px) {
+  .mazda-ksa-hero__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .mazda-ksa-hero__products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 420px) {
+  .mazda-ksa-hero__products {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Why Bupa ---------- */
+.mazda-ksa-why {
+  background: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-why__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.mazda-ksa-why__card {
+  padding: 28px 24px;
+  border: 1px solid var(--mazda-ksa-line);
+  border-radius: var(--mazda-ksa-radius);
+  background: var(--mazda-ksa-white);
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+
+.mazda-ksa-why__card:hover {
+  border-color: var(--mazda-ksa-sky);
+  box-shadow: var(--mazda-ksa-shadow);
+}
+
+.mazda-ksa-why__title {
+  margin-block: 18px 10px;
+  color: var(--mazda-ksa-navy);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.mazda-ksa-why__text {
+  color: var(--mazda-ksa-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 1000px) {
+  .mazda-ksa-why__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .mazda-ksa-why__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Services ---------- */
+.mazda-ksa-services {
+  background: var(--mazda-ksa-surface);
+}
+
+.mazda-ksa-services__layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.mazda-ksa-services__tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mazda-ksa-services__tab {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  border: 1.5px solid transparent;
+  border-radius: var(--mazda-ksa-radius);
+  background: var(--mazda-ksa-white);
+  color: var(--mazda-ksa-ink);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.mazda-ksa-services__tab:hover {
+  border-color: var(--mazda-ksa-sky);
+}
+
+.mazda-ksa-services__tab.is-active {
+  border-color: var(--mazda-ksa-blue);
+  box-shadow: var(--mazda-ksa-shadow);
+}
+
+.mazda-ksa-services__tab-icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  inline-size: 44px;
+  block-size: 44px;
+  border-radius: 10px;
+  background: var(--mazda-ksa-sky);
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-services__tab.is-active .mazda-ksa-services__tab-icon {
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-services__tab-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mazda-ksa-services__tab-title {
+  color: var(--mazda-ksa-navy);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.mazda-ksa-services__tab-desc {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--mazda-ksa-muted);
+  font-size: 13px;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.mazda-ksa-services__panel {
+  position: relative;
+  overflow: hidden;
+  min-height: 420px;
+  border-radius: calc(var(--mazda-ksa-radius) * 1.5);
+  background: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-services__visual {
+  position: absolute;
+  inset: 0;
+}
+
+.mazda-ksa-services__image {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+
+.mazda-ksa-services__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 100%;
+  block-size: 100%;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.25) 0 120px, transparent 121px),
+    linear-gradient(135deg, var(--mazda-ksa-sky) 0%, #b9daf2 100%);
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-services__card {
+  position: absolute;
+  inset-block-end: 24px;
+  inset-inline-start: 24px;
+  max-width: min(420px, calc(100% - 48px));
+  padding: 24px;
+  border-radius: var(--mazda-ksa-radius);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: var(--mazda-ksa-shadow);
+}
+
+.mazda-ksa-services__title {
+  color: var(--mazda-ksa-navy);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.mazda-ksa-services__text {
+  margin-block: 10px 18px;
+  color: var(--mazda-ksa-muted);
+}
+
+@media (max-width: 900px) {
+  .mazda-ksa-services__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mazda-ksa-services__tabs {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-block-end: 4px;
+    scroll-snap-type: x mandatory;
+  }
+
+  .mazda-ksa-services__tab {
+    flex: 0 0 auto;
+    align-items: center;
+    scroll-snap-align: start;
+  }
+
+  .mazda-ksa-services__tab-desc {
+    display: none;
+  }
+
+  .mazda-ksa-services__panel {
+    min-height: 0;
+  }
+
+  .mazda-ksa-services__visual {
+    position: static;
+    block-size: 220px;
+  }
+
+  .mazda-ksa-services__card {
+    position: static;
+    max-width: none;
+    box-shadow: none;
+  }
+}
+
+/* ---------- App ---------- */
+.mazda-ksa-app {
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--mazda-ksa-sky-soft) 0%, var(--mazda-ksa-sky) 100%);
+}
+
+.mazda-ksa-app__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+
+.mazda-ksa-app__lists {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-block: 32px;
+}
+
+.mazda-ksa-app__list {
+  padding: 24px;
+  border-radius: var(--mazda-ksa-radius);
+  background: var(--mazda-ksa-white);
+  box-shadow: var(--mazda-ksa-shadow);
+}
+
+.mazda-ksa-app__list-title {
+  margin-block-end: 14px;
+  color: var(--mazda-ksa-blue);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.mazda-ksa-app__list ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-ksa-app__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.mazda-ksa-app__list li svg {
+  flex: none;
+  margin-block-start: 3px;
+  color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-app__list-edit {
+  white-space: pre-line;
+}
+
+.mazda-ksa-app__stores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.mazda-ksa-store-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 170px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  background: #000;
+  color: #fff;
+}
+
+.mazda-ksa-store-badge:hover {
+  background: var(--mazda-ksa-navy);
+  color: #fff;
+}
+
+.mazda-ksa-store-badge__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.mazda-ksa-store-badge__text small {
+  font-size: 11px;
+}
+
+.mazda-ksa-store-badge__text strong {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mazda-ksa-app__visual {
+  display: flex;
+  justify-content: center;
+}
+
+.mazda-ksa-app__image {
+  max-inline-size: 100%;
+  block-size: auto;
+}
+
+.mazda-ksa-phone {
+  position: relative;
+  inline-size: 250px;
+  aspect-ratio: 9 / 18.5;
+  padding: 12px;
+  border-radius: 38px;
+  background: var(--mazda-ksa-navy);
+  box-shadow: 0 30px 60px rgba(13, 24, 70, 0.3);
+  transform: rotate(-4deg);
+}
+
+[dir='rtl'] .mazda-ksa-phone {
+  transform: rotate(4deg);
+}
+
+.mazda-ksa-phone__screen {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  block-size: 100%;
+  padding: 26px 16px;
+  border-radius: 28px;
+  background: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-phone__screen span {
+  display: block;
+  border-radius: 8px;
+  background: var(--mazda-ksa-surface);
+}
+
+.mazda-ksa-phone__bar {
+  inline-size: 40%;
+  block-size: 12px;
+  background: var(--mazda-ksa-blue) !important;
+}
+
+.mazda-ksa-phone__card {
+  block-size: 110px;
+  background: linear-gradient(135deg, var(--mazda-ksa-blue), var(--mazda-ksa-blue-deep)) !important;
+}
+
+.mazda-ksa-phone__row {
+  block-size: 14px;
+}
+
+.mazda-ksa-phone__row--short {
+  inline-size: 60%;
+}
+
+.mazda-ksa-phone__grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-block-start: 6px;
+  background: none !important;
+}
+
+.mazda-ksa-phone__grid i {
+  display: block;
+  block-size: 64px;
+  border-radius: 12px;
+  background: var(--mazda-ksa-sky);
+}
+
+@media (max-width: 900px) {
+  .mazda-ksa-app__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .mazda-ksa-app__visual {
+    order: -1;
+  }
+
+  .mazda-ksa-phone {
+    inline-size: 190px;
+  }
+}
+
+@media (max-width: 600px) {
+  .mazda-ksa-app__lists {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- FAQ ---------- */
+.mazda-ksa-faq {
+  background: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-faq__inner {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 2fr);
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.mazda-ksa-faq__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.mazda-ksa-faq__subtitle {
+  margin-block-end: 8px;
+  color: var(--mazda-ksa-blue);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.mazda-ksa-faq__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block-end: 20px;
+}
+
+.mazda-ksa-chip {
+  padding: 8px 16px;
+  border: 1px solid var(--mazda-ksa-line);
+  border-radius: 999px;
+  background: var(--mazda-ksa-white);
+  color: var(--mazda-ksa-navy);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mazda-ksa-chip:hover {
+  border-color: var(--mazda-ksa-blue);
+}
+
+.mazda-ksa-chip.is-active {
+  border-color: var(--mazda-ksa-blue);
+  background: var(--mazda-ksa-blue);
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-faq__list {
+  border-block-start: 1px solid var(--mazda-ksa-line);
+}
+
+.mazda-ksa-faq__item {
+  border-block-end: 1px solid var(--mazda-ksa-line);
+}
+
+.mazda-ksa-faq__q {
+  margin: 0;
+}
+
+.mazda-ksa-faq__q button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  inline-size: 100%;
+  padding: 20px 0;
+  border: 0;
+  background: none;
+  color: var(--mazda-ksa-blue);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+
+.mazda-ksa-faq__q svg {
+  flex: none;
+  color: var(--mazda-ksa-navy);
+}
+
+.mazda-ksa-faq__a {
+  padding-block-end: 20px;
+  color: var(--mazda-ksa-muted);
+}
+
+.mazda-ksa-faq__category-edit {
+  display: inline-block;
+  margin-block-start: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--mazda-ksa-surface);
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .mazda-ksa-faq__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Footer ---------- */
+.mazda-ksa-footer {
+  padding-block: 40px 28px;
+  background: var(--mazda-ksa-navy);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.mazda-ksa-footer a {
+  color: var(--mazda-ksa-white);
+}
+
+.mazda-ksa-footer a:hover {
+  color: var(--mazda-ksa-sky);
+}
+
+.mazda-ksa-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 0;
+  padding: 0 0 28px;
+  border-block-end: 1px solid rgba(255, 255, 255, 0.14);
+  list-style: none;
+  font-weight: 600;
+}
+
+.mazda-ksa-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block-start: 24px;
+}
+
+.mazda-ksa-footer__legal {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.mazda-ksa-footer__legal p {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.mazda-ksa-footer__social {
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mazda-ksa-footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 38px;
+  block-size: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+}
+
+.mazda-ksa-footer__social-link:hover {
+  border-color: var(--mazda-ksa-white);
+  background: rgba(255, 255, 255, 0.1);
+}

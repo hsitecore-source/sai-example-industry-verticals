@@ -1,0 +1,12 @@
+---
+ID: "a87f85cc-06a2-5349-af00-8c901e03d28b"
+Parent: "5af32334-e4d7-5a38-ba9e-48514f0ed112"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Step/Data/Title"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

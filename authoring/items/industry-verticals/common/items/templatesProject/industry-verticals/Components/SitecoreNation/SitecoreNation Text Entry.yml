@@ -1,0 +1,17 @@
+---
+ID: "a6597973-c00a-5ef1-a836-9cae51a62b0c"
+Parent: "04a4e509-9ef1-5034-9de9-ca8eb810cf1d"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Text Entry"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/text.png"
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Value: |
+    {1930BBEB-7805-471A-A3BE-4858AC7CF696}
+    {44A022DB-56D3-419A-B43B-E27E4D8E9C41}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{90C99C90-47B9-5813-83EE-B43AC0A8858F}"

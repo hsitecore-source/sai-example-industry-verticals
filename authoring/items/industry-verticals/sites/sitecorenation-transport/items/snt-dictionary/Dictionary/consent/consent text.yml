@@ -1,0 +1,32 @@
+---
+ID: "e57a1386-e440-519f-87d3-5b441d538929"
+Parent: "3134700f-0aae-5daa-9d89-2f192569ed97"
+Template: "6d1cd897-1936-4a3a-a511-289a94c2a7b1"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Dictionary/consent/consent text"
+SharedFields:
+- ID: "580c75a8-c01a-4580-83cb-987776ceb3af"
+  Hint: Key
+  Value: "consent.text"
+Languages:
+- Language: "en"
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "This demo uses cookies to measure visits and personalise content. No personal data is collected."
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Fields:
+  - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
+    Hint: Phrase
+    Value: "يستخدم هذا العرض التجريبي ملفات تعريف الارتباط لقياس الزيارات وتخصيص المحتوى. لا نجمع أي بيانات شخصية."
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

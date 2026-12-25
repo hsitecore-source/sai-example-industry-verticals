@@ -1,0 +1,72 @@
+---
+ID: "bf05666a-9750-5115-9198-55858fa7814f"
+Parent: "a21dcfd4-a3ad-4685-8e05-d00143bf87f4"
+Template: "7aaa79bc-d5d2-50ec-87fc-1c5caff05896"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{9D4275C2-AAC8-572E-B321-AF638C75849D}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B87E9A167-B903-4284-9303-798ACA1091AC%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{B6BCF674-6D48-546D-A111-44E20A576EF3}\" ds=\"{BD45D03F-296C-5519-8801-FCCEE075BA40}\" id=\"{2124676F-5C32-512B-87B6-98C100530CA7}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{312E51F7-EC58-55F5-A735-7BCEFBD8212B}\" ds=\"{BD45D03F-296C-5519-8801-FCCEE075BA40}\" id=\"{63B7D134-B44E-5280-84B1-BF156DE61805}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{7B07E5CB-03CD-57F6-99DB-72DEEAA482F9}\" ds=\"{FA570CAF-8685-561F-A896-64BB8FA3A00F}\" id=\"{5BFB3BAC-16C8-5979-A906-AF608F58F1D6}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BECDBD51E-FB39-4E3A-952A-61E3FF18099A%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{9CCA4A16-0E4B-5738-BB48-876D57A6B351}\" ds=\"{566D18F6-A0BC-57E1-BED1-1EDB196D53B0}\" id=\"{F7DC7E84-B06F-528D-B034-C6F31ECE63A2}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B713BAF65-07F7-463A-A011-35A8F8C66A79%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{B662E7D9-C13A-5050-8921-2EE3808D68A9}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "Ministry of Transport"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Home"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Transport services and guidance in SitecoreNation."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "Ministry of Transport"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Transport services and guidance in SitecoreNation."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "Highway leading to a coastal city and port"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "وزارة النقل"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الرئيسية"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "خدمات النقل وإرشاداته في SitecoreNation."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "وزارة النقل"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "خدمات النقل وإرشاداته في SitecoreNation."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "طريق سريع يؤدي إلى مدينة ساحلية وميناء"

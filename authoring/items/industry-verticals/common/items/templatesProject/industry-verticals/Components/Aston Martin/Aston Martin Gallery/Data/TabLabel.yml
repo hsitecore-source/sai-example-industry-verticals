@@ -1,0 +1,12 @@
+---
+ID: "74c16e31-b289-507d-830d-c59e5f995fff"
+Parent: "0916cd72-e3cb-50a2-a88c-81b56edfa0f5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Gallery/Data/TabLabel"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

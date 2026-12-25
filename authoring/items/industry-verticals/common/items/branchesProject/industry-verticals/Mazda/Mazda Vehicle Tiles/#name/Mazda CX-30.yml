@@ -1,0 +1,26 @@
+---
+ID: "28d003ac-5e10-520a-9a48-b063c215d762"
+Parent: "a4114c59-471f-51aa-8b96-745f060dff78"
+Template: "7ddfce1e-f2bb-5b45-9175-09fac76b46c8"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Vehicle Tiles/$name/Mazda CX-30"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "dcf57e22-4955-5518-95ca-bea1a9499e53"
+  Hint: Image
+  Value: "<image mediaid=\"{D0C95F79-9ED7-4587-8740-E0F903EC7ED9}\" alt=\"Mazda CX-30\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "5611ba78-358e-5916-b6d7-61117a7b454c"
+      Hint: Title
+      Value: "Mazda CX-30"
+    - ID: "c7c7081c-ac60-5c61-92c7-bdb32b153966"
+      Hint: Link
+      Value: "<link text=\"Mazda CX-30\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda-cx-30/\" anchor=\"\" target=\"\" />"

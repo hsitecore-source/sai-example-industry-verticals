@@ -1,0 +1,13 @@
+---
+ID: "5c6588e0-e871-52a9-a9b5-76ae560873ef"
+Parent: "f3d64e8a-be6e-5dcf-8831-6f4b7e4c159e"
+Template: "f3d64e8a-be6e-5dcf-8831-6f4b7e4c159e"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Sector/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

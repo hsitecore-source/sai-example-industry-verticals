@@ -1,0 +1,35 @@
+{
+  "$schema": "../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.Mazda-KSA-Content",
+  "references": [
+    "Project.IndustryVerticals"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "mazda-ksa-home-page",
+        "path": "/sitecore/content/industry-verticals/mazda-ksa/Home",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "mazda-ksa-data",
+        "path": "/sitecore/content/industry-verticals/mazda-ksa/Data",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "mazda-ksa-dictionary",
+        "path": "/sitecore/content/industry-verticals/mazda-ksa/Dictionary",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "site-presentation",
+        "path": "/sitecore/content/industry-verticals/mazda-ksa/Presentation",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateAndUpdate"
+      }
+    ]
+  }
+}

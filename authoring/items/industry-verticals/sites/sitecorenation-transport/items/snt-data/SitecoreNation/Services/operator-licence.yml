@@ -1,0 +1,75 @@
+---
+ID: "8b6f637e-7a90-55aa-be67-8cd0c94b8fb4"
+Parent: "42895739-f496-53f5-84a3-4b0055480d91"
+Template: "eee1a68a-9c28-5af5-af9b-8502d24b9b2f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Services/operator-licence"
+SharedFields:
+- ID: "95095476-af8e-546c-90ab-54c7874b370b"
+  Hint: Key
+  Value: "operator-licence"
+- ID: "153e18ef-9102-53fd-bb0e-5c4e0f2d81f6"
+  Hint: PageRef
+  Value: "{1E71A750-75CA-5485-AAD9-1C6F8B98C50D}"
+- ID: "41bdecbb-6513-5480-bc24-0c6ab658f7df"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "651159f3-efc4-52bb-94b9-b64244cdd4d7"
+  Hint: Audience
+  Value: "business"
+- ID: "f6f89b8b-c981-5ac1-8341-086695779487"
+  Hint: Requirements
+  Value: "{E32BDEC4-A795-5323-B699-777A11196D20}|{63CB1225-1794-5C13-8865-BF1ED8945314}"
+- ID: "d1585ba0-ed79-5838-92ce-f5b906307ad1"
+  Hint: Steps
+  Value: "{DE0A8E6B-3100-5251-A2C5-12679223E779}|{402CBC86-6FEA-58A7-B982-835FED882FC4}|{6F27C066-878E-5B3A-8DAF-B652DB34F08A}"
+- ID: "f6fbcff3-0764-5916-b6b4-4be29147d356"
+  Hint: Fee
+  Value: "0"
+- ID: "36959b5a-b099-564e-855f-83cf367cd377"
+  Hint: Duration
+  Value: "3"
+- ID: "bddcad4c-9931-597f-a13e-ab005940644a"
+  Hint: ActionMode
+  Value: "operator"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a607dfca-ff44-545e-80f7-8097857ebd5e"
+      Hint: Title
+      Value: "Apply for Transport Operator Licence"
+    - ID: "c99e55fe-0a13-5895-8009-1f2b9f404008"
+      Hint: Summary
+      Value: "Apply to operate a transport business."
+    - ID: "97148604-0833-5eee-918b-0858f577543b"
+      Hint: FeeLabel
+      Value: "Free"
+    - ID: "3810b85c-7865-5348-a924-25c416248719"
+      Hint: DurationLabel
+      Value: "3 working days"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a607dfca-ff44-545e-80f7-8097857ebd5e"
+      Hint: Title
+      Value: "طلب ترخيص مشغّل نقل"
+    - ID: "c99e55fe-0a13-5895-8009-1f2b9f404008"
+      Hint: Summary
+      Value: "قدّم طلباً لتشغيل منشأة نقل."
+    - ID: "97148604-0833-5eee-918b-0858f577543b"
+      Hint: FeeLabel
+      Value: "مجاني"
+    - ID: "3810b85c-7865-5348-a924-25c416248719"
+      Hint: DurationLabel
+      Value: "3 أيام عمل"

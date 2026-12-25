@@ -1,0 +1,12 @@
+---
+ID: "6ff6e944-1177-5e29-a464-6c2c0948a03b"
+Parent: "ac2dfd18-e781-5bfa-b0ba-1d5493bf05c5"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Footer/Data/Disclaimer"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"

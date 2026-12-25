@@ -1,0 +1,13 @@
+---
+ID: "862ac234-9757-51d1-b66d-bf4c9d64a73c"
+Parent: "2c8f2fdc-d0b6-5b1d-bf56-8c4432ac9a32"
+Template: "2c8f2fdc-d0b6-5b1d-bf56-8c4432ac9a32"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Hero Content/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

@@ -1,0 +1,21 @@
+---
+ID: "33f50516-198b-53ce-818c-a52744e8f044"
+Parent: "c8567047-781c-57fc-8c1a-9d7c106e2cc5"
+Template: "c8567047-781c-57fc-8c1a-9d7c106e2cc5"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Owner Tools/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {C3260FC5-E718-5E46-9449-9BD6368942D7}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "9c857060-2483-50f6-b42c-f125294eae9a"
+      Hint: Title
+      Value: "Performance"

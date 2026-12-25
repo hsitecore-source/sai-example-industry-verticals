@@ -1,0 +1,12 @@
+---
+ID: "e15c6a95-d284-5c19-83ef-49ea9be7ec62"
+Parent: "9b70f733-c590-5ca6-a85e-ca0372709027"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Link/Data/Link"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "General Link"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

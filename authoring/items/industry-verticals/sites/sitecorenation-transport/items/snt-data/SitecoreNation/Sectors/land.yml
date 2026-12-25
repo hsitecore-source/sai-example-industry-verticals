@@ -1,0 +1,60 @@
+---
+ID: "bda6a3c1-7282-5849-bfac-e0888b878d6a"
+Parent: "fa570caf-8685-561f-a896-64bb8fa3a00f"
+Template: "f3d64e8a-be6e-5dcf-8831-6f4b7e4c159e"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Sectors/land"
+SharedFields:
+- ID: "b69b1dce-7b19-51f7-a88c-ed238316f31f"
+  Hint: Key
+  Value: "land"
+- ID: "cfc22cec-96d8-5ac9-88da-7a3443ea7df6"
+  Hint: Icon
+  Value: "<image mediaid=\"{B215B985-5364-5133-8E31-16ECC3F31CCE}\" alt=\"\" />"
+- ID: "3d2cd1c4-8c67-5f53-a5ab-ff094e9136b0"
+  Hint: Image
+  Value: "<image mediaid=\"{CABF326C-68E8-5FCA-828C-40D17A51764C}\" alt=\"\" />"
+- ID: "2c0265d1-c9df-5be2-bfa3-889d0642f7ef"
+  Hint: ServicesLink
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"sector=land\" anchor=\"\" id=\"{E63F4081-15E3-56B8-AC24-3DC5DD41A69D}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "Land transport"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "Licensing and permits for land transport."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>Licensing and permits for land transport.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "Intercity train at a desert station"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "النقل البري"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "التراخيص والتصاريح للنقل البري."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>التراخيص والتصاريح للنقل البري.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "قطار بين المدن في محطة صحراوية"

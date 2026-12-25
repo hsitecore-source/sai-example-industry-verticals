@@ -1,0 +1,20 @@
+---
+ID: "b58045f1-9535-5022-ac3e-b9f47735a38d"
+Parent: "1d015c55-6953-5297-b12f-07be74709040"
+Template: "b4e3c7ff-dc9f-5c9c-b308-4bc5d9d01a69"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Footer/Sitemap"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "f0d53fd5-19d7-5f4b-acee-a5469b815956"
+      Hint: Link
+      Value: "<link text=\"Sitemap\" linktype=\"external\" url=\"https://mazda.com.sa/sitemap/\" anchor=\"\" target=\"\" />"

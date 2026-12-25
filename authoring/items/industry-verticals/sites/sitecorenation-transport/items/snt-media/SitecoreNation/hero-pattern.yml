@@ -1,0 +1,37 @@
+---
+ID: "2d77848d-9211-57e5-8e9c-a031b0969490"
+Parent: "23ea3812-1d13-5e0e-8b4e-c49bb96969f3"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation/hero-pattern"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/2D77848D921157E58E9CA031B0969490.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "c36897dd-bed0-5f0c-85af-c7bec54caacc"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDYwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiPgo8cmVjdCB3aWR0aD0iMTYwMCIgaGVpZ2h0PSI2MDAiIGZpbGw9IiNGNEY4RjgiLz4KPHBhdGggZD0iTS00MCA2MDBDMTYwIDM4MCA2MjAgMjIwIDE2NDAgMTcwTDE2NDAgMjUwQzcwMCAyOTAgMzMwIDQyMCAxNjAgNjAwWiIgZmlsbD0iI0Q5RTRFNyIvPgo8cGF0aCBkPSJNMjYwIDYwMEM0MzAgNDIwIDkwMCAzMDAgMTY0MCAyOTBMMTY0MCAzNjBDOTYwIDM4MCA2MjAgNDcwIDUyMCA2MDBaIiBmaWxsPSIjMDBBNkEwIiBvcGFjaXR5PSIuMTgiLz4KPHBhdGggZD0iTTcwMCA2MDBDODIwIDUwMCAxMTgwIDQzMCAxNjQwIDQyMEwxNjQwIDQ3MEMxMjQwIDQ4MCA5ODAgNTQwIDkzMCA2MDBaIiBmaWxsPSIjMTIzQjU2IiBvcGFjaXR5PSIuMTIiLz4KPHBhdGggZD0iTTQyMCA1MjBDNjQwIDQwMCAxMDYwIDMzMCAxNjQwIDMzMCIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1kYXNoYXJyYXk9IjM2IDI4IiBmaWxsPSJub25lIi8+Cjwvc3ZnPgo=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 590
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

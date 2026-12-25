@@ -1,0 +1,47 @@
+---
+ID: "c29c739d-b619-5051-956c-6f1a37a0a054"
+Parent: "5eb6eb5b-949c-5f87-a5d4-5a225d038232"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/industry-verticals/SitecoreNation/SitecoreNation Footer"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: "SitecoreNationFooter"
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/window_sidebar.png"
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query SNFooter($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        id
+        siteName: field(name: "Name") { jsonValue }
+        logo: field(name: "Logo") { jsonValue }
+        footerLinks: field(name: "FooterLinks") { ... on MultilistField { targetItems { id label: field(name: "Label") { jsonValue } target: field(name: "Target") { jsonValue } } } }
+        demoNotice: field(name: "DemoNotice") { jsonValue }
+      }
+    }
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Site Settings"
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: "0"
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C4ED2903-EF83-4E44-BDC0-0559C8BA66B7}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='SitecoreNation Content Folder']"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: "IsRenderingsWithDynamicPlaceholders=true"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

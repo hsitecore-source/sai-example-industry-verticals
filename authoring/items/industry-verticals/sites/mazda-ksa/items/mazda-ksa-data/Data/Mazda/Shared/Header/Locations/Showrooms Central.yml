@@ -1,0 +1,20 @@
+---
+ID: "3815d7e4-5732-533e-81e5-6f47bc145ac2"
+Parent: "aa6dd68b-77bb-52d3-9ae5-ee0fae589f06"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/Locations/Showrooms Central"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Showrooms - Central Region\" linktype=\"external\" url=\"https://mazda.com.sa/sales-cr/\" anchor=\"\" target=\"\" />"

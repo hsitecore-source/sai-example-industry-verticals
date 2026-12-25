@@ -1,0 +1,12 @@
+---
+ID: "2f342f72-ca2a-5436-b305-9909d6373a45"
+Parent: "6af30094-c3e2-581e-a9b1-195a09dc5983"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Model Nav/Data/ModelLink"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "General Link"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

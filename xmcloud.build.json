@@ -44,6 +44,15 @@
       "type": "sxa",
       "buildCommand": "build",
       "runCommand": "next:start"
+    },
+    "SitecoreNation": {
+      "path": "./industry-verticals/energy",
+      "nodeVersion": "24.11.1",
+      "jssDeploymentSecret": "110F1C44A496B45478640DD36F80C18C9",
+      "enabled": true,
+      "type": "sxa",
+      "buildCommand": "build:sitecorenation",
+      "runCommand": "start:sitecorenation"
     }
   },
   "deployItems": {
@@ -63,6 +72,9 @@
           "Project.Travel-Content",
           "Project.Energy-Media",
           "Project.Energy-Content",
+          "Project.Mazda-KSA-Content",
+          "Project.Aston-Martin-KSA-Content",
+          "Project.SitecoreNation-Transport-Content",
           "Project.Avercore-Content"
         ]
       },

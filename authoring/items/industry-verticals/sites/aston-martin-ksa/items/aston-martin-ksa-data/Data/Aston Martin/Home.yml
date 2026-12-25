@@ -1,0 +1,13 @@
+---
+ID: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Parent: "50d341f3-6647-5263-a2fe-e3d6dca60109"
+Template: "a926c73f-44de-58f3-8609-79542ee2da46"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

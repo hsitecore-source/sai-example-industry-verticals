@@ -1,0 +1,20 @@
+---
+ID: "b97e663b-bbc8-5254-aefa-db80499e6cc4"
+Parent: "99932265-932f-513d-ae3a-a965ca39fb3f"
+Template: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Shared/Header/Main/Preowned Cars"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "5c872ef2-b623-59f9-9248-7f103a8a9b00"
+      Hint: Link
+      Value: "<link text=\"Pre-owned Cars\" linktype=\"external\" url=\"https://preowned.astonmartin.com/en_us/searchresults?subregions=Saudi%20Arabia\" anchor=\"\" target=\"_blank\" />"

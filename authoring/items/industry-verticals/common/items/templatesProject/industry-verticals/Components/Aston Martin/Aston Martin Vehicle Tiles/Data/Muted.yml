@@ -1,0 +1,15 @@
+---
+ID: "14df17b0-9a63-5064-a33b-e54a2f3c36a9"
+Parent: "a01abd03-054a-52d6-85ee-3555b34d2fba"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Vehicle Tiles/Data/Muted"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Checkbox"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1

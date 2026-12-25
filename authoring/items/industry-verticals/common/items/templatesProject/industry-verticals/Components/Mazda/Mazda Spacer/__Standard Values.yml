@@ -1,0 +1,17 @@
+---
+ID: "6532f22a-f6c8-5bb1-a371-d7ae8df16072"
+Parent: "7ca03a11-46a8-58a8-97cf-70bcc76eb4f5"
+Template: "7ca03a11-46a8-58a8-97cf-70bcc76eb4f5"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Spacer/__Standard Values"
+SharedFields:
+- ID: "6aea23e5-a24e-5325-81f5-20deede04c95"
+  Hint: Muted
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

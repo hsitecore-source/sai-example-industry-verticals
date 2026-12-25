@@ -1,0 +1,29 @@
+---
+ID: "956edaa4-5768-5cce-aebc-8e7d67084b77"
+Parent: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Template: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Content Folder/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {EEE1A68A-9C28-5AF5-AF9B-8502D24B9B2F}
+    {F3D64E8A-BE6E-5DCF-8831-6F4B7E4C159E}
+    {9AADEC88-AE3E-5DB3-A234-D149B037748F}
+    {A6597973-C00A-5EF1-A836-9CAE51A62B0C}
+    {A9C203FE-DCC7-597F-90C8-5C765D05ED66}
+    {DD839674-6D23-53B2-99F6-48F4B43DDAA3}
+    {B290F873-977A-5AAC-BC7D-3F2FE5D26295}
+    {1E99524B-E9B0-58CA-98F8-D965F0655862}
+    {FD706B0D-7574-5165-BBE7-7DE15F5628F6}
+    {1317BD04-B5B7-5539-BE2A-3B56BA502015}
+    {2C8F2FDC-D0B6-5B1D-BF56-8C4432AC9A32}
+    {78A9E7BB-5ACD-5FA9-BCFE-209DD1BEB67B}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

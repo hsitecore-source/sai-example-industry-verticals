@@ -1,0 +1,12 @@
+---
+ID: "f6fd7348-e311-5991-b12a-2994a96c6b04"
+Parent: "81b385f7-a09a-54a9-8e74-33239ad200de"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Menu/Data/Title"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

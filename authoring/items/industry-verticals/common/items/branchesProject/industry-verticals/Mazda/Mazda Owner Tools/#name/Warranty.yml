@@ -1,0 +1,29 @@
+---
+ID: "f1b8588a-3531-589c-a8c4-24a813c7a8f8"
+Parent: "bdf63a06-3a87-5e44-9185-9154a3f6081f"
+Template: "1132df2f-aa8f-5996-8452-fcc2a74fe8f6"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Owner Tools/$name/Warranty"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "6017200f-b86e-5cb5-afa9-ef2fc00198a1"
+  Hint: Icon
+  Value: "<image mediaid=\"{207AE30C-E5E3-4333-B81F-10DB7D7B264F}\" alt=\"WARRANTY\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "b5a7bab1-1e11-57e5-8650-295f714e9501"
+      Hint: Title
+      Value: "WARRANTY"
+    - ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+      Hint: Copy
+      Value: "Whether you´re a new or current owner, this owner´s section will help you enjoy the full benefits of owning a Mazda."
+    - ID: "8277a64b-2260-589d-9ba6-88dc2707be8a"
+      Hint: Link
+      Value: "<link text=\"VIEW WARRANTY\" linktype=\"external\" url=\"https://mazda.com.sa/owners-warranty/\" anchor=\"\" target=\"\" />"

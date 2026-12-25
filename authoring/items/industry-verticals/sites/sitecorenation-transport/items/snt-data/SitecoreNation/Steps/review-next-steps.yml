@@ -1,0 +1,36 @@
+---
+ID: "6510d375-502b-516d-afae-62702204258e"
+Parent: "6e20e71c-c9a9-55a6-8eda-8b2903f1644b"
+Template: "a9c203fe-dcc7-597f-90c8-5c765d05ed66"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Steps/review-next-steps"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a87f85cc-06a2-5349-af00-8c901e03d28b"
+      Hint: Title
+      Value: "Review next steps"
+    - ID: "57ca2f8e-103a-56f1-8770-75a24fa34e8f"
+      Hint: Body
+      Value: "This demo ends here."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "a87f85cc-06a2-5349-af00-8c901e03d28b"
+      Hint: Title
+      Value: "راجع الخطوات التالية"
+    - ID: "57ca2f8e-103a-56f1-8770-75a24fa34e8f"
+      Hint: Body
+      Value: "ينتهي العرض التجريبي هنا."

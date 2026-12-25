@@ -1,0 +1,18 @@
+---
+ID: "5cd3d9d5-4db0-5bc0-a670-a01e57f12119"
+Parent: "1a0beb5c-9dab-5d77-bc12-c5a9baa9bdad"
+Template: "1a0beb5c-9dab-5d77-bc12-c5a9baa9bdad"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Vehicle Tiles/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {06656BB5-CF6C-55B1-9FD2-91865DD56141}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

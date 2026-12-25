@@ -1,0 +1,13 @@
+---
+ID: "82c88dec-7e7f-5254-84df-af56e70e25e8"
+Parent: "f60bae5d-4ba6-51a2-9f1e-95bbcbc6dbd8"
+Template: "f60bae5d-4ba6-51a2-9f1e-95bbcbc6dbd8"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Link/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

@@ -1,0 +1,12 @@
+---
+ID: "7ad243e9-546e-5bd0-aa50-431e388c3972"
+Parent: "bdf54a7b-bdd1-522a-8990-578d03f89477"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Gallery/Data/TabLabel"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

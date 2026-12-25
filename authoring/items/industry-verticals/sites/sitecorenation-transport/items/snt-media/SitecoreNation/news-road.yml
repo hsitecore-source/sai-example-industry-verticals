@@ -1,0 +1,43 @@
+---
+ID: "6a2f90db-19fe-53fa-966d-6e206ad94645"
+Parent: "23ea3812-1d13-5e0e-8b4e-c49bb96969f3"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation/news-road"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/6A2F90DB19FE53FA966D6E206AD94645.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "846c7a20-7a72-5ee9-b87b-07b160197f9c"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDkwMCI+CjxyZWN0IHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjkwMCIgZmlsbD0iI0Q5RTRFNyIvPjxyZWN0IHk9IjUyMCIgd2lkdGg9IjE2MDAiIGhlaWdodD0iMzgwIiBmaWxsPSIjQjlDQ0QxIi8+CjxjaXJjbGUgY3g9IjEyNjAiIGN5PSIyMDAiIHI9IjkwIiBmaWxsPSIjRkZGRkZGIiBvcGFjaXR5PSIuOCIvPgo8cGF0aCBkPSJNNjAwIDUyMEwxMDAwIDUyMEwxNTAwIDkwMEwxMDAgOTAwWiIgZmlsbD0iIzEyM0I1NiIvPgo8cGF0aCBkPSJNNzk2IDU0MGg4djQwaC04ek03OTIgNjEwaDE2djcwaC0xNnpNNzg2IDcyMGgyOHYxMTBoLTI4eiIgZmlsbD0iI0ZGRkZGRiIvPgo8cGF0aCBkPSJNMTA2MCA2NDBsNjAtOTAgNjAgOTB6IiBmaWxsPSIjMDA3QTc2Ii8+PHJlY3QgeD0iMTA3MiIgeT0iNjQwIiB3aWR0aD0iOTYiIGhlaWdodD0iMTQiIGZpbGw9IiMwMEE2QTAiLz4KPHBhdGggZD0iTTQyMCA2NDBsNTAtNzUgNTAgNzV6IiBmaWxsPSIjMDA3QTc2Ii8+PHJlY3QgeD0iNDMwIiB5PSI2NDAiIHdpZHRoPSI4MCIgaGVpZ2h0PSIxMiIgZmlsbD0iIzAwQTZBMCIvPgo8cmVjdCB4PSIxMTgwIiB5PSI0MzAiIHdpZHRoPSIxNiIgaGVpZ2h0PSI5MCIgZmlsbD0iIzQ5NjI3MyIvPjxyZWN0IHg9IjExNTAiIHk9IjQxMCIgd2lkdGg9Ijc2IiBoZWlnaHQ9IjQwIiByeD0iNiIgZmlsbD0iIzAwQTZBMCIvPgo8L3N2Zz4K
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 741
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Road maintenance"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "صيانة الطرق"

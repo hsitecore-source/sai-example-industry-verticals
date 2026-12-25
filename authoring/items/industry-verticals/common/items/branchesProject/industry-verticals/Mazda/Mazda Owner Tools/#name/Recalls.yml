@@ -1,0 +1,29 @@
+---
+ID: "052e01a1-5a7f-5f95-ab52-ddde7c89e9d4"
+Parent: "bdf63a06-3a87-5e44-9185-9154a3f6081f"
+Template: "1132df2f-aa8f-5996-8452-fcc2a74fe8f6"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Owner Tools/$name/Recalls"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "6017200f-b86e-5cb5-afa9-ef2fc00198a1"
+  Hint: Icon
+  Value: "<image mediaid=\"{E734B16A-5F1C-4828-AFDB-EFC9E45D97F5}\" alt=\"RECALLS\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "b5a7bab1-1e11-57e5-8650-295f714e9501"
+      Hint: Title
+      Value: "RECALLS"
+    - ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+      Hint: Copy
+      Value: "It has been determined that driver and/or passenger air bags supplied by Takata are defective and extremely dangerous."
+    - ID: "8277a64b-2260-589d-9ba6-88dc2707be8a"
+      Hint: Link
+      Value: "<link text=\"RECALL INFORMATION\" linktype=\"external\" url=\"https://mazda.com.sa/owners-recalls/\" anchor=\"\" target=\"\" />"

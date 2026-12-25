@@ -1,0 +1,23 @@
+---
+ID: "8827d29a-7257-5a54-af70-aa0282041b3b"
+Parent: "7aaa79bc-d5d2-50ec-87fc-1c5caff05896"
+Template: "7aaa79bc-d5d2-50ec-87fc-1c5caff05896"
+Path: "/sitecore/templates/Project/industry-verticals/Pages/SitecoreNation/SitecoreNation Home Page/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {E2CE7C56-BD28-57A0-B177-722B9D7B5CBF}
+    {3F96A5AF-C716-5FB1-8F74-4245E8E52FEC}
+    {ED77532F-C339-50B1-B1BC-94EEADE72E5C}
+    {8C5959B5-7908-55BF-955F-FC28FA38A658}
+    {8EEC92A9-4E95-57A6-A345-6B3902EF721D}
+    {A371A10E-4238-5186-A087-EC84A2879322}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

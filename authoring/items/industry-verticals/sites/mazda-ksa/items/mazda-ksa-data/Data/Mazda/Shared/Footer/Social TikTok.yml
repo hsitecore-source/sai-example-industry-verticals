@@ -1,0 +1,23 @@
+---
+ID: "9b562cf6-2035-56f0-b076-9659e28f9f04"
+Parent: "1d015c55-6953-5297-b12f-07be74709040"
+Template: "59b6653b-6425-536b-9740-f803149163e9"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Footer/Social TikTok"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+- ID: "33d3d2cb-593e-5de4-a829-ef44c5e36c40"
+  Hint: Icon
+  Value: "<image mediaid=\"{D1CC5085-BDC6-4950-9B61-2956147B035D}\" alt=\"TikTok\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "93e895f6-27b8-5143-9478-964a297eabda"
+      Hint: Link
+      Value: "<link text=\"TikTok\" linktype=\"external\" url=\"https://tinylink.info/mazdasauditt\" anchor=\"\" target=\"_blank\" />"

@@ -1,0 +1,24 @@
+---
+ID: "5e838301-b968-5e3e-90df-18c0f98c0142"
+Parent: "fecf1f1a-7fb1-5f07-9669-bf80d2d41a5d"
+Template: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Options/Form Mode/mock"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

@@ -1,0 +1,13 @@
+---
+ID: "ce13e245-61f9-5ea6-9d54-aa17018a3ce9"
+Parent: "b4e3c7ff-dc9f-5c9c-b308-4bc5d9d01a69"
+Template: "b4e3c7ff-dc9f-5c9c-b308-4bc5d9d01a69"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Link/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

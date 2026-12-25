@@ -1,0 +1,16 @@
+---
+ID: "054bddd5-5d9e-56ff-b02a-e5e4ec19c78d"
+Parent: "793de163-1bc5-532d-a67e-a92c8ca10767"
+Template: "4b40719b-117e-5810-b104-bd7fcf315983"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Shared/Footer"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "447bbfad-fa89-5ec9-8648-506accd31ee5"
+      Hint: Copyright
+      Value: "© Aston Martin Saudi Arabia 2026"

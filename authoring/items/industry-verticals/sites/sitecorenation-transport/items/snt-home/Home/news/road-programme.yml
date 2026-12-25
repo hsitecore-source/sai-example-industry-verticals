@@ -1,0 +1,75 @@
+---
+ID: "e87e9869-3007-5970-a97c-94ffd7484e9c"
+Parent: "9babfc3c-0ff9-5e2c-baab-b0576fa478af"
+Template: "a371a10e-4238-5186-a087-ec84a2879322"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/news/road-programme"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{B712830D-C981-5831-A203-A5339C120183}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BEC85B921-188A-43CB-B1B9-F4EFDECBFEA1%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{86614935-8463-5736-8EFA-011D3574653B}\" ds=\"\" id=\"{4F811387-932E-5C95-8067-4AFD0791358F}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/news/road-programme"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{9574DEC4-901D-52C3-B25C-D23148A3BE09}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "636345eb-ed5d-50aa-9e2d-c74b5d9f7dac"
+  Hint: NewsRef
+  Value: "{A807679B-5117-5E45-8C47-849F77327555}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "News article"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "News article"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Demo announcement about planned road maintenance."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "National road maintenance programme announced"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Demo announcement about planned road maintenance."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "Road maintenance"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "برنامج صيانة الطرق"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "برنامج صيانة الطرق"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "الإعلان عن البرنامج الوطني لصيانة الطرق"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "صيانة الطرق"

@@ -1,0 +1,12 @@
+---
+ID: "12121c74-13a3-555e-ad47-49e1fd1f2f3c"
+Parent: "7b758297-1583-51f6-ba4a-2db0c451215e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda KSA/Mazda KSA App/Data/Subtitle"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

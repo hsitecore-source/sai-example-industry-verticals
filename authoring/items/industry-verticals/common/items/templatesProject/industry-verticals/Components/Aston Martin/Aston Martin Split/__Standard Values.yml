@@ -1,0 +1,19 @@
+---
+ID: "cc4c0d60-24f2-5dcd-add7-6e9cd64131ea"
+Parent: "06aac99f-a947-599c-8b57-8a8c605da205"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Split/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Welcome to Aston Martin Saudi Arabia"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Aston Martin Saudi Arabia is an authorised and official Aston Martin dealership dedicated to offering an unrivalled quality of service and expertise.</p>"

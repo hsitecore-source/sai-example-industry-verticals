@@ -1,0 +1,27 @@
+---
+ID: "da36f8b2-fd52-537e-b2d0-4b5871a88105"
+Parent: "348ebf5c-365a-5769-b39a-a50d9ab08a15"
+Template: "fd706b0d-7574-5165-bbe7-7de15f5628f6"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Cards/renew-permit"
+SharedFields:
+- ID: "eb7c41ed-ce4f-5175-b551-72f466a56460"
+  Hint: ServiceRef
+  Value: "{758FEF97-7B9B-5FA6-9720-80FFF2A8D670}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

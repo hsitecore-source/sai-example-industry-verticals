@@ -1,0 +1,13 @@
+---
+ID: "2b0107cf-f683-557e-8c96-a0a3f8cc3af2"
+Parent: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Menu Link/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

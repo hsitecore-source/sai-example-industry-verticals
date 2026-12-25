@@ -1,0 +1,13 @@
+---
+ID: "3f15cac0-ee3c-5a3a-8632-8699acd468fa"
+Parent: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Template: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Menu Link/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

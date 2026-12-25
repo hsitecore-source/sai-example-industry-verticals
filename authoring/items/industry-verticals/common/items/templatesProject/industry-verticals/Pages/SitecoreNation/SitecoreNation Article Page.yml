@@ -1,0 +1,16 @@
+---
+ID: "a371a10e-4238-5186-a087-ec84a2879322"
+Parent: "41097485-d3a1-58a4-a92f-80243c780a01"
+Template: "ab86861a-6030-46c5-b394-e8f99e8b87db"
+Path: "/sitecore/templates/Project/industry-verticals/Pages/SitecoreNation/SitecoreNation Article Page"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/document_text.png"
+- ID: "12c33f3f-86c5-43a5-aeb4-5598cec45116"
+  Hint: __Base template
+  Value: |
+    {E2CE7C56-BD28-57A0-B177-722B9D7B5CBF}
+- ID: "f7d48a55-2158-4f02-9356-756654404f73"
+  Hint: __Standard values
+  Value: "{8B232ED1-3092-5F17-82FD-9A9866DF6CCF}"

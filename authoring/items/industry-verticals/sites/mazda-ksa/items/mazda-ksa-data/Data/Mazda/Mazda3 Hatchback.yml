@@ -1,0 +1,13 @@
+---
+ID: "ed0bdeda-7c15-551e-ba36-b09ff3a66bdb"
+Parent: "ee41d045-a159-575e-8cb0-f85f51653013"
+Template: "7bb85d88-36c1-52b5-96b2-09cfbcdcee39"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Mazda3 Hatchback"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

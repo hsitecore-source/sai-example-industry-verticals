@@ -1,0 +1,18 @@
+---
+ID: "bf610b6c-0afb-5171-828e-2893ca85802c"
+Parent: "dab4372b-3e94-52bd-b8ae-44435d35cb3d"
+Template: "dab4372b-3e94-52bd-b8ae-44435d35cb3d"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Vehicle Tiles/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {7DDFCE1E-F2BB-5B45-9175-09FAC76B46C8}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

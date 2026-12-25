@@ -1,0 +1,13 @@
+---
+ID: "07790399-6d20-590a-a883-bdaea285fdb8"
+Parent: "84b1f0d3-9078-55aa-99b6-67cfafaa488c"
+Template: "84b1f0d3-9078-55aa-99b6-67cfafaa488c"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Spacer/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

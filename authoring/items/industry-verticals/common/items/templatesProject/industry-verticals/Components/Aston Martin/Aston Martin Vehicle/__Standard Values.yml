@@ -1,0 +1,13 @@
+---
+ID: "49a589c9-1765-574b-b99f-9ad7c972778b"
+Parent: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Template: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Vehicle/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"

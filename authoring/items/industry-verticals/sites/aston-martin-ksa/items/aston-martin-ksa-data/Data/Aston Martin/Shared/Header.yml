@@ -1,0 +1,19 @@
+---
+ID: "5a99fc89-0b85-59cf-86ba-aa35d7052061"
+Parent: "793de163-1bc5-532d-a67e-a92c8ca10767"
+Template: "e110ecf4-474e-5e73-a269-3b2513c75244"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Shared/Header"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "c6a26411-ebaf-5cce-bb0d-c4cdc2db118a"
+      Hint: LogoLink
+      Value: "<link text=\"Aston Martin Saudi Arabia\" linktype=\"external\" url=\"/\" anchor=\"\" target=\"\" />"
+    - ID: "115d65e3-0cae-5c8a-8036-154a2efcab72"
+      Hint: LanguageLink
+      Value: "<link text=\"عربي\" linktype=\"external\" url=\"/ar-SA\" anchor=\"\" target=\"\" />"

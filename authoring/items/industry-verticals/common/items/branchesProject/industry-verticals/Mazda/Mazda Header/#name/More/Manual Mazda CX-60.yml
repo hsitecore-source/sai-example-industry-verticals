@@ -1,0 +1,23 @@
+---
+ID: "41752aad-512c-5391-8717-55a8a5f00df3"
+Parent: "13414062-2a55-5c6d-8a6b-57e65a76e8a9"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Header/$name/More/Manual Mazda CX-60"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda CX-60\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/cx-60/cx-60_8lq6ee23b.pdf\" anchor=\"\" target=\"_blank\" />"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "Owners Manual"

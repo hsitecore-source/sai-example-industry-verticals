@@ -1,0 +1,13 @@
+---
+ID: "78a2ffe6-a25a-5f6e-abe1-f54c781ef708"
+Parent: "48007334-cc91-572f-b432-b9ea7613f022"
+Template: "41aa485f-704c-5ff1-97fd-582a24ccd5ca"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Footer/$name"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

@@ -1,0 +1,36 @@
+---
+ID: "4029d068-845b-5886-949d-f8646d614dd1"
+Parent: "72678652-f4d4-5384-b6d6-3003365c4eb1"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Presentation/Available Renderings/Mazda"
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {E8D2B502-5364-5F4B-A14E-97E4C1057EB1}
+    {DC83712F-8613-5594-BB98-78ABF3E62452}
+    {55927C50-4DC9-5E17-A622-BEDD1A408C67}
+    {C81C4039-5B03-503A-B978-5731AE891890}
+    {A9CBDF1C-7EE5-50E5-8693-001C5F156704}
+    {064DBA78-1DF3-504C-A6BC-67250289B84C}
+    {A4D82E75-057B-5DFD-8407-B62F71634251}
+    {577AF157-2307-5AF0-8B29-FD7F06997E1E}
+    {9E51D8D9-D14B-5A3F-99FA-679CCC87D682}
+    {BC30F6ED-4097-5CF5-99E4-F7A128FEB040}
+    {FB89B512-E2FE-5730-A76D-70E0CF3CDF51}
+    {B3CFDDBA-9A1A-56CE-B303-F181C9E222A6}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

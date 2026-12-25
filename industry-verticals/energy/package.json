@@ -98,6 +98,8 @@
     "next:build": "next build --webpack",
     "next:dev": "cross-env NODE_OPTIONS='--inspect' next dev --webpack",
     "next:start": "next start",
+    "build:sitecorenation": "cross-env NEXT_PUBLIC_DEFAULT_LANGUAGE=ar-SA DEFAULT_LANGUAGE=ar-SA NEXT_PUBLIC_REQUIRE_CONSENT=true npm run build",
+    "start:sitecorenation": "cross-env NEXT_PUBLIC_DEFAULT_LANGUAGE=ar-SA DEFAULT_LANGUAGE=ar-SA NEXT_PUBLIC_REQUIRE_CONSENT=true npm run next:start",
     "sitecore-tools:generate-map": "sitecore-tools project component generate-map",
     "sitecore-tools:generate-map:watch": "sitecore-tools project component generate-map --watch",
     "sitecore-tools:build": "sitecore-tools project build",

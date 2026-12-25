@@ -1,0 +1,23 @@
+---
+ID: "cfacb877-b747-5c68-97ce-2ab0abb92b3a"
+Parent: "5adaeb48-fe52-588b-b600-d70fd2a2367d"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Header/$name/Vehicles/Mazda CX-5"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "d0268dda-87c7-524b-a41e-399a239b117c"
+  Hint: Image
+  Value: "<image mediaid=\"{3A7D828F-8D01-4BEA-B059-50B0DC413611}\" alt=\"Mazda CX-5\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda CX-5\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda-cx-5/\" anchor=\"\" target=\"\" />"

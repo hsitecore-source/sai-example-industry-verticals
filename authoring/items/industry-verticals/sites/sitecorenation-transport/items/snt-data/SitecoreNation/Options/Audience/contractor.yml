@@ -1,0 +1,24 @@
+---
+ID: "cf0e2729-c678-5c79-852b-436fb49aa62b"
+Parent: "e71a6c76-003a-5b4f-aaa6-4b8d29f215c6"
+Template: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Options/Audience/contractor"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

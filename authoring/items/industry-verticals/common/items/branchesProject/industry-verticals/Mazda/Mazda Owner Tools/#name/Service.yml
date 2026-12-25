@@ -1,0 +1,29 @@
+---
+ID: "e01aaca2-b3dd-5ca1-a6fe-dbc03d78a1fd"
+Parent: "bdf63a06-3a87-5e44-9185-9154a3f6081f"
+Template: "1132df2f-aa8f-5996-8452-fcc2a74fe8f6"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Owner Tools/$name/Service"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "6017200f-b86e-5cb5-afa9-ef2fc00198a1"
+  Hint: Icon
+  Value: "<image mediaid=\"{ED705B53-FD08-4A29-A818-45C25DA9FC7D}\" alt=\"SERVICE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "b5a7bab1-1e11-57e5-8650-295f714e9501"
+      Hint: Title
+      Value: "SERVICE"
+    - ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+      Hint: Copy
+      Value: "HHA Mazda service team is well trained to provide you with exceptional service and ensure your vehicle is performing at its best."
+    - ID: "8277a64b-2260-589d-9ba6-88dc2707be8a"
+      Hint: Link
+      Value: "<link text=\"SCHEDULE A SERVICE\" linktype=\"external\" url=\"https://mazda.com.sa/owners-service/\" anchor=\"\" target=\"\" />"

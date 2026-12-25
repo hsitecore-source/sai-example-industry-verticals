@@ -9,6 +9,22 @@ import { Form } from '@sitecore-content-sdk/nextjs';
 import * as Title from 'src/components/title/Title';
 import * as ThemeEditor from 'src/components/theme-editor/ThemeEditor';
 import * as SocialFollow from 'src/components/social-follow/SocialFollow';
+import * as SitecoreNationSteps from 'src/components/sitecorenation-steps/SitecoreNationSteps';
+import * as SitecoreNationServiceSearch from 'src/components/sitecorenation-service-search/SitecoreNationServiceSearch';
+import * as SitecoreNationServiceCard from 'src/components/sitecorenation-service-card/SitecoreNationServiceCard';
+import * as SitecoreNationSectorCards from 'src/components/sitecorenation-sector-cards/SitecoreNationSectorCards';
+import * as SitecoreNationRequirements from 'src/components/sitecorenation-requirements/SitecoreNationRequirements';
+import * as SitecoreNationQuickActions from 'src/components/sitecorenation-quick-actions/SitecoreNationQuickActions';
+import * as SitecoreNationNewsCards from 'src/components/sitecorenation-news-cards/SitecoreNationNewsCards';
+import * as SitecoreNationHero from 'src/components/sitecorenation-hero/SitecoreNationHero';
+import * as SitecoreNationHeader from 'src/components/sitecorenation-header/SitecoreNationHeader';
+import * as SitecoreNationForm from 'src/components/sitecorenation-form/SitecoreNationForm';
+import * as SitecoreNationFooter from 'src/components/sitecorenation-footer/SitecoreNationFooter';
+import * as SitecoreNationFeeAndTime from 'src/components/sitecorenation-fee-and-time/SitecoreNationFeeAndTime';
+import * as SitecoreNationContentBody from 'src/components/sitecorenation-content-body/SitecoreNationContentBody';
+import * as SitecoreNationConsentBanner from 'src/components/sitecorenation-consent-banner/SitecoreNationConsentBanner';
+import * as SitecoreNationAudiencePanel from 'src/components/sitecorenation-audience-panel/SitecoreNationAudiencePanel';
+import * as SitecoreNationAudienceHero from 'src/components/sitecorenation-audience-hero/SitecoreNationAudienceHero';
 import * as SelectedArticles from 'src/components/selected-articles/SelectedArticles';
 import * as SectionWrapper from 'src/components/section-wrapper/SectionWrapper';
 import * as SearchResults from 'src/components/search-results/SearchResults';
@@ -32,6 +48,25 @@ import * as CardViewSwitcher from 'src/components/non-sitecore/search/CardViewSw
 import * as ArticleHorizontalCard from 'src/components/non-sitecore/search/ArticleHorizontalCard';
 import * as ArticleCard from 'src/components/non-sitecore/search/ArticleCard';
 import * as Navigation from 'src/components/navigation/Navigation';
+import * as MazdaVehicleTiles from 'src/components/mazda-vehicle-tiles/MazdaVehicleTiles';
+import * as MazdaSplit from 'src/components/mazda-split/MazdaSplit';
+import * as MazdaSpacer from 'src/components/mazda-spacer/MazdaSpacer';
+import * as MazdaOwnerTools from 'src/components/mazda-owner-tools/MazdaOwnerTools';
+import * as MazdaModelNav from 'src/components/mazda-model-nav/MazdaModelNav';
+import * as MazdaKsaWhy from 'src/components/mazda-ksa-why/MazdaKsaWhy';
+import * as MazdaKsaServices from 'src/components/mazda-ksa-services/MazdaKsaServices';
+import * as MazdaKsaHero from 'src/components/mazda-ksa-hero/MazdaKsaHero';
+import * as MazdaKsaHeader from 'src/components/mazda-ksa-header/MazdaKsaHeader';
+import * as MazdaKsaFooter from 'src/components/mazda-ksa-footer/MazdaKsaFooter';
+import * as MazdaKsaFaq from 'src/components/mazda-ksa-faq/MazdaKsaFaq';
+import * as MazdaKsaApp from 'src/components/mazda-ksa-app/MazdaKsaApp';
+import * as MazdaHero from 'src/components/mazda-hero/MazdaHero';
+import * as MazdaHeader from 'src/components/mazda-header/MazdaHeader';
+import * as MazdaGallery from 'src/components/mazda-gallery/MazdaGallery';
+import * as MazdaFooter from 'src/components/mazda-footer/MazdaFooter';
+import * as MazdaFeatureCards from 'src/components/mazda-feature-cards/MazdaFeatureCards';
+import * as MazdaButtonBand from 'src/components/mazda-button-band/MazdaButtonBand';
+import * as MazdaBanner from 'src/components/mazda-banner/MazdaBanner';
 import * as LinkList from 'src/components/link-list/LinkList';
 import * as Image from 'src/components/image/Image';
 import * as HeroBanner from 'src/components/hero-banner/HeroBanner';
@@ -71,6 +106,18 @@ import * as AvercoreElectricTrip from 'src/components/avercore-electric-trip/Ave
 import * as AvercoreConsentBanner from 'src/components/avercore-consent-banner/AvercoreConsentBanner';
 import * as AvercoreCompareDeck from 'src/components/avercore-compare-deck/AvercoreCompareDeck';
 import * as AvercoreCallToAction from 'src/components/avercore-call-to-action/AvercoreCallToAction';
+import * as AstonMartinVehicleTiles from 'src/components/aston-martin-vehicle-tiles/AstonMartinVehicleTiles';
+import * as AstonMartinSplit from 'src/components/aston-martin-split/AstonMartinSplit';
+import * as AstonMartinSpacer from 'src/components/aston-martin-spacer/AstonMartinSpacer';
+import * as AstonMartinOwnerTools from 'src/components/aston-martin-owner-tools/AstonMartinOwnerTools';
+import * as AstonMartinModelNav from 'src/components/aston-martin-model-nav/AstonMartinModelNav';
+import * as AstonMartinHero from 'src/components/aston-martin-hero/AstonMartinHero';
+import * as AstonMartinHeader from 'src/components/aston-martin-header/AstonMartinHeader';
+import * as AstonMartinGallery from 'src/components/aston-martin-gallery/AstonMartinGallery';
+import * as AstonMartinFooter from 'src/components/aston-martin-footer/AstonMartinFooter';
+import * as AstonMartinFeatureCards from 'src/components/aston-martin-feature-cards/AstonMartinFeatureCards';
+import * as AstonMartinButtonBand from 'src/components/aston-martin-button-band/AstonMartinButtonBand';
+import * as AstonMartinBanner from 'src/components/aston-martin-banner/AstonMartinBanner';
 import * as ArticleListing from 'src/components/article-listing/ArticleListing';
 import * as ArticleDetails from 'src/components/article-details/ArticleDetails';
 
@@ -81,6 +128,22 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Title', { ...Title }],
   ['ThemeEditor', { ...ThemeEditor }],
   ['SocialFollow', { ...SocialFollow }],
+  ['SitecoreNationSteps', { ...SitecoreNationSteps }],
+  ['SitecoreNationServiceSearch', { ...SitecoreNationServiceSearch }],
+  ['SitecoreNationServiceCard', { ...SitecoreNationServiceCard }],
+  ['SitecoreNationSectorCards', { ...SitecoreNationSectorCards }],
+  ['SitecoreNationRequirements', { ...SitecoreNationRequirements }],
+  ['SitecoreNationQuickActions', { ...SitecoreNationQuickActions }],
+  ['SitecoreNationNewsCards', { ...SitecoreNationNewsCards }],
+  ['SitecoreNationHero', { ...SitecoreNationHero }],
+  ['SitecoreNationHeader', { ...SitecoreNationHeader }],
+  ['SitecoreNationForm', { ...SitecoreNationForm }],
+  ['SitecoreNationFooter', { ...SitecoreNationFooter }],
+  ['SitecoreNationFeeAndTime', { ...SitecoreNationFeeAndTime }],
+  ['SitecoreNationContentBody', { ...SitecoreNationContentBody }],
+  ['SitecoreNationConsentBanner', { ...SitecoreNationConsentBanner }],
+  ['SitecoreNationAudiencePanel', { ...SitecoreNationAudiencePanel }],
+  ['SitecoreNationAudienceHero', { ...SitecoreNationAudienceHero }],
   ['SelectedArticles', { ...SelectedArticles }],
   ['SectionWrapper', { ...SectionWrapper }],
   ['SearchResults', { ...SearchResults }],
@@ -104,6 +167,25 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['ArticleHorizontalCard', { ...ArticleHorizontalCard }],
   ['ArticleCard', { ...ArticleCard }],
   ['Navigation', { ...Navigation, componentType: 'client' }],
+  ['MazdaVehicleTiles', { ...MazdaVehicleTiles }],
+  ['MazdaSplit', { ...MazdaSplit }],
+  ['MazdaSpacer', { ...MazdaSpacer }],
+  ['MazdaOwnerTools', { ...MazdaOwnerTools }],
+  ['MazdaModelNav', { ...MazdaModelNav }],
+  ['MazdaKsaWhy', { ...MazdaKsaWhy }],
+  ['MazdaKsaServices', { ...MazdaKsaServices, componentType: 'client' }],
+  ['MazdaKsaHero', { ...MazdaKsaHero }],
+  ['MazdaKsaHeader', { ...MazdaKsaHeader, componentType: 'client' }],
+  ['MazdaKsaFooter', { ...MazdaKsaFooter }],
+  ['MazdaKsaFaq', { ...MazdaKsaFaq, componentType: 'client' }],
+  ['MazdaKsaApp', { ...MazdaKsaApp }],
+  ['MazdaHero', { ...MazdaHero }],
+  ['MazdaHeader', { ...MazdaHeader }],
+  ['MazdaGallery', { ...MazdaGallery }],
+  ['MazdaFooter', { ...MazdaFooter }],
+  ['MazdaFeatureCards', { ...MazdaFeatureCards }],
+  ['MazdaButtonBand', { ...MazdaButtonBand }],
+  ['MazdaBanner', { ...MazdaBanner }],
   ['LinkList', { ...LinkList }],
   ['Image', { ...Image }],
   ['HeroBanner', { ...HeroBanner }],
@@ -143,6 +225,18 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['AvercoreConsentBanner', { ...AvercoreConsentBanner }],
   ['AvercoreCompareDeck', { ...AvercoreCompareDeck }],
   ['AvercoreCallToAction', { ...AvercoreCallToAction }],
+  ['AstonMartinVehicleTiles', { ...AstonMartinVehicleTiles }],
+  ['AstonMartinSplit', { ...AstonMartinSplit }],
+  ['AstonMartinSpacer', { ...AstonMartinSpacer }],
+  ['AstonMartinOwnerTools', { ...AstonMartinOwnerTools }],
+  ['AstonMartinModelNav', { ...AstonMartinModelNav }],
+  ['AstonMartinHero', { ...AstonMartinHero }],
+  ['AstonMartinHeader', { ...AstonMartinHeader }],
+  ['AstonMartinGallery', { ...AstonMartinGallery }],
+  ['AstonMartinFooter', { ...AstonMartinFooter }],
+  ['AstonMartinFeatureCards', { ...AstonMartinFeatureCards }],
+  ['AstonMartinButtonBand', { ...AstonMartinButtonBand }],
+  ['AstonMartinBanner', { ...AstonMartinBanner }],
   ['ArticleListing', { ...ArticleListing }],
   ['ArticleDetails', { ...ArticleDetails }],
 ]);

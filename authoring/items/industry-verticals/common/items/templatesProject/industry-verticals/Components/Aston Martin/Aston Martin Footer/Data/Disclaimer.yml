@@ -1,0 +1,12 @@
+---
+ID: "3fe03e1d-fa18-5e83-a8cf-2ed28a727b2d"
+Parent: "c73908ef-97e1-59aa-8a9c-28111600611e"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Footer/Data/Disclaimer"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"

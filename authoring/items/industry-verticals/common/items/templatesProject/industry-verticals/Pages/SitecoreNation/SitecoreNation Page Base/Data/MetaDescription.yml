@@ -1,0 +1,12 @@
+---
+ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+Parent: "6e49d35e-7672-5f23-a346-612b272a35aa"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Pages/SitecoreNation/SitecoreNation Page Base/Data/MetaDescription"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"

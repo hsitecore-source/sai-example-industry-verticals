@@ -1,0 +1,37 @@
+---
+ID: "4143d281-e38b-53ee-a1a6-59cf020d565c"
+Parent: "23ea3812-1d13-5e0e-8b4e-c49bb96969f3"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/sitecorenation-transport/SitecoreNation/icon-maritime"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/4143D281E38B53EEA1A659CF020D565C.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "9607117f-a571-576b-aa2f-4411d78d5076"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTIiIGZpbGw9IiNGNEY4RjgiLz4KPHBhdGggZD0iTTkgMjhoMzBsLTQgOEgxM3oiIGZpbGw9IiMxMjNCNTYiLz48cmVjdCB4PSIxNiIgeT0iMTgiIHdpZHRoPSI4IiBoZWlnaHQ9IjEwIiBmaWxsPSIjMDBBNkEwIi8+PHJlY3QgeD0iMjUiIHk9IjIxIiB3aWR0aD0iNyIgaGVpZ2h0PSI3IiBmaWxsPSIjMDA3QTc2Ii8+CjxwYXRoIGQ9Ik04IDM5YzMtMiA1LTIgOCAwczUgMiA4IDAgNS0yIDggMCA1IDIgOCAwIiBzdHJva2U9IiMwMEE2QTAiIHN0cm9rZS13aWR0aD0iMiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9zdmc+Cg==
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 403
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: image/svg+xml
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: svg
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

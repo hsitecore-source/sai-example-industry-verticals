@@ -1,0 +1,23 @@
+---
+ID: "9b688e21-864a-5b72-ac10-0397e3cbce7f"
+Parent: "148e257a-f104-5e0a-ab88-b549c2396181"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/More/Manual Mazda CX-90"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda CX-90\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/cx-90/cx-90_8lp3ee23c.pdf\" anchor=\"\" target=\"_blank\" />"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "Owners Manual"

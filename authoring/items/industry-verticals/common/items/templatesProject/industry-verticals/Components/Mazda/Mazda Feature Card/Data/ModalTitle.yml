@@ -1,0 +1,12 @@
+---
+ID: "8a4bfe96-018e-5793-93f0-102ddee9f240"
+Parent: "00db1842-b238-5f6b-b56a-8c80d997b6f3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Feature Card/Data/ModalTitle"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"

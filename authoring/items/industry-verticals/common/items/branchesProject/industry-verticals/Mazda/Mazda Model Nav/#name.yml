@@ -1,0 +1,13 @@
+---
+ID: "06034be9-91a9-516e-a861-95f1bd75272f"
+Parent: "067d96eb-5c20-5047-b2dd-5b58e83e49c4"
+Template: "6d5e27fc-bbae-5006-a220-39f47e70ad53"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Model Nav/$name"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

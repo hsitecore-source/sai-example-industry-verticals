@@ -1,0 +1,30 @@
+---
+ID: "8a97896f-111a-5576-9b91-a02d0fe92af1"
+Parent: "a59807e5-02e3-552b-9023-298fad687426"
+Template: "b290f873-977a-5aac-bc7d-3f2fe5d26295"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Links/action operator-licence"
+SharedFields:
+- ID: "cfe19a1b-9274-5ca0-98e4-9dbd06699242"
+  Hint: Target
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{1E71A750-75CA-5485-AAD9-1C6F8B98C50D}\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "Apply for Transport Operator Licence"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "طلب ترخيص مشغّل نقل"

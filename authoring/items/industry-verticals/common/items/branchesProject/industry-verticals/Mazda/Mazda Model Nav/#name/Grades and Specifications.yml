@@ -1,0 +1,20 @@
+---
+ID: "92ed8dfc-76fb-5670-a8e8-ef2fdcf11f11"
+Parent: "06034be9-91a9-516e-a861-95f1bd75272f"
+Template: "b4e3c7ff-dc9f-5c9c-b308-4bc5d9d01a69"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Model Nav/$name/Grades and Specifications"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "f0d53fd5-19d7-5f4b-acee-a5469b815956"
+      Hint: Link
+      Value: "<link text=\"Grades and Specifications\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda3-hatchback/grades/\" anchor=\"\" target=\"\" />"

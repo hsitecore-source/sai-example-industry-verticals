@@ -1,0 +1,13 @@
+---
+ID: "bdf63a06-3a87-5e44-9185-9154a3f6081f"
+Parent: "b16ae9b0-39a7-5c00-a990-2bbef6dcdc77"
+Template: "645b3044-8698-5029-aa3a-342b93f581a8"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Owner Tools/$name"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

@@ -1,0 +1,45 @@
+---
+ID: "7f10c75c-cef9-5e6a-a574-d7a97008d578"
+Parent: "54e6bae2-7e2e-51e5-94ba-d815e319991b"
+Template: "dd839674-6d23-53b2-99f6-48f4b43ddaa3"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Panels/contractors"
+SharedFields:
+- ID: "d74ce5cb-376a-5bff-9de3-87c172cefedc"
+  Hint: Key
+  Value: "contractors"
+- ID: "2e53edc8-ed57-5476-8aa7-d668f0f527ee"
+  Hint: Services
+  Value: "{60B1E701-6E62-53A9-9DBB-CEE9F5574B5F}"
+- ID: "0105a304-541f-583c-ad8c-5f21cdd38d70"
+  Hint: Links
+  Value: "{11327EE8-C8DD-53B1-87BF-2B802E446B52}|{8F16E222-3537-5381-A6BB-7CC594B276FF}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "Road works services"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "Review the requirements for road works approval."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "خدمات أعمال الطرق"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "راجع متطلبات الموافقة على أعمال الطرق."

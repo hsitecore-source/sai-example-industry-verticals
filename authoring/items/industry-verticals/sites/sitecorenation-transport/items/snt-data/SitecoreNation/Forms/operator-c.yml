@@ -1,0 +1,30 @@
+---
+ID: "0862ed23-6eb5-5f19-aed2-29126b28e7da"
+Parent: "42d1e8d2-a3a8-569d-b752-2e61494cda20"
+Template: "1317bd04-b5b7-5539-be2a-3b56ba502015"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Forms/operator-c"
+SharedFields:
+- ID: "08e5747e-cba6-55c9-94a1-73b90c30e117"
+  Hint: Key
+  Value: "operator"
+- ID: "d1af04ce-16c3-5f39-84e7-7537331989a4"
+  Hint: Mode
+  Value: "native"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

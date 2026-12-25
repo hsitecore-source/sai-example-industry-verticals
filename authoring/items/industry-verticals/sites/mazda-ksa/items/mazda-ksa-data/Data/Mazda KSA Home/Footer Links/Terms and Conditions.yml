@@ -1,0 +1,20 @@
+---
+ID: "673c24e4-d60f-5d6e-8722-321aed91bc12"
+Parent: "7a1c441b-7db0-59d2-b74f-ebbd35a49e18"
+Template: "75696fad-9b8c-5c89-a2cd-1184c20e883a"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda KSA Home/Footer Links/Terms and Conditions"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"Terms & Conditions\" linktype=\"external\" url=\"https://www.bupa.com.sa/en/terms-of-use\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "cc19104f-b0a3-5e4e-80c2-4c66743b28b5"
+      Hint: Link
+      Value: "<link text=\"الأحكام والشروط\" linktype=\"external\" url=\"https://www.bupa.com.sa/ar/terms-of-use\" anchor=\"\" target=\"_blank\" />"

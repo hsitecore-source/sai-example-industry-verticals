@@ -1,0 +1,32 @@
+---
+ID: "48124003-507d-5557-a500-0b009c52d6fe"
+Parent: "a34dab2c-5bce-5dc0-8b46-ab6ab518099d"
+Template: "c5f2ef8d-c165-5d9c-a8dd-15a07bd5c205"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Feature Cards/$name/Noble Toughness"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "dc68af22-95f7-5368-8781-58952925b778"
+  Hint: Image
+  Value: "<image mediaid=\"{9B31901A-2A33-4CA4-941A-37960DA3E5B2}\" alt=\"Design concept: Noble Toughness\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "11c72f8b-91c4-5996-b68c-f3aebe601d6c"
+      Hint: Title
+      Value: "DESIGN CONCEPT: NOBLE TOUGHNESS"
+    - ID: "a5adb915-5774-54c9-9b30-b9f0f8355853"
+      Hint: Teaser
+      Value: "A commanding presence infused with intellect and sensuality—a design that stimulates the senses through beautiful, dynamic form."
+    - ID: "8a4bfe96-018e-5793-93f0-102ddee9f240"
+      Hint: ModalTitle
+      Value: "Design concept: Noble Toughness"
+    - ID: "7786e9a8-888c-5418-a895-de0e8702b7b0"
+      Hint: ModalCopy
+      Value: "A commanding presence infused with intellect and sensuality—a design that stimulates the senses through beautiful, dynamic form."

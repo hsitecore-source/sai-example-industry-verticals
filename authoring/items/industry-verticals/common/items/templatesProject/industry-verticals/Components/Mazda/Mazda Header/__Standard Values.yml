@@ -1,0 +1,27 @@
+---
+ID: "7e09fe0b-08d4-50e8-8497-01fcf1012056"
+Parent: "93d24174-abbd-52e3-a84a-428b696886f8"
+Template: "93d24174-abbd-52e3-a84a-428b696886f8"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Header/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {4D79A463-1396-532F-A55F-55A1FB65CFF9}
+- ID: "40df003d-f471-5cbb-80fb-1491bf6e2273"
+  Hint: Logo
+  Value: "<image mediaid=\"{382F7F51-6EE1-4272-9EB9-801F55BE75D3}\" alt=\"Mazda\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "ac977275-11a8-5d00-913e-4ddda81a06b5"
+      Hint: LogoLink
+      Value: "<link text=\"Mazda\" linktype=\"external\" url=\"/mazda-home\" anchor=\"\" target=\"\" />"
+    - ID: "5ec8a377-236a-5557-bc52-72ef9a79680d"
+      Hint: LanguageLink
+      Value: "<link text=\"AR\" linktype=\"external\" url=\"https://mazda.com.sa/ar/\" anchor=\"\" target=\"\" />"

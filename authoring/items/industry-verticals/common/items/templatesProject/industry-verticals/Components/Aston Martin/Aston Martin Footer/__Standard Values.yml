@@ -1,0 +1,22 @@
+---
+ID: "3cde9ad0-07a6-5784-8fd5-2a52254f4640"
+Parent: "4b40719b-117e-5810-b104-bd7fcf315983"
+Template: "4b40719b-117e-5810-b104-bd7fcf315983"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Aston Martin/Aston Martin Footer/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {1ABBBB94-6E2A-5BF0-A5DF-995D052330E4}
+    {F60BAE5D-4BA6-51A2-9F1E-95BBCBC6DBD8}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "447bbfad-fa89-5ec9-8648-506accd31ee5"
+      Hint: Copyright
+      Value: "© Aston Martin Saudi Arabia 2026"

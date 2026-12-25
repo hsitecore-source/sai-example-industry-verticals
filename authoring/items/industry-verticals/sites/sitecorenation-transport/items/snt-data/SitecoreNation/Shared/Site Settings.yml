@@ -1,0 +1,42 @@
+---
+ID: "fb0e8ab6-db31-57d0-b970-28c292e62593"
+Parent: "ca2b33d7-dc8a-5909-a970-829fb6c29bdb"
+Template: "1e99524b-e9b0-58ca-98f8-d965f0655862"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Site Settings"
+SharedFields:
+- ID: "376a1a98-3a0b-5f6f-9867-2ed71afbb4c8"
+  Hint: Logo
+  Value: "<image mediaid=\"{45206112-9083-555A-9E41-8D960776CF64}\" alt=\"\" />"
+- ID: "37e6ce99-41e3-5f54-a672-b6bab7799187"
+  Hint: NavLinks
+  Value: "{6AF4772C-0E71-51F4-B246-1A1E1B02420C}|{5827A240-AC11-5F4A-8281-CD9CD4889D53}|{38AA723C-8EFE-5108-BAC8-2235B75526AD}|{E7E0DE63-3D7B-52AD-A11F-265429C6B2BB}"
+- ID: "43a6b710-7940-53ac-8cfd-3e6d78e56866"
+  Hint: FooterLinks
+  Value: "{6AF4772C-0E71-51F4-B246-1A1E1B02420C}|{5827A240-AC11-5F4A-8281-CD9CD4889D53}|{38AA723C-8EFE-5108-BAC8-2235B75526AD}|{E7E0DE63-3D7B-52AD-A11F-265429C6B2BB}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "51a5460b-ffc6-5554-939b-90d624f462ff"
+      Hint: Name
+      Value: "Ministry of Transport"
+    - ID: "f28364c8-8cc4-5d64-b155-dc7d1048dc64"
+      Hint: DemoNotice
+      Value: "This is a fictional government demo. Services are for demonstration only."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "51a5460b-ffc6-5554-939b-90d624f462ff"
+      Hint: Name
+      Value: "وزارة النقل"
+    - ID: "f28364c8-8cc4-5d64-b155-dc7d1048dc64"
+      Hint: DemoNotice
+      Value: "هذه جهة حكومية خيالية. الخدمات لأغراض العرض التجريبي فقط."

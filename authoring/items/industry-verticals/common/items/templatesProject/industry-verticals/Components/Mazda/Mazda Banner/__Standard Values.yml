@@ -1,0 +1,29 @@
+---
+ID: "ac52b0b6-1088-50f5-9d03-025c76c1ce86"
+Parent: "c8eecdb8-f876-5d0f-8538-6c3a0d49f311"
+Template: "c8eecdb8-f876-5d0f-8538-6c3a0d49f311"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Banner/__Standard Values"
+SharedFields:
+- ID: "ee12c63b-ed2c-5f6f-abd3-f6f1495e1782"
+  Hint: BackgroundImage
+  Value: "<image mediaid=\"{8151C132-8B05-4B00-B5E1-F74FD3BDA9D4}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "20b07f0b-2631-55c8-b634-8b57d9e61d2e"
+      Hint: Title
+      Value: "Get all the facts and figures in one place"
+    - ID: "346286ce-73a5-5bd7-ae45-46eb2c41a7cd"
+      Hint: Copy
+      Value: "Please use Ctrl + F keys simultaneously to search keywords, topics in the following PDF files."
+    - ID: "b4a3762a-85d2-5a06-b849-601269a47cc4"
+      Hint: PrimaryLink
+      Value: "<link text=\"Owners Manual\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/mazda3/mazda3_8lr5ee23d.pdf\" anchor=\"\" target=\"_blank\" />"
+    - ID: "0391de98-f27e-5fbe-9f64-d05394a51ed5"
+      Hint: SecondaryLink
+      Value: "<link text=\"Mazda Connect Manual\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/mzdconnect/gen_mzdconnect_en_v1/index.html\" anchor=\"\" target=\"_blank\" />"

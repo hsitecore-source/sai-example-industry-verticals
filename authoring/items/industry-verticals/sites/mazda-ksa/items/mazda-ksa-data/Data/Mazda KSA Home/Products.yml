@@ -1,0 +1,20 @@
+---
+ID: "a2b32ca6-b73f-5bda-9c95-f1f710f14cb4"
+Parent: "76fb339b-5ea1-5618-8722-3851b16bc9f6"
+Template: "b201f19f-c96f-558c-a542-aa1eef8ed540"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda KSA Home/Products"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261030T090000Z
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261030T090000Z

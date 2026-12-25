@@ -1,0 +1,23 @@
+---
+ID: "75216da5-df96-50ce-b766-70e4051de7a6"
+Parent: "d45c1e7e-a581-5ad8-ad13-fb39a16780d5"
+Template: "3a960baa-e952-5473-950f-ca642c2b3ddd"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Gallery/$name/Colour 48T"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "5f134509-ab8f-5678-8b0e-ea65367cc269"
+  Hint: Image
+  Value: "<image mediaid=\"{A1BC5B94-B72D-4692-B327-C96E9289E0ED}\" alt=\"48T\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "29914d0b-8177-56e4-ac61-8250a3eab01b"
+      Hint: Caption
+      Value: "48T"

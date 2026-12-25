@@ -1,0 +1,12 @@
+---
+ID: "3e8d12d8-dd73-5b23-9cce-57d56c51165b"
+Parent: "853ff5d7-8974-59f4-b6b6-56cf522b1097"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda KSA/Mazda KSA Services/Data/Title"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

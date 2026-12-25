@@ -1,0 +1,23 @@
+---
+ID: "8e2283f6-4a37-515b-abf1-1f9b0a5f4bc0"
+Parent: "fa108aec-200f-5cc2-9411-666b306b5a25"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Mazda/Mazda Header/$name/Why Mazda/Mazda 100th Anniversary"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda 100th Anniversay\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/\" anchor=\"\" target=\"_blank\" />"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "WHY MAZDA"

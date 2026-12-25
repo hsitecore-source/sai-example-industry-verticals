@@ -1,0 +1,26 @@
+---
+ID: "4ef599f3-ea5e-5934-9ebf-3745e0f8d581"
+Parent: "6d666122-889a-52b4-9c21-3a800964eac9"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/Why Mazda/About Us"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"About Us\" linktype=\"external\" url=\"https://mazda.com.sa/about-us/\" anchor=\"\" target=\"\" />"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "MAZDA SAUDI ARABIA"
+    - ID: "ac614e28-8d7d-55b7-a5a5-ada92ad529c9"
+      Hint: Description
+      Value: "The city of Jeddah - the bride of the Red Sea and the commercial capital of the Kingdom of Saudi Arabia, is also the home of the country's first automobile distributor, Haji Husein Alireza & Co. Ltd."

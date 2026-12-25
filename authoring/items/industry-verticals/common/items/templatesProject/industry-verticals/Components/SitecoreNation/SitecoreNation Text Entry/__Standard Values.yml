@@ -1,0 +1,13 @@
+---
+ID: "90c99c90-47b9-5813-83ee-b43ac0a8858f"
+Parent: "a6597973-c00a-5ef1-a836-9cae51a62b0c"
+Template: "a6597973-c00a-5ef1-a836-9cae51a62b0c"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Text Entry/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

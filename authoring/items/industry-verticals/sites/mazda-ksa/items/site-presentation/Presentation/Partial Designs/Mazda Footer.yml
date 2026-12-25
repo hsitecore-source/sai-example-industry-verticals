@@ -1,0 +1,31 @@
+---
+ID: "ff69dcf4-7915-5bfc-b10a-813eae9fc319"
+Parent: "c371cd50-adc1-56b4-898a-1325df024b74"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Presentation/Partial Designs/Mazda Footer"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: "mazda-footer"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s" p:p="1">
+      <d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{B4B210D6-8BAF-5871-A396-7D45AEA3513F}"
+          p:before="*"
+          s:ds="{1D015C55-6953-5297-B12F-07BE74709040}"
+          s:id="{B3CFDDBA-9A1A-56CE-B303-F181C9E222A6}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+          s:ph="headless-footer" />
+      </d>
+    </r>
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

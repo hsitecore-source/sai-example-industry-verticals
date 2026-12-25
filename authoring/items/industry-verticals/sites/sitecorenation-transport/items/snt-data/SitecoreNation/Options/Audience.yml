@@ -1,0 +1,20 @@
+---
+ID: "e71a6c76-003a-5b4f-aaa6-4b8d29f215c6"
+Parent: "7183807c-284a-5450-907b-de3655885691"
+Template: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Options/Audience"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"

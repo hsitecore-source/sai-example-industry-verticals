@@ -1,0 +1,26 @@
+---
+ID: "8e6d267e-dd97-5c26-91c9-07fcb578153c"
+Parent: "71ab0c99-f809-5045-a4a5-83ced84c11d7"
+Template: "a6597973-c00a-5ef1-a836-9cae51a62b0c"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Requirements/violations 1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "fa453f56-350c-53c5-bc1c-db2e1add8e3b"
+      Hint: Text
+      Value: "Demo reference SN-V-001"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "fa453f56-350c-53c5-bc1c-db2e1add8e3b"
+      Hint: Text
+      Value: "الرقم المرجعي التجريبي SN-V-001"

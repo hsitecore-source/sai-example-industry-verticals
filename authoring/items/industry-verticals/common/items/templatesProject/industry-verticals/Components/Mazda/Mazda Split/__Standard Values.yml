@@ -1,0 +1,26 @@
+---
+ID: "0e463d24-4797-5d64-b91d-1f923129f753"
+Parent: "fa93fc11-3331-5c71-a80f-6e41be06a398"
+Template: "fa93fc11-3331-5c71-a80f-6e41be06a398"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Split/__Standard Values"
+SharedFields:
+- ID: "47ed8ded-6e5f-5e4c-b19a-ad6749f486d9"
+  Hint: Image
+  Value: "<image mediaid=\"{2BDF8D71-492C-4A7C-B275-D9B61287998D}\" alt=\"Mazda Digital Museum Rev\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "3cbaa891-11d3-5a8f-a839-e5d10460b9f4"
+      Hint: Title
+      Value: "Mazda 100 Years Through Past Models"
+    - ID: "6cb78310-02b7-53ff-b044-4bc1e12e0127"
+      Hint: Copy
+      Value: "<p>You may have seen it on the road or it may have been a part of your life. Why not try to find your favorite Mazda in our gallery?</p>"
+    - ID: "64048f5f-fec1-5878-b70f-6cd357695f3f"
+      Hint: CtaLink
+      Value: "<link text=\"Explore Now\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/virtual_museum/classics/\" anchor=\"\" target=\"_blank\" />"

@@ -1,0 +1,13 @@
+---
+ID: "5c34da0a-f82e-510f-bfbc-4ff11527a90b"
+Parent: "3a960baa-e952-5473-950f-ca642c2b3ddd"
+Template: "3a960baa-e952-5473-950f-ca642c2b3ddd"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Gallery Image/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

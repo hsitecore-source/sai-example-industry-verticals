@@ -1,0 +1,57 @@
+---
+ID: "a5c2aa68-335e-50ac-a67a-4ac51f144c4d"
+Parent: "fa570caf-8685-561f-a896-64bb8fa3a00f"
+Template: "f3d64e8a-be6e-5dcf-8831-6f4b7e4c159e"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Sectors/maritime"
+SharedFields:
+- ID: "b69b1dce-7b19-51f7-a88c-ed238316f31f"
+  Hint: Key
+  Value: "maritime"
+- ID: "cfc22cec-96d8-5ac9-88da-7a3443ea7df6"
+  Hint: Icon
+  Value: "<image mediaid=\"{4143D281-E38B-53EE-A1A6-59CF020D565C}\" alt=\"\" />"
+- ID: "3d2cd1c4-8c67-5f53-a5ab-ff094e9136b0"
+  Hint: Image
+  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "Maritime transport"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "Information about maritime transport."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>Information about maritime transport.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "Container ship and cranes at a seaport"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf13e14d-6ca7-58c1-bbe4-147104fcee10"
+      Hint: Title
+      Value: "النقل البحري"
+    - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
+      Hint: Summary
+      Value: "معلومات عن النقل البحري."
+    - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
+      Hint: Body
+      Value: "<p>معلومات عن النقل البحري.</p>"
+    - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
+      Hint: ImageAlt
+      Value: "سفينة حاويات ورافعات في ميناء بحري"

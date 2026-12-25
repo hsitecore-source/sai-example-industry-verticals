@@ -1,0 +1,1858 @@
+/*
+ * Aston Martin components: a separate copy of the Mazda component set (same fields), restyled to match
+ * astonmartinsaudiarabia.com (captured 18 Dec 2026). The Aston Martin theme block at the end of this file
+ * overrides the copied Mazda look. Scoped under .aston-martin, so Mazda styling is not affected.
+ * AstonMartinSans / AstonMartinFlare are self-hosted from src/assets/fonts/aston-martin for this demo only.
+ */
+.aston-martin {
+  --am-ink: #101010;
+  --am-charcoal: #2b2b2b;
+  --am-grey: #999999;
+  --am-silver: #d5d5d5;
+  --am-muted: #e7e7e7;
+  --am-light: #f5f5f5;
+  --am-white: #ffffff;
+  --am-error: #910a2d;
+  --am-container: 1200px;
+  --am-radius: 3px;
+  --am-track: 0.2em;
+  --am-header-h: 125px;
+
+  color: var(--am-ink);
+  font-family: 'AstonMartinSans', 'Cairo', system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.aston-martin :is(h1, h2, h3, h4, h5, h6, p, li, a, button, span, figcaption) {
+  font-family: inherit;
+  letter-spacing: inherit;
+}
+
+/* The site theme colours headings and paragraphs globally; AstonMartin text follows its section (e.g. white on images) */
+.aston-martin :is(h1, h2, h3, h4, h5, h6, p) {
+  color: inherit;
+}
+
+.aston-martin *,
+.aston-martin *::before,
+.aston-martin *::after {
+  box-sizing: border-box;
+}
+
+.aston-martin a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.aston-martin img {
+  display: block;
+  max-width: 100%;
+}
+
+.aston-martin .is-empty-hint,
+.am-empty .is-empty-hint {
+  display: block;
+  padding: 24px;
+  border: 1px dashed var(--am-grey);
+  color: var(--am-grey);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* ---------- buttons (primary-dark / primary-light / secondary-dark) ---------- */
+.aston-martin .am-btn {
+  display: inline-block;
+  min-width: 170px;
+  max-width: 300px;
+  padding: 14px 23px;
+  border: 2px solid var(--am-ink);
+  border-radius: var(--am-radius);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: var(--am-track);
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+
+.aston-martin .am-btn--dark {
+  background: var(--am-ink);
+  color: var(--am-white);
+}
+
+.aston-martin .am-btn--dark:hover {
+  background: var(--am-white);
+  color: var(--am-ink);
+}
+
+.aston-martin .am-btn--grey {
+  background: var(--am-grey);
+  border-color: var(--am-grey);
+  color: var(--am-ink);
+}
+
+.aston-martin .am-btn--grey:hover {
+  background: var(--am-white);
+  border-color: var(--am-white);
+}
+
+.aston-martin .am-btn--outline {
+  background: transparent;
+  color: var(--am-ink);
+}
+
+.aston-martin .am-btn--outline:hover {
+  background: var(--am-ink);
+  color: var(--am-white);
+}
+
+/* ---------- header ---------- */
+.am-header {
+  position: relative;
+  z-index: 60;
+}
+
+.am-header__bar {
+  background: var(--am-charcoal);
+  height: var(--am-header-h);
+  padding: 0 15px;
+}
+
+.am-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  max-width: var(--am-container);
+  margin: 0 auto;
+  padding: 0 45px;
+}
+
+.am-header__logo-link {
+  display: block;
+  flex: none;
+}
+
+.aston-martin .am-header__logo {
+  width: 68px;
+  height: auto;
+}
+
+.am-header__menus {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.am-header__upper,
+.am-header__lower ul,
+.am-header__utility {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.am-header__upper {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 28px;
+  text-transform: uppercase;
+  color: var(--am-grey);
+}
+
+.am-header__upper a:hover {
+  color: var(--am-white);
+}
+
+.am-header__lang {
+  display: flex;
+  gap: 12px;
+}
+
+.am-header__lang-current {
+  color: var(--am-white);
+}
+
+.aston-martin .am-header__menu-btn {
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--am-silver);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 28px;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-header__menu-btn:hover,
+.aston-martin .am-header__menu-btn.is-open {
+  color: var(--am-white);
+  border-bottom-color: var(--am-white);
+}
+
+.aston-martin .am-header__burger {
+  display: none;
+  flex-direction: column;
+  gap: 6px;
+  width: 28px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.am-header__burger span {
+  display: block;
+  height: 2px;
+  background: var(--am-white);
+}
+
+/* mega-menu flyout */
+.am-flyout {
+  position: absolute;
+  top: var(--am-header-h);
+  left: 0;
+  right: 0;
+  background: var(--am-light);
+  border-bottom: 1px solid var(--am-silver);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+}
+
+.am-flyout__inner {
+  max-width: var(--am-container);
+  margin: 0 auto;
+  padding: 40px 60px;
+}
+
+.aston-martin .am-flyout__close {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  width: 24px;
+  height: 24px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.am-flyout__close::before,
+.am-flyout__close::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: var(--am-ink);
+  transform: rotate(45deg);
+}
+
+.am-flyout__close::after {
+  transform: rotate(-45deg);
+}
+
+.am-flyout__grid {
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.am-flyout__grid--vehicles {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.am-flyout__grid--icons {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.am-flyout__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.am-flyout__media {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 120px;
+}
+
+.aston-martin .am-flyout__image {
+  width: auto;
+  max-height: 120px;
+  object-fit: contain;
+}
+
+.am-flyout__grid--icons .am-flyout__image {
+  max-height: 90px;
+}
+
+.am-flyout__label {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.am-flyout__subtitle {
+  color: var(--am-grey);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.am-flyout__card:hover .am-flyout__label {
+  text-decoration: underline;
+}
+
+.am-flyout__columns {
+  display: flex;
+  gap: 60px;
+}
+
+.am-flyout__column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.aston-martin .am-flyout__title {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.aston-martin .am-flyout__description {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.aston-martin .am-flyout__link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+}
+
+.aston-martin .am-flyout__link:hover {
+  text-decoration: underline;
+}
+
+/* mobile menu */
+.am-mobile {
+  position: absolute;
+  top: var(--am-header-h);
+  left: 0;
+  right: 0;
+  max-height: calc(100vh - var(--am-header-h));
+  overflow-y: auto;
+  background: var(--am-charcoal);
+  color: var(--am-silver);
+  padding: 8px 24px 24px;
+}
+
+.am-mobile__group {
+  border-bottom: 1px solid #3d3d3d;
+}
+
+.am-mobile__group summary {
+  padding: 16px 0;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.am-mobile ul {
+  margin: 0;
+  padding: 0 0 12px;
+  list-style: none;
+}
+
+.am-mobile li a {
+  display: block;
+  padding: 8px 0;
+  font-size: 0.875rem;
+}
+
+.am-mobile__utility {
+  padding-top: 12px !important;
+  color: var(--am-grey);
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+/* ---------- hero ---------- */
+.am-hero {
+  position: relative;
+  min-height: 643px;
+  overflow: hidden;
+  color: var(--am-white);
+}
+
+.am-hero__media {
+  position: absolute;
+  inset: 0;
+}
+
+.aston-martin .am-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.aston-martin .am-hero__image--mobile {
+  display: none;
+}
+
+.am-hero__inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 643px;
+  padding: 60px 20px 40px;
+  text-align: center;
+}
+
+.aston-martin .am-hero__pre-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.54;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-hero__title {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: 500;
+  letter-spacing: var(--am-track);
+  line-height: 1.18;
+  text-transform: uppercase;
+}
+
+/* ---------- vehicle tiles ---------- */
+.am-tiles {
+  padding: 0;
+}
+
+.am-band--light,
+.am-tiles.am-band--light {
+  background: var(--am-light);
+}
+
+.am-tiles__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.am-tile__link {
+  display: block;
+  height: 100%;
+}
+
+.am-tile__media {
+  display: block;
+  overflow: hidden;
+}
+
+.aston-martin .am-tile__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 420;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.am-tile__link:hover .am-tile__image {
+  transform: scale(1.04);
+}
+
+.am-tile__content {
+  display: block;
+  padding: 24px 16px 36px;
+  text-align: center;
+}
+
+.aston-martin .am-tile__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.54;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-tile__copy {
+  margin: 4px 0 0;
+  font-size: 0.875rem;
+}
+
+/* ---------- 60/40 split ---------- */
+.am-split {
+  position: relative;
+  display: flex;
+  background: var(--am-muted);
+  overflow: hidden;
+}
+
+.am-split--side {
+  min-height: 411px;
+}
+
+.am-split--side .am-split__media {
+  flex: 0 0 60%;
+  order: 2;
+}
+
+.am-split--side.am-split--image-left .am-split__media {
+  order: 0;
+}
+
+.am-split--side .am-split__content {
+  flex: 0 0 40%;
+  order: 1;
+}
+
+.aston-martin .am-split--side .am-split__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.am-split--background {
+  min-height: 726px;
+  align-items: center;
+}
+
+.am-split--background .am-split__media {
+  position: absolute;
+  inset: 0;
+}
+
+.aston-martin .am-split--background .am-split__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.am-split--background .am-split__content {
+  position: relative;
+  width: 40%;
+  margin-inline-start: max(5%, calc((100% - var(--am-container)) / 2));
+}
+
+.am-split--background.am-split--image-left .am-split__content {
+  margin-inline-start: auto;
+  margin-inline-end: max(5%, calc((100% - var(--am-container)) / 2));
+}
+
+.am-split__content {
+  display: flex;
+  align-items: center;
+}
+
+.am-split__content-inner {
+  padding: 60px 45px;
+}
+
+.aston-martin .am-split__pre-title {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.aston-martin .am-split__title {
+  margin: 0 0 20px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-split__copy,
+.aston-martin .am-split__copy p {
+  margin: 0 0 30px;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  line-height: 1.75;
+}
+
+.am-split--light {
+  color: var(--am-white);
+}
+
+.am-split--light.am-split--background .am-split__content-inner,
+.am-banner__inner {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- owners tools ---------- */
+.am-tools {
+  background: var(--am-muted);
+  padding: 60px 20px 70px;
+}
+
+.am-tools__header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.aston-martin .am-tools__heading {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.75;
+  text-transform: uppercase;
+}
+
+.am-tools__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: var(--am-container);
+  margin: 0 auto;
+}
+
+.am-tool {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.am-tool__icon {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  height: 120px;
+  margin-bottom: 12px;
+}
+
+.aston-martin .am-tool__icon img {
+  width: auto;
+  max-height: 110px;
+}
+
+.aston-martin .am-tool__title {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 2.8;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-tool__copy {
+  flex: 1;
+  margin: 0 0 12px;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.aston-martin .am-tool__cta {
+  padding: 10px 0;
+  color: var(--am-grey);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 25px;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-tool__cta:hover {
+  color: var(--am-ink);
+}
+
+/* ---------- spacer ---------- */
+.am-spacer {
+  position: relative;
+  height: 80px;
+  background: var(--am-light);
+}
+
+.am-spacer--muted {
+  background: var(--am-muted);
+}
+
+.am-spacer__hint {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--am-grey);
+  font-size: 0.75rem;
+}
+
+/* ---------- model sub-navigation ---------- */
+.am-model-nav {
+  position: sticky;
+  top: var(--am-header-h);
+  z-index: 40;
+  background: var(--am-white);
+  border-bottom: 1px solid var(--am-silver);
+}
+
+.am-model-nav__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: var(--am-container);
+  min-height: 65px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.am-model-nav__links {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aston-martin .am-model-nav__link {
+  display: block;
+  padding: 0 12px;
+  border-inline-start: 1px solid var(--am-silver);
+  color: var(--am-grey);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.am-model-nav__links li:first-child .am-model-nav__link {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.aston-martin .am-model-nav__link.is-active,
+.aston-martin .am-model-nav__link:hover {
+  color: var(--am-ink);
+}
+
+.am-model-nav__mobile {
+  display: none;
+}
+
+/* ---------- gallery ---------- */
+.am-gallery {
+  background: var(--am-light);
+  padding: 40px 10px 10px;
+}
+
+.am-gallery__header {
+  text-align: center;
+}
+
+.aston-martin .am-gallery__title {
+  margin: 0 0 24px;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.am-gallery__tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--am-silver);
+}
+
+.aston-martin .am-gallery__tab {
+  margin-bottom: -1px;
+  padding: 10px 52px;
+  border-bottom: 3px solid var(--am-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.am-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+.aston-martin .am-gallery__item {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.aston-martin .am-gallery__image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1840 / 1080;
+  object-fit: cover;
+}
+
+.am-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(0, 0, 0, 0.92);
+  color: var(--am-white);
+}
+
+.am-lightbox__figure {
+  max-width: min(1024px, 86vw);
+  margin: 0;
+  text-align: center;
+}
+
+.aston-martin .am-lightbox__image {
+  width: 100%;
+  height: auto;
+}
+
+.am-lightbox__figure figcaption {
+  margin-top: 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+}
+
+.aston-martin .am-lightbox__close,
+.aston-martin .am-lightbox__nav {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--am-white);
+}
+
+.aston-martin .am-lightbox__close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  width: 28px;
+  height: 28px;
+}
+
+.am-lightbox__close::before,
+.am-lightbox__close::after {
+  content: '';
+  position: absolute;
+  top: 13px;
+  left: 0;
+  width: 28px;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+
+.am-lightbox__close::after {
+  transform: rotate(-45deg);
+}
+
+.aston-martin .am-lightbox__nav {
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+
+.am-lightbox__nav::before {
+  content: '';
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: auto;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.am-lightbox__nav--prev::before {
+  transform: rotate(-135deg);
+}
+
+/* ---------- full-width banner ---------- */
+.am-banner {
+  position: relative;
+  min-height: 307px;
+  overflow: hidden;
+  background: var(--am-charcoal);
+  color: var(--am-white);
+}
+
+.am-banner__media {
+  position: absolute;
+  inset: 0;
+}
+
+.aston-martin .am-banner__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.am-banner__inner {
+  position: relative;
+  max-width: var(--am-container);
+  margin: 0 auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.aston-martin .am-banner__pre-title {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+
+.aston-martin .am-banner__title {
+  margin: 0;
+  padding: 20px 0;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-banner__copy {
+  margin: 0 0 30px;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.am-banner__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* ---------- footer ---------- */
+.am-footer {
+  background: var(--am-charcoal);
+  color: var(--am-light);
+  padding: 10px;
+}
+
+.am-footer__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  max-width: var(--am-container);
+  margin: 0 auto;
+  padding: 40px 20px 30px;
+  text-align: center;
+}
+
+.am-footer__social {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.aston-martin .am-footer__social-icon {
+  width: auto;
+  height: 20px;
+  opacity: 0.9;
+}
+
+.am-footer__social a:hover .am-footer__social-icon {
+  opacity: 1;
+  filter: brightness(1.6);
+}
+
+.am-footer__apps {
+  display: flex;
+  gap: 10px;
+}
+
+.aston-martin .am-footer__badge {
+  width: 150px;
+  height: auto;
+}
+
+.am-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.am-footer__nav a,
+.aston-martin .am-footer__copyright {
+  color: var(--am-grey);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  line-height: 25px;
+  text-transform: uppercase;
+}
+
+.am-footer__nav a:hover {
+  color: var(--am-white);
+}
+
+.aston-martin .am-footer__copyright {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.aston-martin .am-footer__disclaimer {
+  max-width: 760px;
+  margin: 0;
+  color: var(--am-grey);
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+}
+
+.aston-martin .am-footer__distributor {
+  width: 220px;
+  height: auto;
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+/* ---------- responsive (source breakpoints 960 / 768) ---------- */
+@media (max-width: 959px) {
+  .aston-martin {
+    --am-header-h: 80px;
+  }
+
+  .am-header__inner {
+    padding: 0 10px;
+  }
+
+  .aston-martin .am-header__logo {
+    width: 48px;
+  }
+
+  .am-header__menus {
+    display: none;
+  }
+
+  .aston-martin .am-header__burger {
+    display: flex;
+  }
+
+  .am-flyout {
+    display: none;
+  }
+
+  .am-tools__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .am-split--background .am-split__content {
+    width: 60%;
+  }
+}
+
+@media (max-width: 767px) {
+  .am-hero,
+  .am-hero__inner {
+    min-height: 560px;
+  }
+
+  .aston-martin .am-hero__image--desktop {
+    display: none;
+  }
+
+  .aston-martin .am-hero__image--mobile {
+    display: block;
+  }
+
+  .aston-martin .am-hero__title {
+    font-size: 1.75rem;
+  }
+
+  .am-tiles__grid,
+  .am-gallery__grid,
+  .am-tools__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .am-split,
+  .am-split--background {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  .am-split--side .am-split__media,
+  .am-split--side .am-split__content {
+    flex-basis: auto;
+    order: 0;
+  }
+
+  .am-split--background .am-split__media {
+    position: relative;
+  }
+
+  .am-split--background .am-split__content {
+    width: 100%;
+    margin: 0;
+  }
+
+  .am-split--light {
+    color: var(--am-ink);
+  }
+
+  .am-model-nav__mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 56px;
+    padding: 0 20px;
+  }
+
+  .am-model-nav__mobile-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: var(--am-track);
+    text-transform: uppercase;
+  }
+
+  .aston-martin .am-model-nav__toggle {
+    width: 16px;
+    height: 16px;
+    border: 0;
+    border-right: 2px solid var(--am-ink);
+    border-bottom: 2px solid var(--am-ink);
+    background: none;
+    transform: rotate(45deg);
+    cursor: pointer;
+  }
+
+  .aston-martin .am-model-nav__toggle.is-open {
+    transform: rotate(-135deg);
+  }
+
+  .am-model-nav__container {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 12px 20px 20px;
+  }
+
+  .am-model-nav__container.is-open {
+    display: flex;
+  }
+
+  .am-model-nav__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .aston-martin .am-model-nav__link {
+    padding: 0;
+    border: 0;
+  }
+}
+
+/* ---------- Feature cards (image + title + teaser, 50/50 lightbox) ---------- */
+.aston-martin.am-feature-cards {
+  padding: 30px 12px 0;
+}
+.aston-martin .am-feature-cards__title {
+  margin: 0 0 30px;
+  text-align: center;
+  font-size: 1.5625rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+.aston-martin .am-feature-cards__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.aston-martin .am-feature-card {
+  text-align: center;
+}
+.aston-martin .am-feature-card__trigger {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.aston-martin .am-feature-card__media {
+  aspect-ratio: 439 / 320;
+  overflow: hidden;
+}
+.aston-martin .am-feature-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.aston-martin .am-feature-card__trigger:hover .am-feature-card__image {
+  transform: scale(1.04);
+}
+.aston-martin .am-feature-card__title {
+  margin: 30px 20px 15px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+.aston-martin .am-feature-card__teaser {
+  margin: 0 30px 40px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.aston-martin .am-feature-card__modal-fields {
+  margin: 0 20px 30px;
+  padding: 10px;
+  border: 1px dashed var(--am-grey);
+  font-size: 0.8125rem;
+  text-align: start;
+}
+.am-lightbox--split {
+  padding: 40px;
+}
+.am-split-modal {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: min(1100px, 92vw);
+  max-height: 86vh;
+  background: var(--am-white);
+  color: var(--am-ink);
+}
+.aston-martin .am-split-modal__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.am-split-modal__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 45px;
+  overflow: auto;
+}
+.aston-martin .am-split-modal__title {
+  margin: 0 0 20px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: var(--am-track);
+  text-transform: uppercase;
+}
+.aston-martin .am-split-modal__copy {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+@media (max-width: 767px) {
+  .aston-martin .am-feature-cards__grid,
+  .am-split-modal {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Button band ---------- */
+.aston-martin.am-button-band {
+  display: flex;
+  justify-content: center;
+  padding: 45px 20px;
+  background: var(--am-white);
+}
+.aston-martin.am-button-band--muted {
+  background: var(--am-light);
+}
+
+/* =====================================================================================
+ * Aston Martin theme (tokens from astonmartinsaudiarabia.com css/style.css :root)
+ * ===================================================================================== */
+@font-face {
+  font-family: 'AstonMartinSans';
+  src: url('../fonts/aston-martin/AstonMartinSans_Lt.woff2') format('woff2');
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'AstonMartinSans';
+  src: url('../fonts/aston-martin/AstonMartinSans_Rg.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'AstonMartinSans';
+  src: url('../fonts/aston-martin/AstonMartinSans_Md.woff2') format('woff2');
+  font-weight: 500 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'AstonMartinFlare';
+  src: url('../fonts/aston-martin/AstonMartinFlare_Rg.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.aston-martin {
+  --am-green: #00665e;
+  --am-green-hover: #005750;
+  --am-green-pressed: #004944;
+  --am-green-tint: #e6f0ef;
+  --am-black: #000000;
+  --am-dark: #121212;
+  --am-dark-2: #252525;
+  --am-stone: #f4f4f2;
+  --am-ink: #121212;
+  --am-white: #ffffff;
+  --am-radius: 2px;
+  --am-track: normal;
+  --am-container: 1280px;
+  --am-header-h: 86px;
+  --am-flare: 'AstonMartinFlare', 'Cairo', Georgia, serif;
+  font-family: 'AstonMartinSans', 'Cairo', system-ui, sans-serif;
+  font-weight: 400;
+  color: var(--am-ink);
+}
+[dir='rtl'] .aston-martin,
+[dir='rtl'] .aston-martin :is(h1, h2, h3, h4, h5, h6, p, li, a, button, span) {
+  font-family: 'Cairo', 'AstonMartinSans', system-ui, sans-serif;
+}
+.aston-martin :is(h1, h2, h3, h4) {
+  font-family: var(--am-flare);
+  font-weight: 400;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+/* Buttons: 2px radius, green on light, white on dark */
+.aston-martin .am-btn {
+  border-radius: var(--am-radius);
+  letter-spacing: normal;
+  text-transform: none;
+  font-size: 16px;
+  font-weight: 400;
+  min-height: 48px;
+  padding: 0 24px;
+}
+.aston-martin .am-btn--dark {
+  background: var(--am-green);
+  border-color: var(--am-green);
+  color: var(--am-white);
+}
+.aston-martin .am-btn--dark:hover {
+  background: var(--am-green-hover);
+  border-color: var(--am-green-hover);
+  color: var(--am-white);
+}
+.aston-martin .am-btn--grey {
+  background: var(--am-white);
+  border-color: var(--am-white);
+  color: var(--am-green);
+}
+.aston-martin .am-btn--grey:hover {
+  background: var(--am-green-tint);
+  border-color: var(--am-green-tint);
+  color: var(--am-green);
+}
+
+/* Header: black bar, links left, logo right, outlined language button */
+.aston-martin.am-header .am-header__bar {
+  background: var(--am-black);
+  color: var(--am-white);
+  height: var(--am-header-h);
+  border: 0;
+}
+.aston-martin.am-header .am-header__inner {
+  max-width: none;
+  padding: 0 60px;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+.aston-martin.am-header .am-header__logo {
+  height: 48px;
+  width: auto;
+}
+.aston-martin.am-header .am-header__menus {
+  display: flex;
+  align-items: center;
+}
+.aston-martin.am-header .am-header__upper {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  border: 0;
+  padding: 0;
+}
+.aston-martin.am-header .am-header__utility {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+.aston-martin.am-header .am-header__utility a {
+  color: var(--am-white);
+  font-size: 15px;
+  letter-spacing: normal;
+  text-transform: none;
+  opacity: 1;
+}
+.aston-martin.am-header .am-header__utility a:hover {
+  opacity: 0.7;
+}
+.aston-martin.am-header .am-header__lang {
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--am-radius);
+  padding: 6px 12px;
+  font-size: 13px;
+}
+.aston-martin.am-header .am-header__lang-current {
+  display: none;
+}
+.aston-martin.am-header .am-header__lang a {
+  color: var(--am-white);
+}
+.aston-martin.am-header .am-header__lower {
+  display: none;
+}
+.aston-martin.am-header .am-header__burger span {
+  background: var(--am-white);
+}
+
+/* Hero: full-bleed image, text bottom-left */
+.aston-martin.am-hero,
+.aston-martin.am-hero .am-hero__inner {
+  min-height: 823px;
+}
+.aston-martin.am-hero .am-hero__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 45%, rgba(0, 0, 0, 0.6) 100%);
+}
+.aston-martin.am-hero .am-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.aston-martin.am-hero .am-hero__inner {
+  align-items: flex-start;
+  justify-content: flex-end;
+  text-align: start;
+  padding: 60px 60px 80px;
+  max-width: none;
+}
+.aston-martin.am-hero .am-hero__pre-title {
+  font-family: var(--am-flare);
+  font-size: 18px;
+  line-height: 24px;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  margin: 0 0 8px;
+}
+.aston-martin.am-hero .am-hero__title {
+  font-size: 54px;
+  line-height: 64px;
+  margin: 0;
+}
+.aston-martin.am-hero .am-hero__ctas {
+  margin-top: 40px;
+  justify-content: flex-start;
+}
+.aston-martin.am-hero .am-hero__ctas .am-btn {
+  background: var(--am-white);
+  border-color: var(--am-white);
+  color: var(--am-green);
+}
+
+/* Tiles (explore boxes): 4 across, image with caption below */
+.aston-martin.am-tiles {
+  padding: 90px 60px;
+  background: var(--am-white);
+}
+.aston-martin.am-tiles .am-tiles__grid {
+  max-width: none;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.aston-martin.am-tiles .am-tile__media {
+  aspect-ratio: 1248 / 393;
+  overflow: hidden;
+}
+.aston-martin.am-tiles .am-tile__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.aston-martin.am-tiles .am-tile__link:hover .am-tile__image {
+  transform: scale(1.04);
+}
+.aston-martin.am-tiles .am-tile__title {
+  font-family: var(--am-flare);
+  font-size: 24px;
+  line-height: 32px;
+  text-transform: none;
+  letter-spacing: normal;
+  margin: 16px 0 4px;
+}
+.aston-martin.am-tiles .am-tile__copy {
+  font-size: 16px;
+  color: var(--am-green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Split: light, or dark #121212 when LightText is on */
+.aston-martin.am-split {
+  background: var(--am-white);
+}
+.aston-martin.am-split .am-split__content-inner {
+  max-width: 560px;
+}
+.aston-martin.am-split .am-split__pre-title {
+  font-family: var(--am-flare);
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: normal;
+}
+.aston-martin.am-split .am-split__title {
+  font-size: 32px;
+  line-height: 40px;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.aston-martin.am-split .am-split__copy,
+.aston-martin.am-split .am-split__copy p {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+}
+.aston-martin.am-split.am-split--light {
+  background: var(--am-dark);
+  color: var(--am-white);
+}
+.aston-martin.am-split.am-split--light:not(:has(.am-split__image)) .am-split__title {
+  font-family: 'AstonMartinSans', 'Cairo', sans-serif;
+  font-size: 44px;
+  line-height: 60px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.85);
+}
+.aston-martin.am-split .am-btn--dark {
+  background: transparent;
+  border-color: transparent;
+  color: var(--am-green);
+  padding: 0;
+  min-height: 0;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.aston-martin.am-split.am-split--light .am-btn--grey {
+  background: transparent;
+  border-color: transparent;
+  color: var(--am-white);
+  padding: 0;
+  min-height: 0;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* Feature cards (Exterior / Interior / Engineering, model range, news): stone band */
+.aston-martin.am-feature-cards {
+  background: var(--am-stone);
+  padding: 100px 60px;
+}
+.aston-martin.am-feature-cards .am-feature-cards__title {
+  font-size: 48px;
+  line-height: 60px;
+  text-transform: none;
+  letter-spacing: normal;
+  text-align: start;
+  margin: 0 0 48px;
+}
+.aston-martin.am-feature-cards .am-feature-cards__grid {
+  max-width: none;
+  gap: 32px;
+}
+.aston-martin.am-feature-cards .am-feature-card {
+  display: flex;
+  flex-direction: column;
+}
+.aston-martin.am-feature-cards .am-feature-card__eyebrow {
+  order: 1;
+  font-family: var(--am-flare);
+  font-size: 18px;
+  line-height: 24px;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+.aston-martin.am-feature-cards .am-feature-card__title {
+  order: 2;
+  font-size: 28px;
+  line-height: 36px;
+  text-transform: none;
+  letter-spacing: normal;
+  margin: 0 0 12px;
+}
+.aston-martin.am-feature-cards .am-feature-card__teaser {
+  order: 3;
+  font-size: 16px;
+  line-height: 26px;
+  margin: 0 0 24px;
+}
+.aston-martin.am-feature-cards .am-feature-card__trigger {
+  order: 4;
+}
+.aston-martin.am-feature-cards .am-feature-card__modal-fields {
+  order: 5;
+}
+.aston-martin.am-feature-cards .am-feature-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+.aston-martin.am-feature-cards .am-feature-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.aston-martin .am-split-modal__title {
+  font-family: var(--am-flare);
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+/* Owner tools as performance statistics: dark band, big numbers */
+.aston-martin.am-tools {
+  background: var(--am-dark);
+  color: var(--am-white);
+  padding: 120px 60px;
+}
+.aston-martin.am-tools .am-tools__header {
+  max-width: none;
+}
+.aston-martin.am-tools .am-tools__heading {
+  font-family: var(--am-flare);
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: normal;
+  color: rgba(255, 255, 255, 0.7);
+}
+.aston-martin.am-tools .am-tools__grid {
+  max-width: none;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.aston-martin.am-tools .am-tool {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  padding: 24px 0 0;
+  text-align: start;
+  align-items: flex-start;
+}
+.aston-martin.am-tools .am-tool__icon {
+  display: none;
+}
+.aston-martin.am-tools .am-tool__title {
+  order: 2;
+  font-family: var(--am-flare);
+  font-size: 72px;
+  line-height: 80px;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--am-white);
+}
+.aston-martin.am-tools .am-tool__copy {
+  order: 1;
+  font-size: 14px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+}
+.aston-martin.am-tools .am-tool__cta {
+  order: 3;
+  color: var(--am-white);
+}
+
+/* Banner as the green quote band */
+.aston-martin.am-banner {
+  background: var(--am-green);
+  color: var(--am-white);
+  padding: 100px 60px;
+  min-height: 0;
+}
+.aston-martin.am-banner .am-banner__inner {
+  max-width: 1100px;
+  text-align: center;
+  min-height: 0;
+}
+.aston-martin.am-banner .am-banner__title {
+  font-family: 'AstonMartinSans', 'Cairo', sans-serif;
+  font-size: 44px;
+  line-height: 60px;
+  font-weight: 300;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.aston-martin.am-banner .am-banner__pre-title {
+  order: 3;
+  font-size: 18px;
+  text-transform: none;
+  letter-spacing: normal;
+  opacity: 0.8;
+  margin-top: 24px;
+}
+.aston-martin.am-banner .am-banner__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.aston-martin.am-banner .am-banner__title {
+  order: 2;
+}
+.aston-martin.am-banner .am-banner__copy {
+  order: 4;
+}
+.aston-martin.am-banner .am-banner__links {
+  order: 5;
+}
+
+/* Footer: #121212 */
+.aston-martin.am-footer {
+  background: var(--am-dark);
+  color: var(--am-white);
+  padding: 60px;
+}
+.aston-martin.am-footer .am-footer__inner {
+  max-width: none;
+}
+.aston-martin.am-footer a {
+  color: var(--am-white);
+}
+.aston-martin.am-footer .am-footer__social-icon {
+  width: 32px;
+  height: 32px;
+  filter: none;
+}
+.aston-martin.am-footer .am-footer__distributor {
+  max-width: 260px;
+  height: auto;
+}
+.aston-martin.am-footer .am-footer__copyright {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+@media (max-width: 991px) {
+  .aston-martin.am-header .am-header__menus {
+    display: none;
+  }
+  .aston-martin.am-header .am-header__inner {
+    padding: 0 20px;
+  }
+  .aston-martin.am-hero,
+  .aston-martin.am-hero .am-hero__inner {
+    min-height: 560px;
+  }
+  .aston-martin.am-hero .am-hero__inner {
+    padding: 40px 20px;
+  }
+  .aston-martin.am-hero .am-hero__title {
+    font-size: 40px;
+    line-height: 48px;
+  }
+  .aston-martin.am-tiles,
+  .aston-martin.am-feature-cards,
+  .aston-martin.am-tools,
+  .aston-martin.am-banner,
+  .aston-martin.am-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .aston-martin.am-tiles .am-tiles__grid,
+  .aston-martin.am-tools .am-tools__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .aston-martin.am-feature-cards .am-feature-cards__title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+  .aston-martin.am-banner .am-banner__title {
+    font-size: 28px;
+    line-height: 40px;
+  }
+}
+
+/* Hero text is white on the photo; the theme's base colour must not win here */
+.aston-martin.am-hero {
+  color: var(--am-white);
+}
+.aston-martin.am-hero .am-hero__title,
+.aston-martin.am-hero .am-hero__pre-title {
+  color: var(--am-white);
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 400;
+}
+.aston-martin.am-hero .am-hero__pre-title {
+  text-transform: uppercase;
+}

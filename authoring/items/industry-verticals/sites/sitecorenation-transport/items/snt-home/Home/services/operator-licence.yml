@@ -1,0 +1,75 @@
+---
+ID: "1e71a750-75ca-5485-aad9-1c6f8b98c50d"
+Parent: "e63f4081-15e3-56b8-ac24-3dc5dd41a69d"
+Template: "ed77532f-c339-50b1-b1bc-94eeade72e5c"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/services/operator-licence"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{9337CBAE-362F-5217-8044-381BAF2B9AE9}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7B7D74370A-3A0C-40EB-9575-A4EF53F1F18A%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{CF8A8531-5E04-5846-BDF1-70BFB69C1824}\" ds=\"\" id=\"{4F811387-932E-5C95-8067-4AFD0791358F}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{E4D3AFE4-D779-5105-903D-4183DE70460D}\" ds=\"\" id=\"{89545213-137B-5911-89B3-14A816115ABF}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{FC81049B-7F97-5E8D-9015-3AF179670BEC}\" ds=\"\" id=\"{D9FFEAE4-2E62-5ED4-ADBB-FBE6FA146158}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{FFEF84BC-0C97-5552-83E6-61DEC89D29DA}\" ds=\"\" id=\"{5219FED8-351A-551C-B05D-BD67C33E4B32}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{2B278146-AC67-5E3E-840A-40D0EE1A8A18}\" ds=\"{1C3BF614-71AD-5634-82F3-1FE6C7F09BDE}\" id=\"{58FFD44E-4D4A-51F2-A7FA-1C6C594ECA97}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{5D78AA6E-41B8-599D-AC05-BF1487604D73}\" ds=\"{F596D8C5-1DDC-5DDC-8582-66654E40B3A5}\" id=\"{58FFD44E-4D4A-51F2-A7FA-1C6C594ECA97}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/services/operator-licence"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{546CF127-A2A9-5316-BF72-2200737E5DAD}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "02a52994-5f44-5557-95c5-51c84c5bb1a1"
+  Hint: ServiceRef
+  Value: "{8B6F637E-7A90-55AA-BE67-8CD0C94B8FB4}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "Operator licence"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Operator licence"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Apply to operate a transport business."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "Apply for Transport Operator Licence"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Apply to operate a transport business."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "Transport operator checking a tablet beside a truck fleet"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "ترخيص مشغّل نقل"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "ترخيص مشغّل نقل"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "قدّم طلباً لتشغيل منشأة نقل."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "طلب ترخيص مشغّل نقل"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "قدّم طلباً لتشغيل منشأة نقل."
+    - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
+      Hint: HeroAlt
+      Value: "مشغّل نقل يراجع جهازاً لوحياً بجانب أسطول شاحنات"

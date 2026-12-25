@@ -1,0 +1,13 @@
+---
+ID: "c04d0b77-cb1f-5c40-a19f-daeb2e10291b"
+Parent: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation News/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T080000Z"

@@ -1,0 +1,20 @@
+---
+ID: "063f8ec4-d39e-50c3-8f02-52116a440ff3"
+Parent: "054bddd5-5d9e-56ff-b02a-e5e4ec19c78d"
+Template: "1abbbb94-6e2a-5bf0-a5df-995d052330e4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Shared/Footer/LinkedIn"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "9c0d1190-4a32-55fd-8c27-d5c957974b79"
+      Hint: Link
+      Value: "<link text=\"LinkedIn\" linktype=\"external\" url=\"https://www.linkedin.com/in/astonmartinksa/\" anchor=\"\" target=\"_blank\" />"

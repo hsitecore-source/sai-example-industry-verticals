@@ -1,0 +1,12 @@
+---
+ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
+Parent: "0c8248ff-a669-521f-97f6-68cac15780dd"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Menu Link/Data/Subtitle"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

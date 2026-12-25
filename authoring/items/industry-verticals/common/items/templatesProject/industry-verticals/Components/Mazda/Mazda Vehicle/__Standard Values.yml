@@ -1,0 +1,13 @@
+---
+ID: "29b83ae4-075a-5190-98aa-73113062bd5c"
+Parent: "7ddfce1e-f2bb-5b45-9175-09fac76b46c8"
+Template: "7ddfce1e-f2bb-5b45-9175-09fac76b46c8"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Vehicle/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"

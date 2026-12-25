@@ -1,0 +1,40 @@
+---
+ID: "31d48a58-3e13-57fa-8796-c1026ab6b8e1"
+Parent: "41aa485f-704c-5ff1-97fd-582a24ccd5ca"
+Template: "41aa485f-704c-5ff1-97fd-582a24ccd5ca"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Mazda/Mazda Footer/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {59B6653B-6425-536B-9740-F803149163E9}
+    {B4E3C7FF-DC9F-5C9C-B308-4BC5D9D01A69}
+- ID: "29338fcb-9259-51f2-b127-c2f3d984bdf0"
+  Hint: AppStoreBadge
+  Value: "<image mediaid=\"{2B83781B-3CE8-45BB-9338-7A01AC838DD3}\" alt=\"Download on the App Store\" />"
+- ID: "eff23916-bc64-5768-9829-3d3d065ce322"
+  Hint: GooglePlayBadge
+  Value: "<image mediaid=\"{6C79C0DC-E6EB-48D1-BAE7-D0ACA3279E98}\" alt=\"Get it on Google Play\" />"
+- ID: "ceed11b2-6bfd-51c6-b0ef-c3140ea8ab0f"
+  Hint: DistributorLogo
+  Value: "<image mediaid=\"{A52FFD44-6CAD-411B-B01E-9C71879D0FF7}\" alt=\"Haji Husein Alireza &amp; Co. Ltd.\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "09e34679-48ce-50b1-9e9c-9b6acddd3221"
+      Hint: AppStoreLink
+      Value: "<link text=\"Download on the App Store\" linktype=\"external\" url=\"https://apps.apple.com/us/app/redak/id6741768174\" anchor=\"\" target=\"_blank\" />"
+    - ID: "aba4a464-7802-55b8-bf78-f92ee4c81c55"
+      Hint: GooglePlayLink
+      Value: "<link text=\"Get it on Google Play\" linktype=\"external\" url=\"https://play.google.com/store/apps/details?id=com.redak.hha\" anchor=\"\" target=\"_blank\" />"
+    - ID: "2f124165-d9bc-56e7-ad1b-2199bdf8a4f3"
+      Hint: Copyright
+      Value: "© 2026 Mazda KSA | Haji Husein Alireza & Co. Ltd."
+    - ID: "6ff6e944-1177-5e29-a464-6c2c0948a03b"
+      Hint: Disclaimer
+      Value: "Your continued use of this website and its affiliated platforms constitutes your acknowledgment that you have reviewed and agreed to our Privacy Policy."

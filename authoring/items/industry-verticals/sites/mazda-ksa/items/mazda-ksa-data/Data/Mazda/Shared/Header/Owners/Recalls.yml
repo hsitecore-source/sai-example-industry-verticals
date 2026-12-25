@@ -1,0 +1,26 @@
+---
+ID: "256a5642-3f54-5d35-9a58-536cc54d04da"
+Parent: "1426fee7-31bf-56a2-b15f-3e087fb23633"
+Template: "fd4b8542-9025-5510-a909-d8008da6e9ad"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Data/Mazda/Shared/Header/Owners/Recalls"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "d0268dda-87c7-524b-a41e-399a239b117c"
+  Hint: Image
+  Value: "<image mediaid=\"{4FA77A31-0516-41D2-80B5-9DBCDE6142E7}\" alt=\"Recalls\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090000Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Recalls\" linktype=\"external\" url=\"https://mazda.com.sa/owners-recalls/\" anchor=\"\" target=\"\" />"
+    - ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
+      Hint: Subtitle
+      Value: "Search Recalls"

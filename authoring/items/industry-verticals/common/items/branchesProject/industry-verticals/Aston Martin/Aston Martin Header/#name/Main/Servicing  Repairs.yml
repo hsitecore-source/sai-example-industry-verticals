@@ -1,0 +1,20 @@
+---
+ID: "58e39c1c-6c5c-539a-85bc-e7cab98ccb2e"
+Parent: "805d3328-a7b7-5174-b014-0f572cc31466"
+Template: "dc645a93-cfa0-5f51-8276-38aeceb61fca"
+Path: "/sitecore/templates/Branches/Project/industry-verticals/Aston Martin/Aston Martin Header/$name/Main/Servicing  Repairs"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T120000Z"
+    - ID: "5c872ef2-b623-59f9-9248-7f103a8a9b00"
+      Hint: Link
+      Value: "<link text=\"Servicing &amp; Repairs\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/service\" anchor=\"\" target=\"\" />"

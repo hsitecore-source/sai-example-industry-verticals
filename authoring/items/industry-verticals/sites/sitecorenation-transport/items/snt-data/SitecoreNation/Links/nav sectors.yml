@@ -1,0 +1,30 @@
+---
+ID: "38aa723c-8efe-5108-bac8-2235b75526ad"
+Parent: "a59807e5-02e3-552b-9023-298fad687426"
+Template: "b290f873-977a-5aac-bc7d-3f2fe5d26295"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Links/nav sectors"
+SharedFields:
+- ID: "cfe19a1b-9274-5ca0-98e4-9dbd06699242"
+  Hint: Target
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{91DABF75-3BA1-5869-8E4E-E0FDF5ADEC84}\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "Sectors"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "القطاعات"
