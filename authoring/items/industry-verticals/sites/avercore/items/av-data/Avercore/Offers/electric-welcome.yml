@@ -1,0 +1,66 @@
+---
+ID: "f1f5a4d5-64f6-53d3-a75a-88bc9c242a03"
+Parent: "b483f391-8ca3-55af-913a-9bd00e5544db"
+Template: "c68d7263-dae9-55e0-9cc7-8dfcd0f63030"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Offers/electric-welcome"
+SharedFields:
+- ID: "21c655dd-6b2a-5531-bb17-a8701aa7c368"
+  Hint: Markets
+  Value: "ae, sa, eg"
+- ID: "4f9957a1-98fc-5e22-8e67-f39353fed5ce"
+  Hint: Models
+  Value: "e4, e5, ex3"
+- ID: "59e76d4c-cde1-5f2c-a972-c517d545b343"
+  Hint: Start
+  Value: "2027-01-01"
+- ID: "93f96cf7-fce5-58e7-bd11-588517d913a0"
+  Hint: End
+  Value: "2027-03-31"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "e919a19b-0336-54ce-b453-29d2b257249f"
+  Hint: Key
+  Value: "electric-welcome"
+- ID: "e947ffaa-0d06-5034-8dda-b0b3d9af9e95"
+  Hint: Type
+  Value: "care"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2c4e0955-fe56-5073-aefc-c6b42258d480"
+      Hint: Title
+      Value: "Electric Welcome"
+    - ID: "4825045c-b02f-532a-af34-4f21adeffd02"
+      Hint: Cta
+      Value: "Book a test drive"
+    - ID: "62b599da-b825-57d2-bee1-c1b1436bba32"
+      Hint: Summary
+      Value: "Selected E4, E5 and EX3 concepts include a home charger and standard installation allowance."
+    - ID: "6fd80ad9-8bf4-59fb-b50c-bad286f277a5"
+      Hint: Terms
+      Value: "Fictional offer for demonstration. Fees, taxes, registration and insurance are excluded. Subject to approval."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2c4e0955-fe56-5073-aefc-c6b42258d480"
+      Hint: Title
+      Value: "الترحيب الكهربائي"
+    - ID: "4825045c-b02f-532a-af34-4f21adeffd02"
+      Hint: Cta
+      Value: "احجز تجربة قيادة"
+    - ID: "62b599da-b825-57d2-bee1-c1b1436bba32"
+      Hint: Summary
+      Value: "تشمل طرازات E4 وE5 وEX3 المختارة شاحناً منزلياً ومساهمة في التركيب القياسي."
+    - ID: "6fd80ad9-8bf4-59fb-b50c-bad286f277a5"
+      Hint: Terms
+      Value: "عرض تخيّلي للتوضيح فقط. لا يشمل الرسوم والضرائب والترخيص والتأمين. يخضع للموافقة."

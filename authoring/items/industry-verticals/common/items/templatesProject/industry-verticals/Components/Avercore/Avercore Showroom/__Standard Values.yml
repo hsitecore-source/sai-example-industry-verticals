@@ -1,0 +1,13 @@
+---
+ID: "c01ac40a-32fb-57d3-bbcb-6846ab906534"
+Parent: "ae96d24b-826d-5589-b126-8d524f0ed0f7"
+Template: "ae96d24b-826d-5589-b126-8d524f0ed0f7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Showroom/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

@@ -1,0 +1,33 @@
+---
+ID: "12ef2939-f10a-5a4c-9c2e-f54ed0af9c3b"
+Parent: "ff3c3cb3-3d45-5d5e-b9d9-c87caa2a095d"
+Template: "25a66d9b-9c27-51e0-92e6-e6321267ce8c"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Accessories/rear-seat-sunshades"
+SharedFields:
+- ID: "60b95292-c63f-5270-bf68-b270731bf3a6"
+  Hint: Models
+  Value: "5, e5, ex3"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "16aa129f-2176-5d58-abbf-0fda35c69b3f"
+      Hint: Name
+      Value: "Rear Seat Sunshades"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "16aa129f-2176-5d58-abbf-0fda35c69b3f"
+      Hint: Name
+      Value: "ستائر للمقاعد الخلفية"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

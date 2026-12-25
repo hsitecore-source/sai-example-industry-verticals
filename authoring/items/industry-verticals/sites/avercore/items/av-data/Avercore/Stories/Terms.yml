@@ -1,0 +1,39 @@
+---
+ID: "683b76d3-24a3-59cd-865c-4f1f0aa16ee3"
+Parent: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories/Terms"
+SharedFields:
+- ID: "a6c7d306-c913-5ade-b907-da00559be65b"
+  Hint: Anchor
+  Value: "terms"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "Terms"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "Avercore is a fictional concept. Vehicles, prices, offers, showrooms and dates are illustrative. Finance figures are examples, not an offer of credit. Performance and range figures are simulated targets."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "الشروط"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "Avercore علامة تخيّلية. السيارات والأسعار والعروض والمعارض والتواريخ أمثلة توضيحية. أرقام التمويل أمثلة وليست عرضاً ائتمانياً. أرقام الأداء والمدى تقديرية."

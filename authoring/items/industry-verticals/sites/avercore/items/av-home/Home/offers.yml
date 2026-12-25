@@ -1,0 +1,54 @@
+---
+ID: "60b972bb-3d2b-5206-8221-65be0477fcce"
+Parent: "bc16885a-8234-42f1-a954-246b8fd4a2d0"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/avercore/Home/offers"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{71A30E81-847B-47F0-8AEE-A8C9273C5C3B}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{3CF029E2-C60B-53BD-BEB7-07045D86DDA1}\" ds=\"{5840B724-101A-5AF6-A08F-0C6C803F40AF}\" id=\"{2310750E-37F0-5BD8-AA23-1EB332F50046}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{7D8C4DD5-DF9C-5BA6-BF0F-C1C9EFE49F94}\" ds=\"{F3642EA9-C551-5427-AB47-B63BEC22432E}\" id=\"{4C200AF7-F8B7-50DE-8A8E-A588CDDD8E27}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{0070C207-AE31-54D6-9099-EB09961FB61E}\" ds=\"\" id=\"{3EC801DD-F0AA-5038-8450-33261E0F64AF}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Offers | Avercore"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Offers"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Offers | Avercore"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "See finance, care and seasonal offers for your country, with full terms."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "العروض | Avercore"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "العروض"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "العروض | Avercore"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "شاهد عروض التمويل والصيانة والعروض الموسمية في بلدك مع الشروط كاملة."

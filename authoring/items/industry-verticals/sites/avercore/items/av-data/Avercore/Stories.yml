@@ -1,0 +1,24 @@
+---
+ID: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Parent: "6ecfb102-3651-5064-9dfc-ff2bca2c09d0"
+Template: "98b0a0f4-e85d-5f04-b9d6-413d60d24065"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

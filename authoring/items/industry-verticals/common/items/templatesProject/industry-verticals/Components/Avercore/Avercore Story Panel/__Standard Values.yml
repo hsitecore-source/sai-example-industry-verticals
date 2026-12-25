@@ -1,0 +1,13 @@
+---
+ID: "2c91cbe8-ee5f-51f2-b411-a09a024b0f9a"
+Parent: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Story Panel/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

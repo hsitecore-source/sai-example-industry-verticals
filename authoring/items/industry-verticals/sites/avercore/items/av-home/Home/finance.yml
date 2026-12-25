@@ -1,0 +1,54 @@
+---
+ID: "76168886-80b1-5998-bd92-d241da185a7b"
+Parent: "bc16885a-8234-42f1-a954-246b8fd4a2d0"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/avercore/Home/finance"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{71A30E81-847B-47F0-8AEE-A8C9273C5C3B}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{ADA732B5-F877-57DF-A077-F50EA3E68013}\" ds=\"{827F9304-FDE8-5091-AE81-F6DF53E5A963}\" id=\"{2310750E-37F0-5BD8-AA23-1EB332F50046}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{2724CC8D-9988-5252-9D7D-B1731F3DDDB2}\" ds=\"\" id=\"{815A0EC1-ADA6-53BD-ACD2-344E85813218}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{0731408E-84B9-5B5B-A57D-5A31197EA3CF}\" ds=\"\" id=\"{8C551BA8-C921-517B-9257-65CC7720CD44}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{BDBEE858-67F0-5B1F-887B-B2057687B6FF}\" ds=\"\" id=\"{3EC801DD-F0AA-5038-8450-33261E0F64AF}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{4E957D2B-C2C1-5B1C-8B87-34C6BCA53132}\" ds=\"{6BFD0E59-F84D-5516-B932-02B99BF8F432}\" id=\"{A7C0F2DA-7178-51BA-88F0-740E9F82FF75}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{16199BBD-300C-5D80-8C67-B88BBF24EAB6}\" ds=\"{3635CCEE-EFBA-52DD-BA4E-21B845AAE58B}\" id=\"{B9EC42B8-B94E-51CA-ACC9-8FB0330CCA90}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Finance calculator | Avercore"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Finance"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Finance calculator | Avercore"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Set your deposit, term and final payment to see an illustrative monthly payment."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "حاسبة التقسيط | Avercore"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "التقسيط"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "حاسبة التقسيط | Avercore"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "حدد المقدم والمدة والدفعة الأخيرة لتعرف القسط الشهري التقديري."

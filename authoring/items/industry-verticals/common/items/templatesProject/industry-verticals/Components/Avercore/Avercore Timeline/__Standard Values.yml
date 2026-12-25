@@ -1,0 +1,18 @@
+---
+ID: "0093b1db-f18a-52d9-aacb-466be4049317"
+Parent: "9fde3aa1-7ae1-5a6e-ad33-2abd731ef050"
+Template: "9fde3aa1-7ae1-5a6e-ad33-2abd731ef050"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Timeline/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {14933E27-5448-518F-BD7D-149AEACEDF7C}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

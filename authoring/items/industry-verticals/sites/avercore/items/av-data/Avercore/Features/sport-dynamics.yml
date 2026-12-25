@@ -1,0 +1,36 @@
+---
+ID: "979de3f1-6fe0-52e5-9850-7f00cc978e4b"
+Parent: "ee7818fc-8dbf-5b10-ab3c-3b83a84f0b3f"
+Template: "00dacf95-fa83-5fe0-a025-286a088cff90"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Features/sport-dynamics"
+SharedFields:
+- ID: "1669fe9c-a5fa-5653-bdf4-7ee4068928f4"
+  Hint: Category
+  Value: "driving"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "c140048d-31fa-58f9-8bc2-729796d771f1"
+  Hint: Key
+  Value: "Sport Dynamics"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b47724b6-24b1-5e27-a30d-499b693a8b28"
+      Hint: Description
+      Value: "Sport-trim suspension, brake and steering calibration."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b47724b6-24b1-5e27-a30d-499b693a8b28"
+      Hint: Description
+      Value: "ضبط نظام التعليق والمكابح والتوجيه في فئة سبورت."

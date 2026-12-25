@@ -1,0 +1,36 @@
+---
+ID: "36452eba-1135-55ac-b1b5-a13bcd3aefd8"
+Parent: "b6e657b8-bd7c-51bd-ada0-2fad153fa366"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Footer/legal-notes"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "Avercore"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Privacy and terms\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{0725ACA5-376C-5959-91CD-2DE0157F1730}\" url=\"/legal\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "Avercore"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"الخصوصية والشروط\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{0725ACA5-376C-5959-91CD-2DE0157F1730}\" url=\"/legal\" />"

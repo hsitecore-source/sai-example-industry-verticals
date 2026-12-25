@@ -1,0 +1,45 @@
+---
+ID: "39045e0e-e98b-5f40-9a4b-3d3fe59b71ea"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Finder"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{5A9E8A67-D598-55CA-933E-971D72CF3911}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"Find your Avercore\" linktype=\"internal\" anchor=\"finder\" querystring=\"\" target=\"\" id=\"{BC16885A-8234-42F1-A954-246B8FD4A2D0}\" url=\"/\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Not sure where to start?"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "Three questions lead to one match and one alternative."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"اختر سيارتك\" linktype=\"internal\" anchor=\"finder\" querystring=\"\" target=\"\" id=\"{BC16885A-8234-42F1-A954-246B8FD4A2D0}\" url=\"/\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "لا تعرف من أين تبدأ؟"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "ثلاثة أسئلة تقودك إلى سيارة مناسبة وبديل لها."

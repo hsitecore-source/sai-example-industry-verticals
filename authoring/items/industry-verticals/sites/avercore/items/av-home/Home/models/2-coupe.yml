@@ -1,0 +1,54 @@
+---
+ID: "1149b865-3f53-523c-8b82-360e8ac3767e"
+Parent: "7451d5f5-46ee-5996-bf97-cbe575e724b3"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/avercore/Home/models/2-coupe"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{71A30E81-847B-47F0-8AEE-A8C9273C5C3B}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1300"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{077EC357-3240-554E-8974-EE2D74034ED1}\" ds=\"\" id=\"{06F2CC56-4F51-5DF0-965F-21D98E638693}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{C4E9B0BF-A4B7-587A-A01E-C16EEBB763A6}\" ds=\"\" id=\"{BAAD4EF8-5357-5026-A343-1BE46AD7087C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{2AF9A8C0-6740-5BB6-B3C0-2CC153E49360}\" ds=\"\" id=\"{5FBFF7F6-94DD-5A34-A4FD-08190A4C88F0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{947C4B22-DE5C-5D42-93C5-D60AF09B8764}\" ds=\"\" id=\"{1BFC2236-C559-58A0-94AD-F8F5D7C979D0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{1556E00D-ED0B-52B9-8D87-B70EA325B570}\" ds=\"\" id=\"{6A665AE2-7A17-567C-8F5D-1D132249733B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{4E263DAC-66A8-51F4-93B2-7A2BDD4176FE}\" ds=\"\" id=\"{815A0EC1-ADA6-53BD-ACD2-344E85813218}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{23A05BFF-EF08-5A2C-A4A1-6EA7C989C68C}\" ds=\"\" id=\"{3EC801DD-F0AA-5038-8450-33261E0F64AF}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /><r uid=\"{55289BF7-288E-5FF6-8A36-D71E09B2E127}\" ds=\"\" id=\"{0C4F58A3-98A9-5BC0-9D46-AF69D32E78E7}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Avercore 2 Coupé | Specs and price"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Avercore 2 Coupé"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Avercore 2 Coupé | Specs and price"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "A compact sports coupé for everyday driving. See trims, prices and monthly payments."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Avercore 2 Coupé | المواصفات والسعر"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Avercore 2 Coupé"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Avercore 2 Coupé | المواصفات والسعر"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "كوبيه رياضية مدمجة بتصميم يركز على متعة القيادة اليومية. اعرف الفئات والأسعار والقسط الشهري."

@@ -1,0 +1,46 @@
+---
+ID: "8c3ce92c-26d4-504a-911e-9ef74bcb8e50"
+Parent: "39144232-3af8-5c19-83a8-85f7a5239c9f"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/industry-verticals/Avercore/Avercore Theme"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: "AvercoreTheme"
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/window.png"
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query AVTheme($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        id
+        graphite: field(name: "Graphite") { value } night: field(name: "Night") { value } teal: field(name: "Teal") { value } tealOnDark: field(name: "TealOnDark") { value } tealOnMist: field(name: "TealOnMist") { value } mist: field(name: "Mist") { value } silver: field(name: "Silver") { value } cardRadius: field(name: "CardRadius") { value } buttonRadius: field(name: "ButtonRadius") { value } fontFamily: field(name: "FontFamily") { value } previewDate: field(name: "PreviewDate") { value }
+        models: field(name: "Models") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } family: field(name: "Family") { value } body: field(name: "Body") { value } bodyStyle: field(name: "BodyStyle") { value } powertrain: field(name: "Powertrain") { value } summary: field(name: "Summary") { value } paint: field(name: "Paint") { value } paintColour: field(name: "PaintColour") { value } length: field(name: "Length") { value } width: field(name: "Width") { value } height: field(name: "Height") { value } wheelbase: field(name: "Wheelbase") { value } seats: field(name: "Seats") { value } cargo: field(name: "Cargo") { value } hero: field(name: "Hero") { jsonValue } mobile: field(name: "Mobile") { jsonValue } side: field(name: "Side") { jsonValue } interior: field(name: "Interior") { jsonValue } rear: field(name: "Rear") { jsonValue } heroSA: field(name: "HeroSA") { jsonValue } heroEG: field(name: "HeroEG") { jsonValue } trims: children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } drive: field(name: "Drive") { value } gearbox: field(name: "Gearbox") { value } engine: field(name: "Engine") { value } cylinders: field(name: "Cylinders") { value } power: field(name: "Power") { value } torque: field(name: "Torque") { value } acceleration: field(name: "Acceleration") { value } topSpeed: field(name: "TopSpeed") { value } fuel: field(name: "Fuel") { value } batteryGross: field(name: "BatteryGross") { value } batteryUsable: field(name: "BatteryUsable") { value } range: field(name: "Range") { value } acCharging: field(name: "AcCharging") { value } dcPeak: field(name: "DcPeak") { value } dcTime: field(name: "DcTime") { value } priceAE: field(name: "PriceAE") { value } priceSA: field(name: "PriceSA") { value } priceEG: field(name: "PriceEG") { value } standard: field(name: "Standard") { value } optional: field(name: "Optional") { value } } } } } } } }
+        future: field(name: "Future") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } bodyStyle: field(name: "BodyStyle") { value } powertrain: field(name: "Powertrain") { value } summary: field(name: "Summary") { value } hero: field(name: "Hero") { jsonValue } } } } } }
+      }
+    }
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Theme"
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: "0"
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C4ED2903-EF83-4E44-BDC0-0559C8BA66B7}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='Avercore Content Folder']"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: "IsRenderingsWithDynamicPlaceholders=true"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

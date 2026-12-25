@@ -1,0 +1,81 @@
+---
+ID: "11a6f9f8-fc2d-57ff-9d6f-3e3a5e1a454a"
+Parent: "5021da0c-d5a6-5378-ac4b-533a6185f870"
+Template: "fbf8ca84-7798-5933-b45e-24ccab984e82"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Future Models/ex2"
+SharedFields:
+- ID: "033087c5-5161-5a78-8103-062f0a441711"
+  Hint: Family
+  Value: "EX2"
+- ID: "08810342-5a98-554e-a465-269cd2eb83c7"
+  Hint: Wheelbase
+  Value: "2700"
+- ID: "0ff20742-4a67-5499-81f9-c3e174c3f841"
+  Hint: Body
+  Value: "suv"
+- ID: "342c1fba-cebb-5c1b-8972-3f3b81d15344"
+  Hint: Hero
+  Value: "<image mediaid=\"{21AF6DC5-361D-5F04-82A7-D9742C3FFAE7}\" alt=\"\" />"
+- ID: "499daaa7-c9e3-5743-808c-95d940228957"
+  Hint: Height
+  Value: "1580"
+- ID: "6c61bba6-c1dd-54be-b47f-5c9ef6c9a6fd"
+  Hint: Key
+  Value: "ex2"
+- ID: "86187987-128a-5450-a278-442e7bcffcf4"
+  Hint: Seats
+  Value: "5"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "c2b20cb4-3e89-54c6-b1a7-264e96e484cb"
+  Hint: Width
+  Value: "1860"
+- ID: "c95399c7-f877-5b16-a6e5-6b89a726c61b"
+  Hint: Cargo
+  Value: "480"
+- ID: "cf6be49d-d9c7-5705-9923-beb2b9336aae"
+  Hint: Powertrain
+  Value: "electric"
+- ID: "d8fe99cd-0010-5bb8-96a3-411b136bded7"
+  Hint: PaintColour
+  Value: "#6B3F33"
+- ID: "e99a0ea4-967a-54b3-a329-46d719a6c3c3"
+  Hint: Name
+  Value: "Avercore EX2"
+- ID: "fcd4c847-378b-5903-bef8-103c9f5c683b"
+  Hint: Length
+  Value: "4560"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "A sporty electric crossover with a sloping roofline."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "Dark Copper"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "Crossover"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "كروس أوفر كهربائية رياضية بسقف انسيابي ودفع كلي."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "نحاسي داكن"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "كروس أوفر"

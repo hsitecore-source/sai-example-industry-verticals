@@ -1,0 +1,36 @@
+---
+ID: "1d932e55-74e2-5a77-8851-3c3fcfa3ebfa"
+Parent: "b6e657b8-bd7c-51bd-ada0-2fad153fa366"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Footer/owners"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "Owners"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Service and warranty\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{C61B73E3-430C-5270-8483-A9AE7E6249D8}\" url=\"/ownership\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "الملاك"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"الصيانة والضمان\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{C61B73E3-430C-5270-8483-A9AE7E6249D8}\" url=\"/ownership\" />"

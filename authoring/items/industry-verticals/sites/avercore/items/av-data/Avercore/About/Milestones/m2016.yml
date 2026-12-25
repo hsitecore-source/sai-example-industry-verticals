@@ -1,0 +1,33 @@
+---
+ID: "0e0518fd-4eb8-5e36-b2a8-448b1e89c2ef"
+Parent: "1733ac67-a16b-58e4-a06c-1ca9440ab131"
+Template: "14933e27-5448-518f-bd7d-149aeacedf7c"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/About/Milestones/m2016"
+SharedFields:
+- ID: "9989621c-c500-5044-badf-05de56985e72"
+  Hint: Year
+  Value: "2016"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "c0ac85e8-0b3d-5699-a608-6ad4d6395f83"
+      Hint: Text
+      Value: "The Avercore 5 executive sedan joins the range."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "c0ac85e8-0b3d-5699-a608-6ad4d6395f83"
+      Hint: Text
+      Value: "تنضم السيدان التنفيذية Avercore 5 إلى المجموعة."

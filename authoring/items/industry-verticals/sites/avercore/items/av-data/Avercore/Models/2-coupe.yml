@@ -1,0 +1,90 @@
+---
+ID: "3e8e8823-4547-5571-9aed-2924b39ec536"
+Parent: "9b3e876b-a332-50d8-9c02-d10428cb9784"
+Template: "fbf8ca84-7798-5933-b45e-24ccab984e82"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Models/2-coupe"
+SharedFields:
+- ID: "033087c5-5161-5a78-8103-062f0a441711"
+  Hint: Family
+  Value: "2"
+- ID: "08810342-5a98-554e-a465-269cd2eb83c7"
+  Hint: Wheelbase
+  Value: "2680"
+- ID: "0ff20742-4a67-5499-81f9-c3e174c3f841"
+  Hint: Body
+  Value: "coupe"
+- ID: "342c1fba-cebb-5c1b-8972-3f3b81d15344"
+  Hint: Hero
+  Value: "<image mediaid=\"{29854AAA-3907-5D3A-84FD-2A1CE5482CD8}\" alt=\"\" />"
+- ID: "474e7f15-52b8-5bd2-a5b7-d25cc32c60b4"
+  Hint: Side
+  Value: "<image mediaid=\"{6BA2A60C-7194-591C-A3B5-97F0D5708E8A}\" alt=\"\" />"
+- ID: "499daaa7-c9e3-5743-808c-95d940228957"
+  Hint: Height
+  Value: "1395"
+- ID: "4d79fc61-c7f9-54cd-aad5-110d1812b9a4"
+  Hint: Mobile
+  Value: "<image mediaid=\"{89204D42-6AB4-5374-9557-5C0C972AED58}\" alt=\"\" />"
+- ID: "69eabe29-f7d5-5d86-aca8-7f1ddb045e51"
+  Hint: Interior
+  Value: "<image mediaid=\"{E8AE963B-B64F-583E-938C-B630E90B6D0E}\" alt=\"\" />"
+- ID: "6c61bba6-c1dd-54be-b47f-5c9ef6c9a6fd"
+  Hint: Key
+  Value: "2-coupe"
+- ID: "86187987-128a-5450-a278-442e7bcffcf4"
+  Hint: Seats
+  Value: "4"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "c2b20cb4-3e89-54c6-b1a7-264e96e484cb"
+  Hint: Width
+  Value: "1840"
+- ID: "c95399c7-f877-5b16-a6e5-6b89a726c61b"
+  Hint: Cargo
+  Value: "390"
+- ID: "cf6be49d-d9c7-5705-9923-beb2b9336aae"
+  Hint: Powertrain
+  Value: "petrol"
+- ID: "d8fe99cd-0010-5bb8-96a3-411b136bded7"
+  Hint: PaintColour
+  Value: "#4A4B4F"
+- ID: "e99a0ea4-967a-54b3-a329-46d719a6c3c3"
+  Hint: Name
+  Value: "Avercore 2 Coupé"
+- ID: "fcd4c847-378b-5903-bef8-103c9f5c683b"
+  Hint: Length
+  Value: "4510"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "A compact sports coupé for everyday driving."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "Graphite"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "Coupé"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "كوبيه رياضية مدمجة بتصميم يركز على متعة القيادة اليومية."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "جرافيت"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "كوبيه"

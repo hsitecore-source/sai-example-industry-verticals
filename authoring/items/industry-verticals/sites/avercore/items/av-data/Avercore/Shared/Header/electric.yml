@@ -1,0 +1,30 @@
+---
+ID: "97191c50-ca8b-5be4-b153-93dce451eba7"
+Parent: "ac8735ff-7fd5-53cd-b1e3-cde850110bbf"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Header/electric"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Electric\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{11733BFA-8DEE-5602-A0A8-AE6B7966E562}\" url=\"/electric\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"الكهربائية\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{11733BFA-8DEE-5602-A0A8-AE6B7966E562}\" url=\"/electric\" />"

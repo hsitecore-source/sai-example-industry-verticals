@@ -1,0 +1,15 @@
+---
+ID: "3abbdce6-1932-5110-b58e-c6375738386f"
+Parent: "1272bdde-fa43-5c5e-9f78-583b62c5b0eb"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Theme/Data/FontFamily"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1

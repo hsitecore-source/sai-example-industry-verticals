@@ -1,0 +1,45 @@
+---
+ID: "b6e657b8-bd7c-51bd-ada0-2fad153fa366"
+Parent: "85588414-c49e-54d4-ad9d-f264044e150e"
+Template: "a402f8bc-382a-5e81-bc6a-01a1f049c272"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Footer"
+SharedFields:
+- ID: "0ac7998e-f313-5cb5-910b-0f819c00041f"
+  Hint: Logo
+  Value: "<image mediaid=\"{9BDAA280-BE9F-5798-A7BD-FF8227C49298}\" alt=\"\" />"
+- ID: "1f24f6fb-6f10-5c45-a29d-f02259bb4201"
+  Hint: Accessories
+  Value: "{FF3C3CB3-3D45-5D5E-B9D9-C87CAA2A095D}"
+- ID: "3838fef4-f02d-5631-a9f4-28d73e23a8ad"
+  Hint: Showrooms
+  Value: "{03E3D068-7779-5B92-99D3-B32F970D180C}"
+- ID: "45c05c5b-c9cf-5b15-802a-8ad06d7f2e34"
+  Hint: Routes
+  Value: "{5B210CE1-DAF9-5639-AD29-7A2193DFE935}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bf23912d-7164-57a4-b027-29a9ba4c4abb"
+  Hint: Features
+  Value: "{EE7818FC-8DBF-5B10-AB3C-3B83A84F0B3F}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "39de6d0f-5663-5569-92a2-e2b2f9cb7679"
+      Hint: Notice
+      Value: "Avercore is a fictional car brand for demonstration. Cars, prices, offers, showrooms and history are not real. No booking is created."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "39de6d0f-5663-5569-92a2-e2b2f9cb7679"
+      Hint: Notice
+      Value: "Avercore علامة سيارات تخيّلية لأغراض العرض فقط. السيارات والأسعار والعروض والمعارض والتاريخ ليست حقيقية، ولا يتم إنشاء أي حجز."

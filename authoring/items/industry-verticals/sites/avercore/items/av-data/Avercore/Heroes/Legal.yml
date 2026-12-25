@@ -1,0 +1,42 @@
+---
+ID: "ea60499d-a17f-5fcf-9565-4866958e133c"
+Parent: "9932dccb-0fea-5509-a78e-af7f0b0ad6cf"
+Template: "d4f73864-ee1e-5e6d-8fe2-54d354a30d18"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Heroes/Legal"
+SharedFields:
+- ID: "7801ee62-d68d-5b14-b46c-fcf5db815f8f"
+  Hint: Compact
+  Value: "1"
+- ID: "a954a2f1-0a99-5a8f-8ea8-bb0538577827"
+  Hint: Image
+  Value: "<image mediaid=\"{FC98195E-9D13-5010-9754-3F77E171BD6D}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "Avercore is fictional. Here is how this demo works."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "Privacy and terms"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "Avercore علامة تخيّلية. إليك طريقة عمل هذا العرض."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "الخصوصية والشروط"

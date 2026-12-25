@@ -1,0 +1,45 @@
+---
+ID: "bddc7746-95ab-5b1f-9297-20405c809f7f"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Continue Comparison"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{F1DDD5C5-751B-5F80-B049-81A3AC62DB1F}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"Continue comparing\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{CE4AB551-9E96-5D01-A13C-9114B566C208}\" url=\"/compare\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Pick up where you left off"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "Your comparison is still here. Add a third car or book a drive."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"أكمل المقارنة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{CE4AB551-9E96-5D01-A13C-9114B566C208}\" url=\"/compare\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "أكمل من حيث توقفت"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "ما زالت مقارنتك محفوظة. أضف سيارة ثالثة أو احجز تجربة قيادة."

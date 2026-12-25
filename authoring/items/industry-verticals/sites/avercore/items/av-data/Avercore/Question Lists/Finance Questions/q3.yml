@@ -1,0 +1,36 @@
+---
+ID: "85d1fee2-5955-5b47-8447-f58c5cd0c2c6"
+Parent: "3635ccee-efba-52dd-ba4e-21b845aae58b"
+Template: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Question Lists/Finance Questions/q3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "Is this a real finance offer?"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "No. Avercore is fictional and every figure is an example."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "هل هذا عرض تمويل فعلي؟"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "لا. Avercore علامة تخيّلية وكل الأرقام أمثلة."

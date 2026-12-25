@@ -1,0 +1,51 @@
+---
+ID: "d37b92d8-31b2-5642-b0c6-cbf2b29b4395"
+Parent: "9932dccb-0fea-5509-a78e-af7f0b0ad6cf"
+Template: "d4f73864-ee1e-5e6d-8fe2-54d354a30d18"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Heroes/Thank You"
+SharedFields:
+- ID: "a954a2f1-0a99-5a8f-8ea8-bb0538577827"
+  Hint: Image
+  Value: "<image mediaid=\"{54D35E43-C2C3-536B-BA7D-377F0716ED60}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "Thank you. This is a demo, so no booking has been made."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "Request sent"
+    - ID: "d3c0e29d-9592-5043-9e6c-631df7344fcd"
+      Hint: PrimaryLink
+      Value: "<link text=\"Explore the range\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{7451D5F5-46EE-5996-BF97-CBE575E724B3}\" url=\"/models\" />"
+    - ID: "f8fe28b8-0f64-5b2b-98b8-d7a9842b9905"
+      Hint: SecondaryLink
+      Value: "<link text=\"See offers\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "شكراً لك. هذا عرض تجريبي، لذلك لم يتم إنشاء حجز."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "تم إرسال الطلب"
+    - ID: "d3c0e29d-9592-5043-9e6c-631df7344fcd"
+      Hint: PrimaryLink
+      Value: "<link text=\"اكتشف مجموعة السيارات\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{7451D5F5-46EE-5996-BF97-CBE575E724B3}\" url=\"/models\" />"
+    - ID: "f8fe28b8-0f64-5b2b-98b8-d7a9842b9905"
+      Hint: SecondaryLink
+      Value: "<link text=\"شاهد العروض\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"

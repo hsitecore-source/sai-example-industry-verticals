@@ -1,0 +1,221 @@
+.smc-header,
+.smc-header * {
+  box-sizing: border-box;
+}
+
+.smc-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  width: 100%;
+  /* Matches the SMC logo background */
+  background: #065951;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-family: 'Montserrat', system-ui, sans-serif;
+}
+
+.smc-header__bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 76px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 40px);
+}
+
+.smc-header__lockup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+/* Logos are Image components in the header-left placeholder */
+.smc-header__lockup .component.image {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.smc-header__lockup .component-content {
+  display: flex;
+  align-items: center;
+}
+
+.smc-header__lockup .image-caption {
+  display: none;
+}
+
+.smc-header__lockup img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: none;
+}
+
+/* Every logo after the first gets a divider and the smaller partner size */
+.smc-header__lockup .component.image ~ .component.image::before {
+  content: '';
+  width: 1px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.smc-header__lockup .component.image ~ .component.image img {
+  height: 16px;
+}
+
+.smc-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.smc-header__nav a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+}
+
+.smc-header__nav a:hover {
+  color: #fff;
+}
+
+.smc-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.smc-header__pill {
+  display: inline-flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 13px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  white-space: nowrap;
+}
+
+a.smc-header__pill {
+  text-decoration: none;
+}
+
+a.smc-header__pill:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.smc-header__pill--on {
+  background: #f3f6f5;
+  border-color: #f3f6f5;
+  color: #00524c;
+}
+
+.smc-header__pill--ar {
+  font-family: 'Cairo', sans-serif;
+}
+
+.smc-header__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 20px;
+  border-radius: 14px;
+  border: 0;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  text-decoration: none;
+  /* Light button so it stands out on the green bar */
+  color: #00524c;
+  background: #f3f6f5;
+  box-shadow: 0 10px 24px -10px rgba(0, 0, 0, 0.45);
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.smc-header__btn:hover {
+  color: #00524c;
+  background: #fff;
+  transform: translateY(-1px);
+}
+
+.smc-header__menu {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+@media (max-width: 1080px) {
+  .smc-header__nav {
+    display: none;
+    position: absolute;
+    top: 76px;
+    right: 0;
+    left: 0;
+    z-index: 40;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 8px clamp(18px, 4vw, 40px) 22px;
+    background: #065951;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .smc-header__nav.is-open {
+    display: flex;
+  }
+
+  .smc-header__menu {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 560px) {
+  .smc-header__pill,
+  .smc-header__lockup .component.image ~ .component.image {
+    display: none;
+  }
+}
+
+/* Right-to-left (Arabic) */
+[dir='rtl'] .smc-header {
+  font-family: 'Cairo', 'Montserrat', sans-serif;
+}
+
+[dir='rtl'] .smc-header__nav,
+[dir='rtl'] .smc-header__btn,
+[dir='rtl'] .smc-header__menu {
+  letter-spacing: 0;
+}

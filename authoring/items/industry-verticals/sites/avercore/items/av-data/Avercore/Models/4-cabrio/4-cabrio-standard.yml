@@ -1,0 +1,72 @@
+---
+ID: "576ea675-52ff-5921-a65e-05a00b2c76fc"
+Parent: "584cf174-1147-504b-9e23-33d97575375f"
+Template: "d5ea0c43-f5fd-5503-b3da-097ea0f9f78b"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Models/4-cabrio/4-cabrio-standard"
+SharedFields:
+- ID: "127a51de-a222-50da-99e0-adc2c3386b70"
+  Hint: TopSpeed
+  Value: "245"
+- ID: "236e5973-14a2-5227-af95-04b54ed058ac"
+  Hint: Acceleration
+  Value: "6.5"
+- ID: "39752c84-2c3b-56ac-b8a2-5ea433eb73c3"
+  Hint: Engine
+  Value: "1998"
+- ID: "4181f7e5-8fb2-537b-a39c-b6c632b6726e"
+  Hint: Torque
+  Value: "380"
+- ID: "4e1ffba2-582f-5f12-9a6f-62d793ec7ced"
+  Hint: PriceEG
+  Value: "4480000"
+- ID: "6e751f40-0c60-51a7-b597-a22a50f0cc79"
+  Hint: Standard
+  Value: "AverView, AverConnect, AverDrive"
+- ID: "7af12c06-d999-536d-849a-64b043350d97"
+  Hint: Key
+  Value: "4-cabrio-standard"
+- ID: "893dfb65-f60b-5be5-b548-3554854c95e2"
+  Hint: PriceAE
+  Value: "255000"
+- ID: "95db1cc1-c0e8-5c93-bc23-ff485c00523d"
+  Hint: Gearbox
+  Value: "8AT"
+- ID: "a640a78b-9049-5384-bc2a-de99ac9eaace"
+  Hint: PriceSA
+  Value: "260000"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "e6a68aed-8a66-5bf3-a443-15f9ded23b47"
+  Hint: Fuel
+  Value: "8.0"
+- ID: "e6ff542f-c0b8-502d-beb4-b3c1f4f54b31"
+  Hint: Power
+  Value: "195"
+- ID: "e9f57e58-4ef8-5931-8dc5-2272441b2b33"
+  Hint: Cylinders
+  Value: "4"
+- ID: "ebab18bf-5c6d-5011-a595-17bf31dd0328"
+  Hint: Drive
+  Value: "RWD"
+- ID: "f2bae8da-c448-5764-ba57-12f96affb9d2"
+  Hint: Optional
+  Value: "AverAssist, AverPark, Cabin Sound, AverVoice, AverLight"
+- ID: "f61d301b-8707-5fa7-9370-9527561a36cf"
+  Hint: Name
+  Value: "Standard"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

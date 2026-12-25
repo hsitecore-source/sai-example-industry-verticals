@@ -1,0 +1,12 @@
+---
+ID: "62b599da-b825-57d2-bee1-c1b1436bba32"
+Parent: "bf0f3c48-12a7-58c9-9310-d40ac64661c6"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Offer/Data/Summary"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"

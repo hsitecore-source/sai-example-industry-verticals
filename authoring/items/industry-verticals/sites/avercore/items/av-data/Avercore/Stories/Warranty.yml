@@ -1,0 +1,51 @@
+---
+ID: "d677488b-eda3-52ae-b6e9-5d9733d186bc"
+Parent: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories/Warranty"
+SharedFields:
+- ID: "622c1e15-cfec-52e0-a763-79ea975f5b52"
+  Hint: Image
+  Value: "<image mediaid=\"{14BE391A-B80B-5FC4-9384-FEB3B7C7C176}\" alt=\"\" />"
+- ID: "a6c7d306-c913-5ade-b907-da00559be65b"
+  Hint: Anchor
+  Value: "warranty"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "eca9a0ed-039b-5039-99d7-f35918bedd4e"
+  Hint: ImageLeft
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"See Launch Care\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "Warranty"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "Launch Care illustrates up to five years or 100,000 km of warranty for selected models. Conditions and exclusions apply."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"شاهد عناية الإطلاق\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "الضمان"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "يوضح عرض عناية الإطلاق ضماناً يصل إلى خمس سنوات أو 100,000 كم لطرازات مختارة، وفق الشروط والاستثناءات."

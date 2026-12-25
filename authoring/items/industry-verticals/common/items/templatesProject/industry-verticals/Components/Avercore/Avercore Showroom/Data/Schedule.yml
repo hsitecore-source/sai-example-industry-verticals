@@ -1,0 +1,15 @@
+---
+ID: "3f431ea4-bb22-5d92-88cf-750056ca8ef9"
+Parent: "7b77ab66-3eb4-53f7-84f0-628de0b5449c"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Showroom/Data/Schedule"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1

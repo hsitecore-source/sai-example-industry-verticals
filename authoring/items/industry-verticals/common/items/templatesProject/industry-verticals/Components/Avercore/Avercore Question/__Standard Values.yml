@@ -1,0 +1,13 @@
+---
+ID: "967e06c1-1148-520f-a776-ebbd0d9d4da4"
+Parent: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Template: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Question/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

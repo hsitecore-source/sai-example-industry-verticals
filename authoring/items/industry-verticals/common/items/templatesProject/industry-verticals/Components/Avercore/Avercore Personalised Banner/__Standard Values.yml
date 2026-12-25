@@ -1,0 +1,13 @@
+---
+ID: "8755c2de-b8aa-5dd1-87fb-4f1e5f3b3749"
+Parent: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Personalised Banner/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

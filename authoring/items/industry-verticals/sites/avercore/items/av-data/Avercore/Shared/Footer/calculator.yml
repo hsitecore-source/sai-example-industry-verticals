@@ -1,0 +1,36 @@
+---
+ID: "f4cb070b-d1fd-5cec-b3e0-375b4f80e77d"
+Parent: "b6e657b8-bd7c-51bd-ada0-2fad153fa366"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Footer/calculator"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "Buying"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Finance calculator\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "cb234e2e-a9bc-58b5-9027-acd328c035e9"
+      Hint: Group
+      Value: "الشراء"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"حاسبة التقسيط\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"

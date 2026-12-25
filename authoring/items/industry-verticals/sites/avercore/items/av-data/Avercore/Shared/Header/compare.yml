@@ -1,0 +1,30 @@
+---
+ID: "dcde0356-6cd9-5917-a69c-78f62e8169f2"
+Parent: "ac8735ff-7fd5-53cd-b1e3-cde850110bbf"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Header/compare"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Compare\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{CE4AB551-9E96-5D01-A13C-9114B566C208}\" url=\"/compare\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"قارن\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{CE4AB551-9E96-5D01-A13C-9114B566C208}\" url=\"/compare\" />"

@@ -1,0 +1,63 @@
+---
+ID: "d5d051df-e77f-538d-821f-9f21f882feae"
+Parent: "85588414-c49e-54d4-ad9d-f264044e150e"
+Template: "b284b64d-9efa-55ad-95de-f06c8e9b4f7b"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Theme"
+SharedFields:
+- ID: "05bb51dc-b102-524a-9187-2705bc90283f"
+  Hint: Teal
+  Value: "#007F83"
+- ID: "0acbdd42-5de2-5cf2-9056-48712865f21a"
+  Hint: Graphite
+  Value: "#19232D"
+- ID: "1ec83db7-c323-5d6d-9edc-53f477e6f545"
+  Hint: CardRadius
+  Value: "12px"
+- ID: "27be00e4-626d-5539-8d3c-751cdd8901d2"
+  Hint: TealOnDark
+  Value: "#35B8BA"
+- ID: "3abbdce6-1932-5110-b58e-c6375738386f"
+  Hint: FontFamily
+  Value: "'Readex Pro', Arial, sans-serif"
+- ID: "3f6c106a-81e8-52c4-a50c-e41c7cd3af2f"
+  Hint: Night
+  Value: "#101820"
+- ID: "47f457d8-ce31-5430-8652-a68b4ae47a50"
+  Hint: TealOnMist
+  Value: "#006468"
+- ID: "619ac545-de02-58f4-a5db-7f5c50ce0563"
+  Hint: Mist
+  Value: "#F1F5F6"
+- ID: "68691e81-4ea4-5b62-b04a-e52beb3cb382"
+  Hint: Models
+  Value: "{9B3E876B-A332-50D8-9C02-D10428CB9784}"
+- ID: "92bc6275-5366-52cd-bb0c-e7f4bd285d7b"
+  Hint: Future
+  Value: "{5021DA0C-D5A6-5378-AC4B-533A6185F870}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "d70618f0-bb82-583e-beb5-aa62b72a9033"
+  Hint: PreviewDate
+  Value: "2027-02-15"
+- ID: "f9661258-f919-5414-92bc-cac22e54bdce"
+  Hint: ButtonRadius
+  Value: "6px"
+- ID: "fc9063dd-fdc1-5dd0-9173-50a6c5795e4a"
+  Hint: Silver
+  Value: "#BCC8D0"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

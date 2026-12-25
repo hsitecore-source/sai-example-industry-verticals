@@ -1,0 +1,78 @@
+---
+ID: "8394e767-381b-53a7-8fe5-ce3b5030cd37"
+Parent: "b483f391-8ca3-55af-913a-9bd00e5544db"
+Template: "c68d7263-dae9-55e0-9cc7-8dfcd0f63030"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Offers/precision-finance"
+SharedFields:
+- ID: "21c655dd-6b2a-5531-bb17-a8701aa7c368"
+  Hint: Markets
+  Value: "ae, sa, eg"
+- ID: "4f9957a1-98fc-5e22-8e67-f39353fed5ce"
+  Hint: Models
+  Value: "2-coupe, 2-gran, 4-coupe, 4-gran, 4-cabrio, 5"
+- ID: "59e76d4c-cde1-5f2c-a972-c517d545b343"
+  Hint: Start
+  Value: "2027-01-01"
+- ID: "86d39cd3-2050-57a0-ae95-637f80e29289"
+  Hint: Deposit
+  Value: "20"
+- ID: "90e8d822-0e5e-5917-8e36-a8467fb515d9"
+  Hint: Months
+  Value: "60"
+- ID: "93f96cf7-fce5-58e7-bd11-588517d913a0"
+  Hint: End
+  Value: "2027-03-31"
+- ID: "a90219c8-130b-56bf-8715-cc3589bce54e"
+  Hint: Rate
+  Value: "1.99"
+- ID: "aaa6a15b-6e80-578c-9a14-7bd7739bd8fe"
+  Hint: Final
+  Value: "0"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "e919a19b-0336-54ce-b453-29d2b257249f"
+  Hint: Key
+  Value: "precision-finance"
+- ID: "e947ffaa-0d06-5034-8dda-b0b3d9af9e95"
+  Hint: Type
+  Value: "finance"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2c4e0955-fe56-5073-aefc-c6b42258d480"
+      Hint: Title
+      Value: "Precision Finance"
+    - ID: "4825045c-b02f-532a-af34-4f21adeffd02"
+      Hint: Cta
+      Value: "See your monthly payment"
+    - ID: "62b599da-b825-57d2-bee1-c1b1436bba32"
+      Hint: Summary
+      Value: "Pay a 20% deposit, then 60 monthly payments at a flat annual profit rate of 1.99%."
+    - ID: "6fd80ad9-8bf4-59fb-b50c-bad286f277a5"
+      Hint: Terms
+      Value: "Fictional offer for demonstration. Fees, taxes, registration and insurance are excluded. Subject to approval."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2c4e0955-fe56-5073-aefc-c6b42258d480"
+      Hint: Title
+      Value: "تمويل بريسيجن"
+    - ID: "4825045c-b02f-532a-af34-4f21adeffd02"
+      Hint: Cta
+      Value: "اعرف قسطك الشهري"
+    - ID: "62b599da-b825-57d2-bee1-c1b1436bba32"
+      Hint: Summary
+      Value: "ادفع مقدم 20%، ثم 60 قسطاً شهرياً بمعدل ربح سنوي ثابت 1.99%."
+    - ID: "6fd80ad9-8bf4-59fb-b50c-bad286f277a5"
+      Hint: Terms
+      Value: "عرض تخيّلي للتوضيح فقط. لا يشمل الرسوم والضرائب والترخيص والتأمين. يخضع للموافقة."

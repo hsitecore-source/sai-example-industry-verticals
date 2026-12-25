@@ -1,0 +1,36 @@
+---
+ID: "5c3baa0c-4f66-5c9d-9a11-d89e08cae342"
+Parent: "26e9a12b-38d9-5d7a-b516-b78fd916ebb9"
+Template: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Question Lists/Ownership Questions/q2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "Can I book a service online?"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "Not in this demo. Find a showroom to see its hours and services."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "هل يمكنني حجز صيانة أونلاين؟"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "ليس في هذا العرض التجريبي. ابحث عن معرض لمعرفة المواعيد والخدمات."

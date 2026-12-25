@@ -1,0 +1,48 @@
+---
+ID: "23812049-1011-5d52-8d74-cd1a7be72b6f"
+Parent: "e136e703-8a5b-5a85-9122-86a8436a6073"
+Template: "e4e85e89-cad7-54cf-9197-1570025b4a1c"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Markets/sa"
+SharedFields:
+- ID: "4107c600-ff5a-5ebe-89fa-a7b464c54a72"
+  Hint: Currency
+  Value: "SAR"
+- ID: "5777f592-3835-5085-936d-afde06b17d8e"
+  Hint: MaxMonths
+  Value: "60"
+- ID: "61159701-479c-5580-8783-769245f01d36"
+  Hint: Key
+  Value: "sa"
+- ID: "750240fe-c092-5265-bf35-65b2289d127d"
+  Hint: TimeZone
+  Value: "Asia/Riyadh"
+- ID: "ac4346d2-81bf-5ccc-9ce3-6193fd21ace0"
+  Hint: Rate
+  Value: "4.0"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "da283823-302b-56b4-a1b8-3411719762ae"
+  Hint: MinDeposit
+  Value: "20"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0478a582-ede7-523e-abdf-7a419b9433df"
+      Hint: Name
+      Value: "Saudi Arabia"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0478a582-ede7-523e-abdf-7a419b9433df"
+      Hint: Name
+      Value: "السعودية"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

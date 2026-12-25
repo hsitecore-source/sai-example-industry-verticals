@@ -1,0 +1,35 @@
+{
+  "$schema": "../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.Avercore-Content",
+  "references": [
+    "Project.IndustryVerticals"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "av-media",
+        "path": "/sitecore/media library/Project/industry-verticals/avercore/Avercore",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "av-dict",
+        "path": "/sitecore/content/industry-verticals/avercore/Dictionary",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "av-data",
+        "path": "/sitecore/content/industry-verticals/avercore/Data/Avercore",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "av-home",
+        "path": "/sitecore/content/industry-verticals/avercore/Home",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+---
+ID: "d773e69b-52be-547d-a758-329f016187da"
+Parent: "de3d6d07-b759-5811-9dab-cd3183df4860"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Call to Action/Data/Text"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

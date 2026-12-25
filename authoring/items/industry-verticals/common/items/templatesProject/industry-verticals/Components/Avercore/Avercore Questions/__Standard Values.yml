@@ -1,0 +1,18 @@
+---
+ID: "53d70ff1-7feb-5d5b-9016-4f3acab76f20"
+Parent: "261beba5-93e6-57c6-8e72-5d0874242244"
+Template: "261beba5-93e6-57c6-8e72-5d0874242244"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Questions/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {B41605E4-AD64-51E4-8E86-3C7A9E0FD272}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

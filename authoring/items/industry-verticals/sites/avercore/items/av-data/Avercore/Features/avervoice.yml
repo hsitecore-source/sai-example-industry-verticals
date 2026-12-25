@@ -1,0 +1,36 @@
+---
+ID: "692590f4-62c7-521d-8679-bfd1f29fb93b"
+Parent: "ee7818fc-8dbf-5b10-ab3c-3b83a84f0b3f"
+Template: "00dacf95-fa83-5fe0-a025-286a088cff90"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Features/avervoice"
+SharedFields:
+- ID: "1669fe9c-a5fa-5653-bdf4-7ee4068928f4"
+  Hint: Category
+  Value: "connectivity"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "c140048d-31fa-58f9-8bc2-729796d771f1"
+  Hint: Key
+  Value: "AverVoice"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b47724b6-24b1-5e27-a30d-499b693a8b28"
+      Hint: Description
+      Value: "Voice control for supported navigation, media and climate functions."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b47724b6-24b1-5e27-a30d-499b693a8b28"
+      Hint: Description
+      Value: "تحكم صوتي بوظائف الملاحة والوسائط والتكييف المدعومة."

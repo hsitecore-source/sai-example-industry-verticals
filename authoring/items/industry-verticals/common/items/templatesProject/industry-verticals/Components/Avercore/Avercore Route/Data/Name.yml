@@ -1,0 +1,12 @@
+---
+ID: "b924ec9c-6152-5b52-9ab5-16727f6d5c68"
+Parent: "ff9cf41b-3324-5224-b46b-ac8610fb2f6a"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Route/Data/Name"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

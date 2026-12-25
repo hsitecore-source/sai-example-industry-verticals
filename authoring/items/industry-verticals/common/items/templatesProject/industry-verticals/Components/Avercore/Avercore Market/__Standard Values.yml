@@ -1,0 +1,13 @@
+---
+ID: "85b35b10-ed71-5764-81e2-93cf210f3900"
+Parent: "e4e85e89-cad7-54cf-9197-1570025b4a1c"
+Template: "e4e85e89-cad7-54cf-9197-1570025b4a1c"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Market/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

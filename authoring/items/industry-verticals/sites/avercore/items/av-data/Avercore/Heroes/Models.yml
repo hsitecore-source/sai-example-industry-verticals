@@ -1,0 +1,42 @@
+---
+ID: "5925563d-96b9-53f1-8349-3e801be5d160"
+Parent: "9932dccb-0fea-5509-a78e-af7f0b0ad6cf"
+Template: "d4f73864-ee1e-5e6d-8fe2-54d354a30d18"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Heroes/Models"
+SharedFields:
+- ID: "7801ee62-d68d-5b14-b46c-fcf5db815f8f"
+  Hint: Compact
+  Value: "1"
+- ID: "a954a2f1-0a99-5a8f-8ea8-bb0538577827"
+  Hint: Image
+  Value: "<image mediaid=\"{F1DDD5C5-751B-5F80-B049-81A3AC62DB1F}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "Nine cars, petrol and electric. Filter, sort and compare up to three."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "Find your Avercore"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "5ecab140-fadc-58e4-ac40-07a6ad2eee50"
+      Hint: Summary
+      Value: "تسع سيارات بنزين وكهرباء. رتّب واختر وقارن حتى ثلاث سيارات."
+    - ID: "ab1cc1aa-9175-593c-8750-f2c0c0670a9c"
+      Hint: Headline
+      Value: "اختر سيارة Avercore"

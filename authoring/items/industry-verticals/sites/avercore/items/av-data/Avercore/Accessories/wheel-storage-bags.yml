@@ -1,0 +1,33 @@
+---
+ID: "3dba3450-e430-5af5-87b3-2e83d9d2231a"
+Parent: "ff3c3cb3-3d45-5d5e-b9d9-c87caa2a095d"
+Template: "25a66d9b-9c27-51e0-92e6-e6321267ce8c"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Accessories/wheel-storage-bags"
+SharedFields:
+- ID: "60b95292-c63f-5270-bf68-b270731bf3a6"
+  Hint: Models
+  Value: "2-coupe, 4-coupe, 4-cabrio"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "16aa129f-2176-5d58-abbf-0fda35c69b3f"
+      Hint: Name
+      Value: "Wheel Storage Bags"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "16aa129f-2176-5d58-abbf-0fda35c69b3f"
+      Hint: Name
+      Value: "حقائب حفظ العجلات"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

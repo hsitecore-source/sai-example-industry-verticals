@@ -1,0 +1,30 @@
+---
+ID: "3be616d7-b1f4-5c3f-a2c3-0a58e6789238"
+Parent: "ac8735ff-7fd5-53cd-b1e3-cde850110bbf"
+Template: "98081661-32f4-5426-a954-74d164923ca0"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Header/finance"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"Finance\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e036dc02-4ba8-5d7a-89e4-c09ba72286be"
+      Hint: Link
+      Value: "<link text=\"التقسيط\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"

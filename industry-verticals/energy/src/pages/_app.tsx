@@ -37,14 +37,19 @@ function App({ Component, pageProps }: AppProps<SitecorePageProps>): JSX.Element
         lngDict={dictionary}
         locale={pageProps.page?.locale || scConfig.defaultLanguage}
       >
-        <WidgetsProvider
-          env={SEARCH_CONFIG.env as Environment}
-          customerKey={SEARCH_CONFIG.customerKey}
-          apiKey={SEARCH_CONFIG.apiKey}
-          publicSuffix={true}
-        >
+        {SEARCH_CONFIG.customerKey ? (
+          <WidgetsProvider
+            env={SEARCH_CONFIG.env as Environment}
+            customerKey={SEARCH_CONFIG.customerKey}
+            apiKey={SEARCH_CONFIG.apiKey}
+            publicSuffix={true}
+          >
+            <Component {...rest} />
+          </WidgetsProvider>
+        ) : (
+          // Hosts without Sitecore Search keys: the provider throws when it has no customer key
           <Component {...rest} />
-        </WidgetsProvider>
+        )}
       </I18nProvider>
     </>
   );

@@ -1,0 +1,13 @@
+---
+ID: "ef34becd-2ba1-5755-b0e5-c6072403c437"
+Parent: "fb5908e7-bfa5-58fd-9cc4-339fd4ed774d"
+Template: "fb5908e7-bfa5-58fd-9cc4-339fd4ed774d"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Route/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

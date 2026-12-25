@@ -38,7 +38,7 @@
     },
     "energy": {
       "path": "./industry-verticals/energy",
-      "nodeVersion": "22.11.0",
+      "nodeVersion": "24.11.1",
       "jssDeploymentSecret": "110F1C44A496B45478640DD36F80C18C9",
       "enabled": true,
       "type": "sxa",
@@ -62,7 +62,8 @@
           "Project.Travel-Media",
           "Project.Travel-Content",
           "Project.Energy-Media",
-          "Project.Energy-Content"
+          "Project.Energy-Content",
+          "Project.Avercore-Content"
         ]
       },
       "warmUpCm": {

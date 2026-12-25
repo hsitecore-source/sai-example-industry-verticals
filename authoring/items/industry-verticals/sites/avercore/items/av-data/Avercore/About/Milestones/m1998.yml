@@ -1,0 +1,33 @@
+---
+ID: "1ca0808a-2dae-5353-9a37-c1f673c79701"
+Parent: "1733ac67-a16b-58e4-a06c-1ca9440ab131"
+Template: "14933e27-5448-518f-bd7d-149aeacedf7c"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/About/Milestones/m1998"
+SharedFields:
+- ID: "9989621c-c500-5044-badf-05de56985e72"
+  Hint: Year
+  Value: "1998"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "c0ac85e8-0b3d-5699-a608-6ad4d6395f83"
+      Hint: Text
+      Value: "Avercore begins as a design and engineering studio."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "c0ac85e8-0b3d-5699-a608-6ad4d6395f83"
+      Hint: Text
+      Value: "تبدأ Avercore كاستوديو للتصميم والهندسة."

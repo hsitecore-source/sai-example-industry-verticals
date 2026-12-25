@@ -1,0 +1,72 @@
+---
+ID: "caad9aa5-1046-5e0f-9162-0d1234f9c4da"
+Parent: "11a6f9f8-fc2d-57ff-9d6f-3e3a5e1a454a"
+Template: "d5ea0c43-f5fd-5503-b3da-097ea0f9f78b"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Future Models/ex2/ex2-concept"
+SharedFields:
+- ID: "127a51de-a222-50da-99e0-adc2c3386b70"
+  Hint: TopSpeed
+  Value: "190"
+- ID: "236e5973-14a2-5227-af95-04b54ed058ac"
+  Hint: Acceleration
+  Value: "6.3"
+- ID: "4181f7e5-8fb2-537b-a39c-b6c632b6726e"
+  Hint: Torque
+  Value: "380"
+- ID: "49d5c307-25c7-53e7-b1df-0aeeb0086f94"
+  Hint: BatteryUsable
+  Value: "69"
+- ID: "6e751f40-0c60-51a7-b597-a22a50f0cc79"
+  Hint: Standard
+  Value: "AverView, AverConnect, AverCharge, AverDrive"
+- ID: "7af12c06-d999-536d-849a-64b043350d97"
+  Hint: Key
+  Value: "ex2-concept"
+- ID: "7c57e78e-6a8b-50c3-a592-2f750f6a659d"
+  Hint: BatteryGross
+  Value: "74"
+- ID: "8182b589-5a30-57a1-8e5a-3c81f4465bec"
+  Hint: Range
+  Value: "445"
+- ID: "8cabebc6-1a78-5e3b-9973-70a81b3a71d5"
+  Hint: DcTime
+  Value: "28"
+- ID: "95db1cc1-c0e8-5c93-bc23-ff485c00523d"
+  Hint: Gearbox
+  Value: "1-speed"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "e6ff542f-c0b8-502d-beb4-b3c1f4f54b31"
+  Hint: Power
+  Value: "190"
+- ID: "e7a39bd9-6efd-5661-bc10-356eeb0e84f6"
+  Hint: DcPeak
+  Value: "160"
+- ID: "ebab18bf-5c6d-5011-a595-17bf31dd0328"
+  Hint: Drive
+  Value: "AWD"
+- ID: "f2bae8da-c448-5764-ba57-12f96affb9d2"
+  Hint: Optional
+  Value: "AverAssist, AverPark, Cabin Sound, AverVoice, AverLight"
+- ID: "f61d301b-8707-5fa7-9370-9527561a36cf"
+  Hint: Name
+  Value: "Concept"
+- ID: "fb7a1dee-1819-5bea-8d2a-7914823f2f07"
+  Hint: AcCharging
+  Value: "11"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

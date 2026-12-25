@@ -1,0 +1,45 @@
+---
+ID: "f6619850-4594-592a-8b62-76e6d3de3f7b"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Electric Zero"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{52B110C9-0605-5B34-8FD7-384F636B7896}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"See your monthly payment\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Electric Zero"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "A 0% profit rate over 36 months on E4, E5 and EX3, with a 30% deposit."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"اعرف قسطك الشهري\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "إلكتريك زيرو"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "بدون أرباح على 36 شهراً لسيارات E4 وE5 وEX3، بمقدم 30%."

@@ -7,20 +7,22 @@ import {
 } from '@sitecore-content-sdk/nextjs/codegen';
 // end of built-in imports
 
-import { Link, Text, useSitecore, RichText, Image, Placeholder, NextImage, DateField, withDatasourceCheck, CdpHelper } from '@sitecore-content-sdk/nextjs';
-import { useMemo, useState, useCallback, useRef, useEffect } from 'react';
+import { jsx, Fragment, jsxs } from 'react/jsx-runtime';
+import { Link, Text, useSitecore, RichText, Image, Placeholder, NextImage, DateField, withDatasourceCheck, CdpHelper, Form } from '@sitecore-content-sdk/nextjs';
+import { useMemo, useCallback, useSyncExternalStore, useState, useRef, useEffect } from 'react';
 import React from 'react';
 import Head from 'next/head';
 import { faFacebookF, faInstagram, faLinkedinIn, faTwitter, faYoutube } from '@fortawesome/free-brands-svg-icons';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { ArrowRight, Share2, ChevronLeft, Calendar, User, LoaderCircle, ChevronRight, ArrowLeft, X, Menu, Search, Activity, Thermometer, TrendingDown, TrendingUp, Unplug, Zap, Loader2, Bookmark } from 'lucide-react';
+import { ArrowRight, Share2, ChevronLeft, Calendar, User, LoaderCircle, ChevronRight, ArrowLeft, X, Activity, Thermometer, TrendingDown, TrendingUp, Unplug, Zap, Loader2, Bookmark } from 'lucide-react';
 import Link_a258c208ba01265ca0aa9c7abae745cc7141aa63 from 'next/link';
 import { useI18n } from 'next-localization';
-import { useSearchParams, usePathname, useRouter } from 'next/navigation';
+import { useSearchParams, usePathname, useRouter as useRouter_38d453563358e259e30871f8ef5a0334c186c57e } from 'next/navigation';
 import QuestionsAnswers from 'src/components/non-sitecore/search/QuestionsAnswers';
 import SearchResultsWidget from 'src/components/non-sitecore/search/SearchResultsComponent';
 import { SEARCH_WIDGET_ID, HIGHLIGHTED_ARTICLES_RFKID, DEFAULT_IMG_URL, PREVIEW_WIDGET_ID, HOMEHIGHLIGHTED_WIDGET_ID } from '@/constants/search';
 import { LayoutStyles } from '@/types/styleFlags';
+import { useRouter } from 'next/router';
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from '@/shadcn/components/ui/dropdown-menu';
 import { EmailIcon, EmailShareButton, FacebookIcon, FacebookShareButton, LinkedinIcon, LinkedinShareButton, PinterestIcon, PinterestShareButton, TwitterIcon, TwitterShareButton } from 'react-share';
 import { useScreenWidth } from '@/hooks/useScreenWidth';
@@ -51,7 +53,6 @@ import { getLinkContent, getLinkField, isNavLevel, isNavRootItem, prepareFields 
 import clsx from 'clsx';
 import { isParamEnabled } from '@/helpers/isParamEnabled';
 import { Drawer, DrawerTrigger, DrawerContent, DrawerClose } from '@/shadcn/components/ui/drawer';
-import PreviewSearch_938f3b0320996fc3fe6ab3d953daf2e708e085ca from 'src/components/non-sitecore/search/PreviewSearch';
 import { filterStyle, generateChartData } from '@/helpers/chartDataHelper';
 import { Chart } from 'src/components/non-sitecore/Chart';
 import { GRID_SUPPLY_DEMAND_CHART_DATA, GRID_SYSTEMWIDE_DATA } from 'src/components/grid-demand/gridChartData';
@@ -60,8 +61,10 @@ import { GRID_CONDITIONS_DATA } from 'src/components/grid-conditions/gridData';
 import client from 'lib/sitecore-client';
 import * as FEAAS from '@sitecore-feaas/clientside/react';
 import nextConfig from 'next.config';
-import { pageView } from '@sitecore-cloudsdk/events/browser';
+import { pageView } from '@sitecore-content-sdk/events';
 import config from 'sitecore.config';
+import { Hint, Ltr, Section, allTrims, linkTarget, Money, Picture, useCatalog, useEditing, useMarket, useRoute, useT, FieldLink, usePageModel, formatNumber, usePageTrim, shortName, Slider, useCompared, Anchor, Chips, CompareButton, monthlyFrom, offerPlan, quote, setChoices, trimName, useOffers, useChoices, stripLocale, standardPlan, suggestedPairs } from 'src/components/non-sitecore/avercoreShared';
+import { consentRequired, readConsent, storeConsent } from 'lib/consent';
 import { getArticlesCountsByCategory } from '@/helpers/articleHelpers';
 import InfiniteScroll from '@/shadcn/components/ui/infiniteScroll';
 import ArticleCard_2b7ae43f25929cd39fbab4486697d9aba5387223 from 'src/components/non-sitecore/ArticleCard';
@@ -69,6 +72,14 @@ import { ParentPathLink } from 'src/components/non-sitecore/ParentPathLink';
 import SocialShare from 'src/components/non-sitecore/SocialShare';
 
 const importMap = [
+  {
+    module: 'react/jsx-runtime',
+    exports: [
+      { name: 'jsx', value: jsx },
+      { name: 'Fragment', value: Fragment },
+      { name: 'jsxs', value: jsxs },
+    ]
+  },
   {
     module: '@sitecore-content-sdk/nextjs',
     exports: [
@@ -82,14 +93,16 @@ const importMap = [
       { name: 'DateField', value: DateField },
       { name: 'withDatasourceCheck', value: withDatasourceCheck },
       { name: 'CdpHelper', value: CdpHelper },
+      { name: 'Form', value: Form },
     ]
   },
   {
     module: 'react',
     exports: [
       { name: 'useMemo', value: useMemo },
-      { name: 'useState', value: useState },
       { name: 'useCallback', value: useCallback },
+      { name: 'useSyncExternalStore', value: useSyncExternalStore },
+      { name: 'useState', value: useState },
       { name: 'useRef', value: useRef },
       { name: 'useEffect', value: useEffect },
       { name: 'default', value: React },
@@ -129,8 +142,6 @@ const importMap = [
       { name: 'ChevronRight', value: ChevronRight },
       { name: 'ArrowLeft', value: ArrowLeft },
       { name: 'X', value: X },
-      { name: 'Menu', value: Menu },
-      { name: 'Search', value: Search },
       { name: 'Activity', value: Activity },
       { name: 'Thermometer', value: Thermometer },
       { name: 'TrendingDown', value: TrendingDown },
@@ -158,7 +169,7 @@ const importMap = [
     exports: [
       { name: 'useSearchParams', value: useSearchParams },
       { name: 'usePathname', value: usePathname },
-      { name: 'useRouter', value: useRouter },
+      { name: 'useRouter', value: useRouter_38d453563358e259e30871f8ef5a0334c186c57e },
     ]
   },
   {
@@ -187,6 +198,12 @@ const importMap = [
     module: '@/types/styleFlags',
     exports: [
       { name: 'LayoutStyles', value: LayoutStyles },
+    ]
+  },
+  {
+    module: 'next/router',
+    exports: [
+      { name: 'useRouter', value: useRouter },
     ]
   },
   {
@@ -422,12 +439,6 @@ const importMap = [
     ]
   },
   {
-    module: 'src/components/non-sitecore/search/PreviewSearch',
-    exports: [
-      { name: 'default', value: PreviewSearch_938f3b0320996fc3fe6ab3d953daf2e708e085ca },
-    ]
-  },
-  {
     module: '@/helpers/chartDataHelper',
     exports: [
       { name: 'filterStyle', value: filterStyle },
@@ -478,7 +489,7 @@ const importMap = [
     ]
   },
   {
-    module: '@sitecore-cloudsdk/events/browser',
+    module: '@sitecore-content-sdk/events',
     exports: [
       { name: 'pageView', value: pageView },
     ]
@@ -487,6 +498,51 @@ const importMap = [
     module: 'sitecore.config',
     exports: [
       { name: 'default', value: config },
+    ]
+  },
+  {
+    module: 'src/components/non-sitecore/avercoreShared',
+    exports: [
+      { name: 'Hint', value: Hint },
+      { name: 'Ltr', value: Ltr },
+      { name: 'Section', value: Section },
+      { name: 'allTrims', value: allTrims },
+      { name: 'linkTarget', value: linkTarget },
+      { name: 'Money', value: Money },
+      { name: 'Picture', value: Picture },
+      { name: 'useCatalog', value: useCatalog },
+      { name: 'useEditing', value: useEditing },
+      { name: 'useMarket', value: useMarket },
+      { name: 'useRoute', value: useRoute },
+      { name: 'useT', value: useT },
+      { name: 'FieldLink', value: FieldLink },
+      { name: 'usePageModel', value: usePageModel },
+      { name: 'formatNumber', value: formatNumber },
+      { name: 'usePageTrim', value: usePageTrim },
+      { name: 'shortName', value: shortName },
+      { name: 'Slider', value: Slider },
+      { name: 'useCompared', value: useCompared },
+      { name: 'Anchor', value: Anchor },
+      { name: 'Chips', value: Chips },
+      { name: 'CompareButton', value: CompareButton },
+      { name: 'monthlyFrom', value: monthlyFrom },
+      { name: 'offerPlan', value: offerPlan },
+      { name: 'quote', value: quote },
+      { name: 'setChoices', value: setChoices },
+      { name: 'trimName', value: trimName },
+      { name: 'useOffers', value: useOffers },
+      { name: 'useChoices', value: useChoices },
+      { name: 'stripLocale', value: stripLocale },
+      { name: 'standardPlan', value: standardPlan },
+      { name: 'suggestedPairs', value: suggestedPairs },
+    ]
+  },
+  {
+    module: 'lib/consent',
+    exports: [
+      { name: 'consentRequired', value: consentRequired },
+      { name: 'readConsent', value: readConsent },
+      { name: 'storeConsent', value: storeConsent },
     ]
   },
   {

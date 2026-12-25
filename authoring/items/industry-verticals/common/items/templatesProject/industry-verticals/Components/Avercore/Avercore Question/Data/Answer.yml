@@ -1,0 +1,12 @@
+---
+ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+Parent: "b62e4b8c-c887-5cc5-8ef2-a67e6eb62b70"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Question/Data/Answer"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

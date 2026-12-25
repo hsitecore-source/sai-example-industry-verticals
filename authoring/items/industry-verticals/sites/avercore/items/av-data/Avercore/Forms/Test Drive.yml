@@ -1,0 +1,42 @@
+---
+ID: "3353a033-4308-5605-8cbc-9113a7299d43"
+Parent: "1c91cf81-62cc-538f-b242-fa695e8fc605"
+Template: "c9c25bfe-be8e-53bd-a8b7-e0f649fa18c2"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Forms/Test Drive"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2ef27a5e-c23f-504a-a9c4-1c221437cc74"
+      Hint: Text
+      Value: "Choose a car, a place and a time."
+    - ID: "45952538-5657-58c8-be9e-c2bcb796a0a5"
+      Hint: SuccessLink
+      Value: "<link text=\"Thank you\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{485EE4FA-CCB8-505C-B4A9-DA4553569F25}\" url=\"/test-drive/thank-you\" />"
+    - ID: "ec2e5be6-1097-5dc0-93ed-df9897b688ec"
+      Hint: Title
+      Value: "Book a test drive"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "2ef27a5e-c23f-504a-a9c4-1c221437cc74"
+      Hint: Text
+      Value: "اختر السيارة والمكان والموعد."
+    - ID: "45952538-5657-58c8-be9e-c2bcb796a0a5"
+      Hint: SuccessLink
+      Value: "<link text=\"شكراً لك\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{485EE4FA-CCB8-505C-B4A9-DA4553569F25}\" url=\"/test-drive/thank-you\" />"
+    - ID: "ec2e5be6-1097-5dc0-93ed-df9897b688ec"
+      Hint: Title
+      Value: "احجز تجربة قيادة"

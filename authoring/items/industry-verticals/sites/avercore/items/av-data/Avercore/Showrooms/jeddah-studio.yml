@@ -1,0 +1,51 @@
+---
+ID: "4a8fe459-1ee3-5c79-9a86-c12593b52a19"
+Parent: "03e3d068-7779-5b92-99d3-b32f970d180c"
+Template: "ae96d24b-826d-5589-b126-8d524f0ed0f7"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Showrooms/jeddah-studio"
+SharedFields:
+- ID: "244cc88a-95c1-5ed0-bd73-137735308d3c"
+  Hint: Key
+  Value: "jeddah-studio"
+- ID: "24778a5a-c7e9-58d5-b5b5-5fe3e60a8a39"
+  Hint: Market
+  Value: "sa"
+- ID: "3f431ea4-bb22-5d92-88cf-750056ca8ef9"
+  Hint: Schedule
+  Value: "sun-thu 10:00-19:00; sat 12:00-18:00"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "35de5ef5-4441-52eb-a3d4-e09ac1741f18"
+      Hint: City
+      Value: "Jeddah"
+    - ID: "76c29a5f-5351-5465-923f-dc794a0f8c8b"
+      Hint: Address
+      Value: "Unit AV-S02, Coastal Drive, Al Zahra, Jeddah"
+    - ID: "c8571f3e-c657-5934-98e5-830796793767"
+      Hint: Name
+      Value: "Jeddah Studio"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "35de5ef5-4441-52eb-a3d4-e09ac1741f18"
+      Hint: City
+      Value: "جدة"
+    - ID: "76c29a5f-5351-5465-923f-dc794a0f8c8b"
+      Hint: Address
+      Value: "الوحدة AV-S02، كوستال درايف، الزهراء، جدة"
+    - ID: "c8571f3e-c657-5934-98e5-830796793767"
+      Hint: Name
+      Value: "استوديو جدة"

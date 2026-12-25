@@ -1,0 +1,45 @@
+---
+ID: "0277c40a-95e0-53c8-9365-5e7bcdd835e0"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Flex Final"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{14BE391A-B80B-5FC4-9384-FEB3B7C7C176}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"See your monthly payment\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Flex Final"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "Lower monthly payments over 36 months, then a 35% final payment."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"اعرف قسطك الشهري\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "فليكس فاينال"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "أقساط شهرية أقل على 36 شهراً، ثم دفعة أخيرة 35%."

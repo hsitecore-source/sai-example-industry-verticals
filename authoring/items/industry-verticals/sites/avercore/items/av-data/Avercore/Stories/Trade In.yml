@@ -1,0 +1,48 @@
+---
+ID: "7d2d1c0b-3a3a-5cbc-a5ce-2f167a7b1dbb"
+Parent: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories/Trade In"
+SharedFields:
+- ID: "622c1e15-cfec-52e0-a763-79ea975f5b52"
+  Hint: Image
+  Value: "<image mediaid=\"{1D07C8BD-59E0-54D0-8413-9326411DE211}\" alt=\"\" />"
+- ID: "a6c7d306-c913-5ade-b907-da00559be65b"
+  Hint: Anchor
+  Value: "trade-in"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"Find a showroom\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{6F742003-764D-5FC5-9535-5097DCE0CBD2}\" url=\"/showrooms\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "Trade in your car"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "Ask for a sample appraisal at any showroom. The final value would depend on an inspection."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"ابحث عن معرض\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{6F742003-764D-5FC5-9535-5097DCE0CBD2}\" url=\"/showrooms\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "استبدل سيارتك"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "اطلب تقييماً توضيحياً في أي معرض. تعتمد القيمة النهائية على فحص السيارة."

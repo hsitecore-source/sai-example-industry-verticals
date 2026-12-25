@@ -1,0 +1,36 @@
+---
+ID: "73e475e2-49d6-5959-b52c-2dbd84e50d50"
+Parent: "6265c3df-58d4-517b-a6c6-6a01ad6f01b9"
+Template: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Question Lists/Electric Questions/q3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "Can I request an electric test drive?"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "Yes. Choose E4, E5 or EX3 and a showroom. This is a demo request, not a real booking."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "هل يمكنني طلب تجربة قيادة كهربائية؟"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "نعم. اختر E4 أو E5 أو EX3 ثم المعرض. هذا طلب تجريبي وليس حجزاً فعلياً."

@@ -1,0 +1,96 @@
+---
+ID: "2f6d8588-b49a-579f-851d-18eb9be9906e"
+Parent: "9b3e876b-a332-50d8-9c02-d10428cb9784"
+Template: "fbf8ca84-7798-5933-b45e-24ccab984e82"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Models/ex3"
+SharedFields:
+- ID: "033087c5-5161-5a78-8103-062f0a441711"
+  Hint: Family
+  Value: "EX3"
+- ID: "08810342-5a98-554e-a465-269cd2eb83c7"
+  Hint: Wheelbase
+  Value: "2890"
+- ID: "0ff20742-4a67-5499-81f9-c3e174c3f841"
+  Hint: Body
+  Value: "suv"
+- ID: "342c1fba-cebb-5c1b-8972-3f3b81d15344"
+  Hint: Hero
+  Value: "<image mediaid=\"{5A9E8A67-D598-55CA-933E-971D72CF3911}\" alt=\"\" />"
+- ID: "474e7f15-52b8-5bd2-a5b7-d25cc32c60b4"
+  Hint: Side
+  Value: "<image mediaid=\"{E4572984-5EB2-5088-ABA5-3616AB207274}\" alt=\"\" />"
+- ID: "499daaa7-c9e3-5743-808c-95d940228957"
+  Hint: Height
+  Value: "1640"
+- ID: "4d79fc61-c7f9-54cd-aad5-110d1812b9a4"
+  Hint: Mobile
+  Value: "<image mediaid=\"{8A2AFA4E-4698-5753-BD6C-B608F2A311DB}\" alt=\"\" />"
+- ID: "69eabe29-f7d5-5d86-aca8-7f1ddb045e51"
+  Hint: Interior
+  Value: "<image mediaid=\"{529F5BCF-B556-5F5D-B5F5-29BADD4AD98A}\" alt=\"\" />"
+- ID: "6c61bba6-c1dd-54be-b47f-5c9ef6c9a6fd"
+  Hint: Key
+  Value: "ex3"
+- ID: "86187987-128a-5450-a278-442e7bcffcf4"
+  Hint: Seats
+  Value: "5"
+- ID: "b75a2ff7-7ce7-52d2-82af-ea9103f0f99b"
+  Hint: Rear
+  Value: "<image mediaid=\"{25C10756-5621-5069-835C-1B2DBAE0B2F5}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "c2b20cb4-3e89-54c6-b1a7-264e96e484cb"
+  Hint: Width
+  Value: "1940"
+- ID: "c95399c7-f877-5b16-a6e5-6b89a726c61b"
+  Hint: Cargo
+  Value: "570"
+- ID: "cf6be49d-d9c7-5705-9923-beb2b9336aae"
+  Hint: Powertrain
+  Value: "electric"
+- ID: "d8fe99cd-0010-5bb8-96a3-411b136bded7"
+  Hint: PaintColour
+  Value: "#6F7767"
+- ID: "e99a0ea4-967a-54b3-a329-46d719a6c3c3"
+  Hint: Name
+  Value: "Avercore EX3"
+- ID: "ea048dca-819e-5859-b5dc-c1805484c3c8"
+  Hint: HeroSA
+  Value: "<image mediaid=\"{87DA04A0-D4C8-516F-AF00-9F4768A72C6F}\" alt=\"\" />"
+- ID: "fcd4c847-378b-5903-bef8-103c9f5c683b"
+  Hint: Length
+  Value: "4800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "A five-seat electric SUV with generous space and all-wheel drive."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "Sage"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "SUV"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3718b267-c45a-500b-bdeb-42270322d34f"
+      Hint: Summary
+      Value: "سيارة رياضية متعددة الاستخدامات كهربائية بمساحة واسعة لخمسة ركاب."
+    - ID: "ee43411e-d6eb-54b8-a961-a86f0afa87b0"
+      Hint: Paint
+      Value: "أخضر مريمي"
+    - ID: "f4b6baa3-36c0-5d4d-bbe8-2a72e7334be9"
+      Hint: BodyStyle
+      Value: "دفع رباعي"

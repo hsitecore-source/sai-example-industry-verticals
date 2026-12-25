@@ -1,0 +1,45 @@
+---
+ID: "84c817f5-26a0-50e0-b304-cb9438890710"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Precision Finance"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{B207126C-EB91-5A75-BCC0-1BFB827DB454}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"See your monthly payment\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Precision Finance"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "A 1.99% flat profit rate over 60 months on petrol models, with a 20% deposit."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"اعرف قسطك الشهري\" linktype=\"internal\" anchor=\"finance\" querystring=\"\" target=\"\" id=\"{76168886-80B1-5998-BD92-D241DA185A7B}\" url=\"/finance\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "تمويل بريسيجن"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "معدل ربح ثابت 1.99% على 60 شهراً لسيارات البنزين، بمقدم 20%."

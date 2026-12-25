@@ -1,0 +1,36 @@
+---
+ID: "16449ba1-6d60-550a-9d72-97c351309e27"
+Parent: "3635ccee-efba-52dd-ba4e-21b845aae58b"
+Template: "b41605e4-ad64-51e4-8e86-3c7a9e0fd272"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Question Lists/Finance Questions/q1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "How is the monthly estimate calculated?"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "We add the flat-rate profit to the financed amount, take off any final payment, then divide by the number of months."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "3cd1b2bd-a123-5dff-8c24-42aa74a56be4"
+      Hint: Question
+      Value: "كيف يُحسب القسط الشهري التقديري؟"
+    - ID: "f8d5691d-7311-5627-8aa1-d332e063bb4b"
+      Hint: Answer
+      Value: "نضيف الربح بالمعدل الثابت إلى المبلغ الممول، ونخصم الدفعة الأخيرة إن وجدت، ثم نقسم على عدد الأشهر."

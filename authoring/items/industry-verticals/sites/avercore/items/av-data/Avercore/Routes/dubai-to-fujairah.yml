@@ -1,0 +1,36 @@
+---
+ID: "912e02e7-2cdd-54fb-aa10-dbfa9a90ce61"
+Parent: "5b210ce1-daf9-5639-ad29-7a2193dfe935"
+Template: "fb5908e7-bfa5-58fd-9cc4-339fd4ed774d"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Routes/dubai-to-fujairah"
+SharedFields:
+- ID: "22cbd82c-77a6-5f64-b097-9eab14307c49"
+  Hint: Market
+  Value: "ae"
+- ID: "4842530d-96d7-5a7a-b893-58fa3a1ee7c9"
+  Hint: Distance
+  Value: "125"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b924ec9c-6152-5b52-9ab5-16727f6d5c68"
+      Hint: Name
+      Value: "Dubai to Fujairah"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b924ec9c-6152-5b52-9ab5-16727f6d5c68"
+      Hint: Name
+      Value: "من دبي إلى الفجيرة"

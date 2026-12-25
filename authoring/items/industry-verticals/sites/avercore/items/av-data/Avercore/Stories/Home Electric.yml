@@ -1,0 +1,48 @@
+---
+ID: "b3955b4f-382e-54fe-90a9-8c1ccf1d9a4d"
+Parent: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories/Home Electric"
+SharedFields:
+- ID: "06aae471-ce00-599e-b7ce-a63f4e7619a3"
+  Hint: Dark
+  Value: "1"
+- ID: "622c1e15-cfec-52e0-a763-79ea975f5b52"
+  Hint: Image
+  Value: "<image mediaid=\"{13252BF7-E4C2-541C-B84C-4E249BBA8EFD}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"Explore electric\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{11733BFA-8DEE-5602-A0A8-AE6B7966E562}\" url=\"/electric\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "The next charge fits a coffee"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "The E5 has a simulated range of 535 km and charges from 10 to 80% in 29 minutes on a compatible fast charger."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "b33808e8-3d0f-5314-b805-aa75c3b078c3"
+      Hint: Link
+      Value: "<link text=\"اكتشف السيارات الكهربائية\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{11733BFA-8DEE-5602-A0A8-AE6B7966E562}\" url=\"/electric\" />"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "الشحنة القادمة في وقت فنجان قهوة"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "يصل المدى التقديري لسيارة E5 إلى 535 كم، وتُشحن من 10 إلى 80% في 29 دقيقة على شاحن سريع متوافق."

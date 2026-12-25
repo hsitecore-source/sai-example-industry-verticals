@@ -1,0 +1,13 @@
+---
+ID: "5ef8e5d2-be26-50be-872d-a0413871e722"
+Parent: "d5ea0c43-f5fd-5503-b3da-097ea0f9f78b"
+Template: "d5ea0c43-f5fd-5503-b3da-097ea0f9f78b"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Trim/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"

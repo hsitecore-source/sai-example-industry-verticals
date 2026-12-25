@@ -1,0 +1,39 @@
+---
+ID: "82e62f26-53e2-55d6-83d1-26740b94f837"
+Parent: "9ce4003b-0902-5e22-9001-fceae2ffa89a"
+Template: "d5c5437c-ec19-52a2-b34a-213600fff0ee"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Stories/Privacy"
+SharedFields:
+- ID: "a6c7d306-c913-5ade-b907-da00559be65b"
+  Hint: Anchor
+  Value: "privacy"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "Privacy"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "This is a fictional demo. The test-drive form sends what you type to a test inbox, so please use made-up details only."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "e800ccb5-3b85-5e31-bf62-f90704d7cb94"
+      Hint: Title
+      Value: "الخصوصية"
+    - ID: "f7a1ea4d-8c6d-5f14-9b00-645446deaa4b"
+      Hint: Text
+      Value: "هذا موقع تجريبي لعلامة تخيّلية. يرسل نموذج تجربة القيادة البيانات إلى صندوق اختبار، لذلك يُرجى استخدام بيانات غير حقيقية فقط."

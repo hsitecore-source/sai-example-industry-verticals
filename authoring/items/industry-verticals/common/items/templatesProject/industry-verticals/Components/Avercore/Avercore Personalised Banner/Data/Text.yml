@@ -1,0 +1,12 @@
+---
+ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+Parent: "c5764798-e3b1-53ed-8ea5-777de0a47667"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/Avercore/Avercore Personalised Banner/Data/Text"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Multi-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"

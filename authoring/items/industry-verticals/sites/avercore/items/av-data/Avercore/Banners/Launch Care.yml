@@ -1,0 +1,45 @@
+---
+ID: "f3642ea9-c551-5427-ab47-b63bec22432e"
+Parent: "40fe6afe-7d23-5fd2-a771-23ac1cc263f7"
+Template: "16e5fac3-dea4-50a8-8417-866fdf1da1df"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Banners/Launch Care"
+SharedFields:
+- ID: "5b187751-d792-5951-87ac-25b50ec8344e"
+  Hint: Image
+  Value: "<image mediaid=\"{A8D1919C-71A8-5801-BDB8-F41A48198BB5}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"See all offers\" linktype=\"internal\" anchor=\"offers\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "Launch Care"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "Service for 3 years or 60,000 km and warranty for 5 years or 100,000 km on selected 4 and 5 models, whichever comes first."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130000Z"
+    - ID: "47a43274-0843-546a-81f8-ec58a2cd0fff"
+      Hint: Link
+      Value: "<link text=\"شاهد كل العروض\" linktype=\"internal\" anchor=\"offers\" querystring=\"\" target=\"\" id=\"{60B972BB-3D2B-5206-8221-65BE0477FCCE}\" url=\"/offers\" />"
+    - ID: "95fa1ada-979e-57b0-a096-795acdf9d5f2"
+      Hint: Title
+      Value: "عناية الإطلاق"
+    - ID: "d7e90050-f479-5fb2-a1a0-7ab6637b5977"
+      Hint: Text
+      Value: "صيانة 3 سنوات أو 60,000 كم وضمان 5 سنوات أو 100,000 كم على طرازات مختارة من 4 و5، أيهما يأتي أولاً."

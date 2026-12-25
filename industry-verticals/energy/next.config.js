@@ -1,5 +1,8 @@
 const path = require('path');
 
+// Public demo hosts are locked to one site (see src/lib/site-lock.ts)
+const lockedSite = process.env.NEXT_PUBLIC_LOCK_SITE;
+
 /**
  * @type {import('next').NextConfig}
  */
@@ -10,7 +13,7 @@ const nextConfig = {
   i18n: {
     // These are all the locales you want to support in your application.
     // These should generally match (or at least be a subset of) those in Sitecore.
-    locales: ['en', 'fr-FR', 'es-ES'],
+    locales: ['en', 'fr-FR', 'es-ES', 'ar-SA', 'ar-EG'],
     // This is the locale that will be used when visiting a non-locale
     // prefixed path e.g. `/about`.
     defaultLocale: process.env.DEFAULT_LANGUAGE || process.env.NEXT_PUBLIC_DEFAULT_LANGUAGE || 'en',
@@ -51,8 +54,20 @@ const nextConfig = {
     ],
   },
 
+  // Keep fictional demo brands out of search engines
+  async headers() {
+    return lockedSite
+      ? [
+          {
+            source: '/:path*',
+            headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }],
+          },
+        ]
+      : [];
+  },
+
   async rewrites() {
-    return [
+    const afterFiles = [
       // healthz check
       {
         source: '/healthz',
@@ -74,10 +89,20 @@ const nextConfig = {
         destination: '/api/editing/feaas/render',
       },
     ];
+    // Editing endpoints are not needed on a locked public host
+    const beforeFiles = lockedSite ? [{ source: '/api/editing/:path*', destination: '/404' }] : [];
+    return { beforeFiles, afterFiles, fallback: [] };
   },
 
   webpack: (config, options) => {
     if (!options.isServer) {
+      // Content SDK 2.5 pulls node-only helpers (fs, child_process) into the Pages Router client graph;
+      // they never run in the browser, so tell webpack not to bundle them.
+      config.resolve.fallback = {
+        ...config.resolve.fallback,
+        fs: false,
+        child_process: false,
+      };
       // Add a loader to strip out getComponentServerProps from components in the client bundle
       config.module.rules.unshift({
         test: /src\\components\\.*\.tsx$/,
