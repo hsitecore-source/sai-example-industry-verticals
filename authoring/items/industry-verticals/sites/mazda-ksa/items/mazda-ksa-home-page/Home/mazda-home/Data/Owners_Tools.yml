@@ -1,0 +1,23 @@
+---
+ID: "d90ca6bf-18b9-4af6-a42a-54be9b2f8abf"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "645b3044-8698-5029-aa3a-342b93f581a8"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Owners_Tools"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090438Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "152770a8-fec0-54a0-a5fe-de8089a56ec1"
+      Hint: Title
+      Value: "الملاك"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114233Z"

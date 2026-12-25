@@ -15,12 +15,28 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
-      Hint: Link
-      Value: "<link text=\"About Us\" linktype=\"external\" url=\"https://mazda.com.sa/about-us/\" anchor=\"\" target=\"\" />"
     - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
       Hint: Group
       Value: "MAZDA SAUDI ARABIA"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"About Us\" linktype=\"external\" url=\"https://mazda.com.sa/about-us/\" anchor=\"\" target=\"\" />"
     - ID: "ac614e28-8d7d-55b7-a5a5-ada92ad529c9"
       Hint: Description
       Value: "The city of Jeddah - the bride of the Red Sea and the commercial capital of the Kingdom of Saudi Arabia, is also the home of the country's first automobile distributor, Haji Husein Alireza & Co. Ltd."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114312Z"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "مازدا السعودية"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"من نحن\" linktype=\"external\" url=\"https://mazda.com.sa/ar/about-us/\" anchor=\"\" target=\"\" />"
+    - ID: "ac614e28-8d7d-55b7-a5a5-ada92ad529c9"
+      Hint: Description
+      Value: "مدينة جدة – عروس البحر الأحمر والعاصمة التجارية للمملكة العربية السعودية ، وهي أيضًا موطن أول موزع للسيارات في البلاد ، شركة الحاج حسين علي رضا وشركاه المحدودة."

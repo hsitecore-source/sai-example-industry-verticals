@@ -1,0 +1,24 @@
+---
+ID: "ea4c2bf9-da77-4efd-9af9-0d31e3a74ea5"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "1a0beb5c-9dab-5d77-bc12-c5a9baa9bdad"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Explore Tiles"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124025Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124025Z"

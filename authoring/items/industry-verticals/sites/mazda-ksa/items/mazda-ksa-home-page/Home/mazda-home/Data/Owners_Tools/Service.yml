@@ -1,0 +1,45 @@
+---
+ID: "b4a89188-e46d-41b2-b98e-0906ca9f4c24"
+Parent: "d90ca6bf-18b9-4af6-a42a-54be9b2f8abf"
+Template: "1132df2f-aa8f-5996-8452-fcc2a74fe8f6"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Owners_Tools/Service"
+SharedFields:
+- ID: "6017200f-b86e-5cb5-afa9-ef2fc00198a1"
+  Hint: Icon
+  Value: "<image mediaid=\"{ED705B53-FD08-4A29-A818-45C25DA9FC7D}\" alt=\"SERVICE\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+      Hint: Copy
+      Value: "HHA Mazda service team is well trained to provide you with exceptional service and ensure your vehicle is performing at its best."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090552Z"
+    - ID: "8277a64b-2260-589d-9ba6-88dc2707be8a"
+      Hint: Link
+      Value: "<link text=\"SCHEDULE A SERVICE\" linktype=\"external\" url=\"https://mazda.com.sa/owners-service/\" anchor=\"\" target=\"\" />"
+    - ID: "b5a7bab1-1e11-57e5-8650-295f714e9501"
+      Hint: Title
+      Value: "SERVICE"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "18c92ef4-c475-51e8-9e79-8fc1657ec3a5"
+      Hint: Copy
+      Value: "فريق خدمة مازدا الحاج حسين علي رضا مدرب جيدا لتزويدك بخدمة استثنائية وضمان أداء سيارتك في أفضل حالاتها."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114234Z"
+    - ID: "8277a64b-2260-589d-9ba6-88dc2707be8a"
+      Hint: Link
+      Value: "<link text=\"أحجز موعد صيانة دورية\" linktype=\"external\" url=\"https://mazda.com.sa/ar/owners-service/\" anchor=\"\" target=\"\" />"
+    - ID: "b5a7bab1-1e11-57e5-8650-295f714e9501"
+      Hint: Title
+      Value: "الصيانة"

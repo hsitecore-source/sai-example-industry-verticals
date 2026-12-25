@@ -1,0 +1,42 @@
+---
+ID: "8357a765-c875-4161-adb9-19d2e165f49c"
+Parent: "8be3c504-2d5f-4fdb-add3-73eff085f6de"
+Template: "c4f1d241-e583-5114-8749-ef2adddd2f91"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60/Data/Hero_var2"
+SharedFields:
+- ID: "19d47c68-5c78-54a5-83fe-f1ad9b1527e8"
+  Hint: MobileImage
+  Value: "<image mediaid=\"{13E09302-DE03-432D-9663-D595C9F59377}\" alt=\"Mazda CX-60\" />"
+- ID: "4c2fa574-6e10-5b4c-a136-cc50a9bea41d"
+  Hint: Image
+  Value: "<image mediaid=\"{992BBEF7-AE81-4385-B480-9831A972A0BB}\" alt=\"Mazda CX-60\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090446Z"
+    - ID: "ae1fa2fe-368a-5195-958b-a19acc35baef"
+      Hint: Title
+      Value: "Mazda CX-60"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: " "
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114240Z"
+    - ID: "9ea6e861-1813-5bdf-8ac5-6115ae8cdf9d"
+      Hint: CtaLink
+      Value: "<link linktype=\"external\" url=\"\" />"
+    - ID: "ae1fa2fe-368a-5195-958b-a19acc35baef"
+      Hint: Title
+      Value: "مازدا CX-60"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: " "

@@ -1,0 +1,17 @@
+---
+ID: "1bf6df36-d67a-479d-92ee-a3490618ea4d"
+Parent: "ed4eb732-c8d7-470b-adca-e85737aa67e3"
+Template: "c14bf746-030f-4e59-8594-395f6d299e61"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Settings/Shared Sites Settings"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{4CAE3F14-39ED-448F-A48C-F7A985A6EB77}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063224Z"

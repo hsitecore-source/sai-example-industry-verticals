@@ -1,0 +1,27 @@
+---
+ID: "dd932c5a-3ea4-4ffc-9952-113ec05a133c"
+Parent: "046e1388-0e57-4e38-8af7-2797d487b0f0"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Partial Designs/SitecoreNation Header"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: "sitecorenation-header"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{5D9E52BE-BEDF-41EE-B75A-30ECAB5BCBC6}\" ds=\"{FB0E8AB6-DB31-57D0-B970-28C292E62593}\" id=\"{F8A81CA3-6742-54A4-8019-0C2061919812}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-header\" /><r uid=\"{621AB57D-E8AB-4579-A596-063A04C71D68}\" ds=\"\" id=\"{E6480C29-59C0-5D27-892B-AC4A0CC6ABAE}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-header\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065124Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065124Z"

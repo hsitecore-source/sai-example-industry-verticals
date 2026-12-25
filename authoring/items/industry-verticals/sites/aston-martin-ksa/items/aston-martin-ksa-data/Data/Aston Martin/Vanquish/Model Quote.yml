@@ -1,0 +1,39 @@
+---
+ID: "676e9afc-043b-427e-8c55-c562cd3da272"
+Parent: "eeab8393-ab69-5ef7-8fa0-8d6ebcac9a7b"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Model Quote"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+- ID: "ed30e26d-91bc-5921-84a1-0b5c808e3114"
+  Hint: LightText
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125238Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "Roberto Fedeli, Chief Technical Officer"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "It was inconceivable that a new Aston Martin flagship should be powered by anything other than a state-of-the-art V12. One which delivers performance characteristics unmatched by any other car in its category."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125238Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "روبرتو فيديلي، كبير المسؤولين الفنيين"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "لم يكن من المتصور أن تكون سيارة أستون مارتن الرائدة الجديدة مدعومة بأي شيء آخر غير محرك V12 المتطور. سيارة توفر خصائص أداء لا مثيل لها في أي سيارة أخرى في فئتها."

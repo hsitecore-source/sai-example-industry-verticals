@@ -1,0 +1,51 @@
+---
+ID: "80949c9c-450a-4d59-b8f3-9ff9a686998b"
+Parent: "beff1229-5eb7-4074-881b-224010f3f59b"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Model Range/Vanquish"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{D0F657C2-FE1B-45CB-9C6F-363635947FB2}\" alt=\"Vanquish\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124034Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "ZENITH. DRIVEN."
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "Vanquish"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "A sports car in an SUV with no compromises."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "A sports car in an SUV with no compromises."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124034Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "زينيث. مدفوعة."
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "قهر"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "سيارة رياضية في سيارة SUV بدون أي تنازلات."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "سيارة رياضية في سيارة SUV بدون أي تنازلات."

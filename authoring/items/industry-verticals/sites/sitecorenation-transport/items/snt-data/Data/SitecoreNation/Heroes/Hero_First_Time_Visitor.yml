@@ -1,0 +1,42 @@
+---
+ID: "bc4c27d2-9431-47e9-aac2-a93df763f5ad"
+Parent: "a457d8bf-e142-4e4b-925a-2bb4f1659bb0"
+Template: "2c8f2fdc-d0b6-5b1d-bf56-8c4432ac9a32"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Heroes/Hero_First_Time_Visitor"
+SharedFields:
+- ID: "e3a8d26d-ec50-54bc-ba3d-6038c4a4f71e"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "Sectors"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092944Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "Explore the ministry's transport sectors."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "Container ship and cranes at a seaport"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "القطاعات"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092945Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "استكشف قطاعات النقل التابعة للوزارة."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "سفينة حاويات ورافعات في ميناء بحري"

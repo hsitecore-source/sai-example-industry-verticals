@@ -1,0 +1,42 @@
+---
+ID: "adb01346-eb13-4f2c-a18d-cf4bd76db764"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Hero_Weekend_Showroom"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{92C97D4D-EAEA-4C93-B313-F51B5FDBF0B2}\" alt=\"Aston Martin showroom\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042116Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "New Aston Martin Models"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"Contact\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/contact-us\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "Visit us to explore, test drive."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042128Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "طرازات أستون مارتن الجديدة"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"اتصال\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/contact-us\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "زرنا لاستكشاف وتجربة القيادة."

@@ -1,0 +1,30 @@
+---
+ID: "38022a05-6c2e-428b-8b6e-0b3bdaa5803c"
+Parent: "64fe2b6d-e536-436b-aea2-9e9c9b9ac22e"
+Template: "b4e3c7ff-dc9f-5c9c-b308-4bc5d9d01a69"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3-hatchback/Data/Model_Nav/Grades and Specifications"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090554Z"
+    - ID: "f0d53fd5-19d7-5f4b-acee-a5469b815956"
+      Hint: Link
+      Value: "<link text=\"Grades and Specifications\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda3-hatchback/grades/\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114238Z"
+    - ID: "f0d53fd5-19d7-5f4b-acee-a5469b815956"
+      Hint: Link
+      Value: "<link text=\"الفئات والمواصفات\" linktype=\"external\" url=\"https://mazda.com.sa/ar/vehicles/mazda3-hatchback/grades/\" anchor=\"\" target=\"\" />"

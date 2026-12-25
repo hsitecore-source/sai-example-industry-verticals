@@ -1,0 +1,13 @@
+---
+ID: "af643742-e740-4b1b-ab92-ac7553c562e1"
+Parent: "cc129dd9-fa7c-4817-9c7c-75a11f15313e"
+Template: "b762d567-87f5-493c-bb48-0c455d834457"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/Texts"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063257Z"

@@ -1,0 +1,30 @@
+---
+ID: "5e2418fb-6e23-435d-9cf6-94bd48aef432"
+Parent: "eeab8393-ab69-5ef7-8fa0-8d6ebcac9a7b"
+Template: "630985bc-2a55-5f47-8222-342313b94a69"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Quote"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125230Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125230Z"
+    - ID: "54894994-9bfb-57bf-89ff-e482d13c9f48"
+      Hint: PreTitle
+      Value: "أستون مارتن"
+    - ID: "70af09ba-95c7-5d52-8f2c-3f02f0ecdea7"
+      Hint: Title
+      Value: "نحن في رحلة لا تتوقف لتحقيق الإشباع العميق. رغبة في التقاط المشاعر الإنسانية الصافية لتجربة القيادة."

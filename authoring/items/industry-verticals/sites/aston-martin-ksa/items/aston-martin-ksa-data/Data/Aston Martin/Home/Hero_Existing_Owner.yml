@@ -1,0 +1,42 @@
+---
+ID: "1eda12f6-dc6b-461c-bdc4-a46b1ddd3798"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Hero_Existing_Owner"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{E0F0DA17-18AF-4466-84F8-89AA9E3A7111}\" alt=\"After-sales with Saudi Arabia\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042113Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "Book a service"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"Book your next service online\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/service\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "After-sales with Saudi Arabia"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042125Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "حجز خدمة"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"حجز خدمتك القادمة عبر الإنترنت\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/service\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "ما بعد البيع في المملكة العربية السعودية"

@@ -1,0 +1,17 @@
+---
+ID: "aaa537cf-b18d-4fb4-aa30-f0b5ba300d81"
+Parent: "ed4eb732-c8d7-470b-adca-e85737aa67e3"
+Template: "c2dc4690-af44-48c7-bb21-90d1ad246732"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Settings/Redirects"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{DC338247-8B52-4159-8095-88F00E323E2D}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063221Z"

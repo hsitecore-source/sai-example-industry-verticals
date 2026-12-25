@@ -15,9 +15,22 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
-      Hint: Link
-      Value: "<link text=\"Design\" linktype=\"external\" url=\"https://mazda.com.sa/why-mazda-design/\" anchor=\"\" target=\"\" />"
     - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
       Hint: Group
       Value: "WHY MAZDA"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Design\" linktype=\"external\" url=\"https://mazda.com.sa/why-mazda-design/\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114310Z"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "لماذا مازدا"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"التصميم\" linktype=\"external\" url=\"https://mazda.com.sa/ar/why-mazda-design/\" anchor=\"\" target=\"\" />"

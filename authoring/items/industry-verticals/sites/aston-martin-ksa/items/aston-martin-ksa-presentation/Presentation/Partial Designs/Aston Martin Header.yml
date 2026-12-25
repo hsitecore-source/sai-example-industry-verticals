@@ -1,0 +1,20 @@
+---
+ID: "28bbe973-f550-4d7c-b8f0-8c2d8583e9be"
+Parent: "4d0a8527-f13e-4f12-b230-615fc89cb2af"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Partial Designs/Aston Martin Header"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: "aston-martin-header"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\">\n  <d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\">\n    <r\n      uid=\"{77AF1E6D-445E-5198-9697-03FCCFFD016C}\"\n      p:before=\"*\"\n      s:ds=\"{5A99FC89-0B85-59CF-86BA-AA35D7052061}\"\n      s:id=\"{24EC28D4-E121-5E76-8EAC-BE658694FF07}\"\n      s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\"\n      s:ph=\"headless-header\" />\n  </d>\n</r>\n"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122849Z"

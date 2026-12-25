@@ -1,0 +1,51 @@
+---
+ID: "151decf2-aee6-41ab-9b70-c021f16c728f"
+Parent: "4bec8ab6-f93e-4bbc-afaa-97518557b59e"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Interior/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{87392A2E-C988-49AF-843A-B57BF2800E4C}\" alt=\"The forefront of connectivity\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125236Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "INFOTAINMENT"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "The forefront of connectivity"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Experience the next-generation in-house infotainment system that redefines connectivity with online features, 3D mapping, and full integration of wireless Apple CarPlay® and wired Android Auto®. Effortlessly control it via voice or touch to immerse yourself in an intuitive cabin for an unadulterated, sensorial spectacle."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Experience the next-generation in-house infotainment system that redefines connectivity with online features, 3D mapping, and full integration of wireless Apple CarPlay® and wired Android Auto®. Effortlessly control it via voice or touch to immerse yourself in an intuitive cabin for an unadulterated, sensorial spectacle."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125237Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "المعلومات والترفيه"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "طليعة الاتصال"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "استمتع بتجربة الجيل التالي من نظام المعلومات والترفيه الداخلي الذي يعيد تعريف الاتصال من خلال ميزات الإنترنت ورسم الخرائط ثلاثية الأبعاد والتكامل الكامل مع Apple CarPlay® اللاسلكي وAndroid Auto® السلكي. يمكنك التحكم بها دون عناء عن طريق الصوت أو اللمس لتنغمس في مقصورة بديهية للاستمتاع بمشهد حسي خالص."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "استمتع بتجربة الجيل التالي من نظام المعلومات والترفيه الداخلي الذي يعيد تعريف الاتصال من خلال ميزات الإنترنت ورسم الخرائط ثلاثية الأبعاد والتكامل الكامل مع Apple CarPlay® اللاسلكي وAndroid Auto® السلكي. يمكنك التحكم بها دون عناء عن طريق الصوت أو اللمس لتنغمس في مقصورة بديهية للاستمتاع بمشهد حسي خالص."

@@ -1,0 +1,51 @@
+---
+ID: "ceee7cc6-98ac-4d39-b459-9f20eec362ed"
+Parent: "21a5644c-eb0e-4294-a208-144099935b09"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Interior/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{834AE57E-7D8D-4720-BA17-E7B71F62AF81}\" alt=\"A FURORE OF FOCUS\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124945Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "CENTRE CONSOLE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A FURORE OF FOCUS"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The ergonomically evolved and lowered centre console places you in the epicentre of every quiver of Vantage. 202mph. Flowing from your fingertips. Orbiting around a stop/start button that can erupt at the glance of an index. Marrying the digital with the analogue. Allowing you to dance through different drive modes with a twist of a wrist."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The ergonomically evolved and lowered centre console places you in the epicentre of every quiver of Vantage. 202mph. Flowing from your fingertips. Orbiting around a stop/start button that can erupt at the glance of an index. Marrying the digital with the analogue. Allowing you to dance through different drive modes with a twist of a wrist."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124946Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "وحدة التحكم المركزية"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "موجة من التركيز"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تضعك وحدة التحكم المركزية المتطورة والمخفضة هندسيًا في مركز كل جعبة من سيارات Vantage. 202 ميلا في الساعة. تتدفق من أطراف أصابعك. يدور حول زر التوقف/البدء الذي يمكن أن ينفجر بنظرة سريعة على المؤشر. الزواج الرقمي مع التناظري. مما يسمح لك بالرقص عبر أوضاع القيادة المختلفة بلفة من المعصم."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تضعك وحدة التحكم المركزية المتطورة والمخفضة هندسيًا في مركز كل جعبة من سيارات Vantage. 202 ميلا في الساعة. تتدفق من أطراف أصابعك. يدور حول زر التوقف/البدء الذي يمكن أن ينفجر بنظرة سريعة على المؤشر. الزواج الرقمي مع التناظري. مما يسمح لك بالرقص عبر أوضاع القيادة المختلفة بلفة من المعصم."

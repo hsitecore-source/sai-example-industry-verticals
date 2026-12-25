@@ -1,0 +1,42 @@
+---
+ID: "714a0bfc-7daa-44aa-adb5-90578b2d63cd"
+Parent: "31bcf626-0244-4ef5-aab5-512bb8836875"
+Template: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Test Drive/Showrooms/Jeddah"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044624Z"
+    - ID: "9c7397dc-a88f-5024-881c-a47fae59bbca"
+      Hint: Link
+      Value: "<link text=\"0544997744\" linktype=\"external\" url=\"tel:0544997744\" anchor=\"\" target=\"\" />"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "Jeddah"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "Al-Madinah Al-Munawarah Rd, As Salamah, Jeddah 23525, Saudi Arabia. Sunday – Thursday: 09:30 am – 01:00 pm, 04:30 pm – 09:00 pm. Saturday: 04:30 pm – 09:00 pm. Friday: Closed."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044654Z"
+    - ID: "9c7397dc-a88f-5024-881c-a47fae59bbca"
+      Hint: Link
+      Value: "<link text=\"0544997744\" linktype=\"external\" url=\"tel:0544997744\" anchor=\"\" target=\"\" />"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "جدة"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "طريق المدينة المنورة، السلامة، جدة 23525، المملكة العربية السعودية. الأحد - الخميس: 09:30 صباحًا – 01:00 ظهرًا، 04:30 عصرًا – 09:00 مساءً. السبت: 04:30 عصرًا – 09:00 مساءً. الجمعة: مغلق."

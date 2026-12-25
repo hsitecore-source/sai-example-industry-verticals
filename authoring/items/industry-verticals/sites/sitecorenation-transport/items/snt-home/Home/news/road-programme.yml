@@ -4,72 +4,72 @@ Parent: "9babfc3c-0ff9-5e2c-baab-b0576fa478af"
 Template: "a371a10e-4238-5186-a087-ec84a2879322"
 Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/news/road-programme"
 SharedFields:
-- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
-  Hint: Page Design
-  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
-- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
-  Hint: __Renderings
-  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{B712830D-C981-5831-A203-A5339C120183}\" ds=\"\" id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BEC85B921-188A-43CB-B1B9-F4EFDECBFEA1%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{86614935-8463-5736-8EFA-011D3574653B}\" ds=\"\" id=\"{4F811387-932E-5C95-8067-4AFD0791358F}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /></d></r>"
-- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
-  Hint: RouteKey
-  Value: "/news/road-programme"
 - ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
   Hint: HeroImage
   Value: "<image mediaid=\"{9574DEC4-901D-52C3-B25C-D23148A3BE09}\" alt=\"\" />"
-- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
-  Hint: __Sortorder
-  Value: "900"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/news/road-programme"
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
 - ID: "636345eb-ed5d-50aa-9e2d-c74b5d9f7dac"
   Hint: NewsRef
   Value: "{A807679B-5117-5E45-8C47-849F77327555}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{B712830D-C981-5831-A203-A5339C120183}\" p:before=\"*\" s:id=\"{13213874-8D1F-5E95-80B3-A0BD17B57DD3}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames=%7BEC85B921-188A-43CB-B1B9-F4EFDECBFEA1%7D&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{86614935-8463-5736-8EFA-011D3574653B}\" p:after=\"r[@uid='{B712830D-C981-5831-A203-A5339C120183}']\" s:id=\"{4F811387-932E-5C95-8067-4AFD0791358F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{C4D7E2B1-3A58-4F96-8E0D-27B9516FA3C8}\" p:after=\"*[1=2]\" s:ds=\"{BD45D03F-296C-5519-8801-FCCEE075BA40}\" s:id=\"{63B7D134-B44E-5280-84B1-BF156DE61805}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\"><rls><ruleset s:pet=\"true\"><rule uid=\"{7B04674F-5461-4854-8664-9C9E3E479101}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_75ff95d371e84ddeb55e4838d9d9381c\"><conditions><condition uid=\"2B7E585DE25E413EA8446DF63906B17C\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_75ff95d371e84ddeb55e4838d9d9381c\" /></conditions><actions><action uid=\"{A57BB754-4DC2-4DFD-AF6A-0B56588CE8DD}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"ae365082-cb82-46f9-9fd0-d351e524beb8\" /></actions></rule><rule uid=\"{3E7B9157-C9A8-4007-9AB3-31E11581AB27}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_8bf980e630284c5db15eafb93e0116a8\"><conditions><condition uid=\"EFD6ED7A6BDD46C8BCD12C228453BEE9\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_8bf980e630284c5db15eafb93e0116a8\" /></conditions><actions><action uid=\"{5FC9751C-2559-46B5-8CB1-C8F9A7529AD0}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"104f1309-3b08-5289-85ce-47df8ec95ebc\" /></actions></rule><rule uid=\"{0FCDDF93-6366-432B-9CDB-914B72A35D91}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_6a9ce78c2f35400985b01f6f3676e497\"><conditions><condition uid=\"9AEF3783EF1F470885B20FF822BC0DB1\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_6a9ce78c2f35400985b01f6f3676e497\" /></conditions><actions><action uid=\"{30F13AAB-5C8C-44AF-99C1-2435E87539FD}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"7f10c75c-cef9-5e6a-a574-d7a97008d578\" /></actions></rule><rule uid=\"{97E5239A-991F-49BD-8531-124EC7478BC4}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_5d4bee6ee0554f2fa2f74663ba98bd9a\"><conditions><condition uid=\"C02E8AF0438740E48EDCE2C8D88A892B\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_5d4bee6ee0554f2fa2f74663ba98bd9a\" /></conditions><actions><action uid=\"{2D00FB49-3792-48C4-8638-B1CE4211C559}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"104f1309-3b08-5289-85ce-47df8ec95ebc\" /></actions></rule><rule uid=\"{655F040A-8D75-49B7-9B95-68C1BC9B44D1}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_ba4233ffbc744e52a2a4f486b5ce61c2\"><conditions><condition uid=\"9AE7992220D7474EAC87360B76C30873\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_ba4233ffbc744e52a2a4f486b5ce61c2\" /></conditions><actions><action uid=\"{F4F92EF5-E1FB-43B2-9E11-A3B5CF067495}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"ae365082-cb82-46f9-9fd0-d351e524beb8\" /></actions></rule><rule uid=\"{FBCAAD18-ABE7-414A-946D-AC6E72EBA162}\" s:name=\"c4d7e2b13a584f968e0d27b9516fa3c8_6ee054170107459aadea4df8228b5f47\"><conditions><condition uid=\"83DF49FCC2D44F19A2CC4D597022B50B\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"c4d7e2b13a584f968e0d27b9516fa3c8_6ee054170107459aadea4df8228b5f47\" /></conditions><actions><action uid=\"{8747DDE5-B721-448D-8CF1-A8B52F105C20}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"7f10c75c-cef9-5e6a-a574-d7a97008d578\" /></actions></rule><rule uid=\"{00000000-0000-0000-0000-000000000000}\" s:name=\"Default\"><conditions><condition uid=\"223FC47A617542159D50746581A66F03\" s:id=\"{4888ABBB-F17D-4485-B14B-842413F88732}\" /></conditions></rule></ruleset></rls></r></d></r>"
 Languages:
 - Language: "en"
   Versions:
   - Version: 1
     Fields:
-    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
-      Hint: __Created
-      Value: "20261222T090000Z"
-    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
-      Hint: Title
-      Value: "News article"
-    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
-      Hint: NavigationTitle
-      Value: "News article"
     - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
       Hint: Summary
       Value: "Demo announcement about planned road maintenance."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
     - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
       Hint: MetaTitle
       Value: "National road maintenance programme announced"
-    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
-      Hint: MetaDescription
-      Value: "Demo announcement about planned road maintenance."
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "News article"
     - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
       Hint: HeroAlt
       Value: "Road maintenance"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "News article"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Demo announcement about planned road maintenance."
 - Language: "ar-SA"
   Versions:
   - Version: 1
     Fields:
-    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
-      Hint: __Created
-      Value: "20261222T090000Z"
-    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
-      Hint: Title
-      Value: "برنامج صيانة الطرق"
-    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
-      Hint: NavigationTitle
-      Value: "برنامج صيانة الطرق"
     - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
       Hint: Summary
       Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
     - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
       Hint: MetaTitle
       Value: "الإعلان عن البرنامج الوطني لصيانة الطرق"
-    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
-      Hint: MetaDescription
-      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "برنامج صيانة الطرق"
     - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
       Hint: HeroAlt
       Value: "صيانة الطرق"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "برنامج صيانة الطرق"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."

@@ -1,0 +1,33 @@
+---
+ID: "b394a4ca-2204-4fa3-adf6-7f1d50a8d9cc"
+Parent: "83da3c78-579b-437d-83f6-5599f0b7ca7e"
+Template: "3a960baa-e952-5473-950f-ca642c2b3ddd"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3-hatchback/Data/Exterior_Colours/Colour 41W"
+SharedFields:
+- ID: "5f134509-ab8f-5678-8b0e-ea65367cc269"
+  Hint: Image
+  Value: "<image mediaid=\"{F6018DFA-08B5-4075-B4CB-35E703D849E6}\" alt=\"41W\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090557Z"
+    - ID: "29914d0b-8177-56e4-ac61-8250a3eab01b"
+      Hint: Caption
+      Value: "41W"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114246Z"
+    - ID: "29914d0b-8177-56e4-ac61-8250a3eab01b"
+      Hint: Caption
+      Value: "41W"

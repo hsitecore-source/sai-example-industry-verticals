@@ -1,0 +1,48 @@
+---
+ID: "3c1bf3c7-1f50-43b0-97ff-2f4391b4257b"
+Parent: "de119f9b-1777-4eb9-b222-a3f68042db9a"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Home/vantage"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{425C7157-9D34-4BC8-9134-16AAB36640EC}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{24B4F525-5FAF-44CC-9E85-194AEF152487}\" p:before=\"*\" s:ds=\"{FF705E42-9878-49FB-9EB0-388D2E988DC5}\" s:id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\"><rls><ruleset s:pet=\"true\"><rule uid=\"{F32B0555-CC7B-45E1-BFBB-9D84F5402F2A}\" s:name=\"24b4f5255faf44cc9e85194aef152487_10dd52f57e3f4774b84303af9091795a\"><conditions><condition uid=\"3C660CCB2AD7485B8A4C1B90FE41267E\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"24b4f5255faf44cc9e85194aef152487_10dd52f57e3f4774b84303af9091795a\" /></conditions><actions><action uid=\"{531DFE0A-54E1-442F-B8AA-1B440FA259C9}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"8acdda4e-fb66-4fe9-9222-70f31184b84e\" /></actions></rule><rule uid=\"{BBBEA750-4DB5-4C24-BB95-EDD85C9890AA}\" s:name=\"24b4f5255faf44cc9e85194aef152487_8f060964466a46588dc98d4e3939e6c6\"><conditions><condition uid=\"B26A562CED374EB49D463768F6DE49C7\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"24b4f5255faf44cc9e85194aef152487_8f060964466a46588dc98d4e3939e6c6\" /></conditions><actions><action uid=\"{F5AA33DF-C7D4-4BCD-AAB3-05021FC783EB}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"28b30dbd-a085-4138-a3b8-79b913c07218\" /></actions></rule><rule uid=\"{00000000-0000-0000-0000-000000000000}\" s:name=\"Default\"><conditions><condition uid=\"579A4F3D0B1F4AA4BBDF8B031D30DB49\" s:id=\"{4888ABBB-F17D-4485-B14B-842413F88732}\" /></conditions></rule></ruleset></rls></r><r uid=\"{BECFDACA-5F3D-453C-83E8-EE34F2DEDEAA}\" p:after=\"r[@uid='{24B4F525-5FAF-44CC-9E85-194AEF152487}']\" s:ds=\"{9E37E873-6BDD-44A4-A4A9-C406558760D7}\" s:id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{B3F2B3B1-8B73-4379-ACC9-78502755DDD8}\" p:after=\"r[@uid='{BECFDACA-5F3D-453C-83E8-EE34F2DEDEAA}']\" s:ds=\"{AD8DEB3B-CA03-4D54-80D4-A898CB94EF5D}\" s:id=\"{F5E6F453-570C-5C81-9EFB-EF9DD274EF59}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{55658586-93FF-40AD-9641-E8B28393CE23}\" p:after=\"r[@uid='{B3F2B3B1-8B73-4379-ACC9-78502755DDD8}']\" s:ds=\"{9C899717-4BF7-4FE0-AF0A-F6E178AF03D4}\" s:id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{095F16E1-CE23-4FF3-8DD9-8897B54E3E33}\" p:after=\"r[@uid='{55658586-93FF-40AD-9641-E8B28393CE23}']\" s:ds=\"{4E1AD196-BE5B-4917-972E-FDAAA796AF7D}\" s:id=\"{BDD89323-B9FB-5F4C-B38E-DC8491DCAA1B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /><r uid=\"{6A77D123-8951-4B98-8B03-2A1430D932ED}\" p:after=\"r[@uid='{095F16E1-CE23-4FF3-8DD9-8897B54E3E33}']\" s:ds=\"{EA14634F-AF9C-4501-9843-60BD71691223}\" s:id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" s:ph=\"headless-main\" /><r uid=\"{FFCB5D79-7BC9-4386-BCD4-B906F55EE477}\" p:after=\"r[@uid='{6A77D123-8951-4B98-8B03-2A1430D932ED}']\" s:ds=\"{21A5644C-EB0E-4294-A208-144099935B09}\" s:id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" s:ph=\"headless-main\" /><r uid=\"{4D5ABA78-9BF9-4A01-9E69-3A800B6FFC36}\" p:after=\"r[@uid='{FFCB5D79-7BC9-4386-BCD4-B906F55EE477}']\" s:ds=\"{5F475390-31AE-4DDA-A4A4-3CC9AE414179}\" s:id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8\" s:ph=\"headless-main\" /><r uid=\"{D7BC8ACD-B64C-433B-8839-1EE1C98923AF}\" p:after=\"r[@uid='{4D5ABA78-9BF9-4A01-9E69-3A800B6FFC36}']\" s:ds=\"{52F9E8FA-999B-44C8-BE39-7C000A123C2B}\" s:id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9\" s:ph=\"headless-main\" /><r uid=\"{0128A0AA-AF63-4299-9D2E-057D895C4E23}\" p:after=\"r[@uid='{D7BC8ACD-B64C-433B-8839-1EE1C98923AF}']\" s:ds=\"{F0BEEF1F-859D-4CD9-9A46-139E376A8108}\" s:id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=10\" s:ph=\"headless-main\" /><r uid=\"{45354615-C685-44A8-ACB6-FA43D28A2597}\" p:after=\"*[1=2]\" s:ds=\"{CFA87E9E-1361-4F45-9C51-71D1AB9F89EA}\" s:id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=11\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124924Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Vantage | Aston Martin Saudi Arabia"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "vantage"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Vantage"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Discover the new Vantage at Aston Martin Saudi Arabia. Experience the ultimate luxury sports car with unparalleled design and performance."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124957Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "الفضل | أستون مارتن"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "الفضل"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "فانتاج. اسم اغتصب في سباقات الملوك. متماسك مع القدر. مزورة في نيران الحد. ليس مجرد مزار لأوقات الدورات بل يقف كرمز للباحثين عن الإثارة."

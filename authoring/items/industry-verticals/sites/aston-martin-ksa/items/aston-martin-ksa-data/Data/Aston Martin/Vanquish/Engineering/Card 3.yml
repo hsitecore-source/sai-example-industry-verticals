@@ -1,0 +1,51 @@
+---
+ID: "8548447e-c7c9-40e0-bb3d-9de2569dcfa0"
+Parent: "04c18dcd-fb79-4396-94ba-0b89138c3ce5"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Engineering/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{E04D86D1-8529-4C05-9969-0A542098D8CC}\" alt=\"The pinnacle of control\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125243Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "HANDLING AND STEERING"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "The pinnacle of control"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "With tuned body stiffness through meticulous extra bracing, Vanquish gives maximum feedback and dynamism. The longest wheelbase in its category guarantees class leading comfort and stability at high speeds. The cutting-edge ESP system incorporates an industry-leading predictive technology and ensures that every drive is a masterclass in control and agility."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "With tuned body stiffness through meticulous extra bracing, Vanquish gives maximum feedback and dynamism. The longest wheelbase in its category guarantees class leading comfort and stability at high speeds. The cutting-edge ESP system incorporates an industry-leading predictive technology and ensures that every drive is a masterclass in control and agility."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125244Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "المناولة والتوجيه"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "قمة السيطرة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "بفضل صلابة الجسم المضبوطة من خلال الدعامات الإضافية الدقيقة، توفر سيارة Vanquish أقصى قدر من ردود الفعل والديناميكية. تضمن قاعدة العجلات الأطول في فئتها راحة وثباتًا رائدين في فئتها عند السرعات العالية. يشتمل نظام ESP المتطور على تقنية تنبؤية رائدة في الصناعة ويضمن أن كل قيادة هي فئة متقدمة في التحكم وخفة الحركة."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "بفضل صلابة الجسم المضبوطة من خلال الدعامات الإضافية الدقيقة، توفر سيارة Vanquish أقصى قدر من ردود الفعل والديناميكية. تضمن قاعدة العجلات الأطول في فئتها راحة وثباتًا رائدين في فئتها عند السرعات العالية. يشتمل نظام ESP المتطور على تقنية تنبؤية رائدة في الصناعة ويضمن أن كل قيادة هي فئة متقدمة في التحكم وخفة الحركة."

@@ -11,6 +11,24 @@
         "path": "/sitecore/content/industry-verticals/aston-martin-ksa/Data",
         "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "aston-martin-ksa-media",
+        "path": "/sitecore/media library/Project/industry-verticals/aston-martin-ksa/Aston Martin",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "aston-martin-ksa-home",
+        "path": "/sitecore/content/industry-verticals/aston-martin-ksa/Home",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "aston-martin-ksa-presentation",
+        "path": "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
       }
     ]
   }

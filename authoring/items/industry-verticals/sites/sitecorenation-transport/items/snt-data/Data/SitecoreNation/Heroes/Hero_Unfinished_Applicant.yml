@@ -1,0 +1,42 @@
+---
+ID: "cac536bb-fcf7-48f9-a593-6b6836c48e5c"
+Parent: "a457d8bf-e142-4e4b-925a-2bb4f1659bb0"
+Template: "2c8f2fdc-d0b6-5b1d-bf56-8c4432ac9a32"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Heroes/Hero_Unfinished_Applicant"
+SharedFields:
+- ID: "e3a8d26d-ec50-54bc-ba3d-6038c4a4f71e"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{546CF127-A2A9-5316-BF72-2200737E5DAD}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "Apply for Transport Operator Licence"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092935Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "Apply to operate a transport business."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "Transport operator checking a tablet beside a truck fleet"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "طلب ترخيص مشغّل نقل"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092935Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "قدّم طلباً لتشغيل منشأة نقل."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "مشغّل نقل يراجع جهازاً لوحياً بجانب أسطول شاحنات"

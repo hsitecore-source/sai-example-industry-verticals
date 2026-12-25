@@ -1,0 +1,26 @@
+---
+ID: "64fe2b6d-e536-436b-aea2-9e9c9b9ac22e"
+Parent: "a7acad34-b909-4be1-a487-794ec4d6c3fb"
+Template: "6d5e27fc-bbae-5006-a220-39f47e70ad53"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3-hatchback/Data/Model_Nav"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090444Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114237Z"
+    - ID: "2f342f72-ca2a-5436-b305-9909d6373a45"
+      Hint: ModelLink
+      Value: "<link text=\"مازدا 3 هاتشباك\" linktype=\"external\" url=\"/mazda3-hatchback\" anchor=\"\" target=\"\" />"
+    - ID: "c7e54214-e91a-5da8-9dfe-dd609f68e6b5"
+      Hint: CtaLink
+      Value: "<link text=\"كتيب رقمي\" linktype=\"external\" url=\"https://www.hha.com.sa/web/brochure/Mazda3_Brochure.pdf\" anchor=\"\" target=\"_blank\" />"

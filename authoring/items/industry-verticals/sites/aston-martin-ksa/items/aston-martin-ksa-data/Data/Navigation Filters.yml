@@ -1,0 +1,13 @@
+---
+ID: "2e253064-1a04-47af-a2ea-f0d0599c68dd"
+Parent: "6d079516-e3f3-4fa2-83b6-e43f0ef0a912"
+Template: "9c2d0fdf-4daf-4494-bde7-f857f1924825"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Navigation Filters"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T121413Z"

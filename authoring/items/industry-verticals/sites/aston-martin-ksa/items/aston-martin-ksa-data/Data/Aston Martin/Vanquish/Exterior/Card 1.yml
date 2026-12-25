@@ -1,0 +1,51 @@
+---
+ID: "aaf24bd7-3122-41fd-bca6-c11b7c0e6d5e"
+Parent: "1e50caf4-a119-4733-a018-d5b5006e4c53"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Exterior/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{73E74477-C8DA-4D16-A070-19C30672FF52}\" alt=\"The stature of an icon\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125225Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "FRONT"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "The stature of an icon"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Vanquish commands attention with its assertive, unmistakable design and lightweight carbon fibre body. Its stunning front grille feeds the V12, with a unique tidal wave concave form that exudes an aura of ruthless domination. Distinct Thermo Louvres add not only a graphic element to the muscular body but serve as air outlets cooling the colossal V12 engine. The wide bumper with an integrated splitter completes its aggressive stance."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Vanquish commands attention with its assertive, unmistakable design and lightweight carbon fibre body. Its stunning front grille feeds the V12, with a unique tidal wave concave form that exudes an aura of ruthless domination. Distinct Thermo Louvres add not only a graphic element to the muscular body but serve as air outlets cooling the colossal V12 engine. The wide bumper with an integrated splitter completes its aggressive stance."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125225Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "أمام"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "مكانة الأيقونة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تجذب سيارة Vanquish الانتباه بتصميمها الحازم الذي لا لبس فيه وجسمها خفيف الوزن المصنوع من ألياف الكربون. يغذي شبكها الأمامي المذهل محرك V12، بشكل مقعر فريد من نوعه لموجة المد والجزر، ينضح بهالة من الهيمنة القاسية. لا تضيف اللوفرات الحرارية المميزة عنصرًا رسوميًا إلى الجسم العضلي فحسب، بل تعمل بمثابة منافذ هواء لتبريد المحرك الضخم V12. ويكمل المصد العريض المزود بفاصل مدمج مظهرها العدواني."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تجذب سيارة Vanquish الانتباه بتصميمها الحازم الذي لا لبس فيه وجسمها خفيف الوزن المصنوع من ألياف الكربون. يغذي شبكها الأمامي المذهل محرك V12، بشكل مقعر فريد من نوعه لموجة المد والجزر، ينضح بهالة من الهيمنة القاسية. لا تضيف اللوفرات الحرارية المميزة عنصرًا رسوميًا إلى الجسم العضلي فحسب، بل تعمل بمثابة منافذ هواء لتبريد المحرك الضخم V12. ويكمل المصد العريض المزود بفاصل مدمج مظهرها العدواني."

@@ -1,0 +1,45 @@
+---
+ID: "2badf744-32cb-4f7e-bf79-f2fae3d13ea1"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Info 3"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{E9EED23A-5A3F-42C4-9B97-9CCA12D768DF}\" alt=\"Parts and Accessories\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124040Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>We are an authorised dealer of Aston Martin parts and have an abundant supply of components and accessories ready to be fitted by accredited technicians.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"Explore\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/service\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Parts & Accessories"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124040Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>نحن وكيل معتمد لقطع غيار أستون مارتن ولدينا إمدادات وفيرة من المكونات والإكسسوارات جاهزة للتركيب من قبل الفنيين المعتمدين.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"استكشاف\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/service\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "قطع غيار وإكسسوارات"

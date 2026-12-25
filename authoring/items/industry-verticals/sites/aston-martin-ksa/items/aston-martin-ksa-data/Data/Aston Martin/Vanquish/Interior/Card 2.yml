@@ -1,0 +1,51 @@
+---
+ID: "27baeed5-5ae4-475d-91d9-e38710fcdfd3"
+Parent: "4bec8ab6-f93e-4bbc-afaa-97518557b59e"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Interior/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{B209BF46-67BE-4859-9917-25E4A410D6C6}\" alt=\"Class-dominating technology\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125235Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "CENTRE CONSOLE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "Class-dominating technology"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The new centre console features a unique, inch-perfect design that exudes high performance. The most called upon intuitive settings are managed by analogue rotary dials and switches. These haptic controls are perfectly blended with a state-of-the-art 'Pure Black' touchscreen. Bespoke to Aston Martin, this system is the best in its class."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The new centre console features a unique, inch-perfect design that exudes high performance. The most called upon intuitive settings are managed by analogue rotary dials and switches. These haptic controls are perfectly blended with a state-of-the-art 'Pure Black' touchscreen. Bespoke to Aston Martin, this system is the best in its class."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125235Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "وحدة التحكم المركزية"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "التكنولوجيا المهيمنة على الطبقة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تتميز الكونسول الوسطي الجديد بتصميم فريد ومثالي بقياس بوصة ينضح بالأداء العالي. تتم إدارة الإعدادات البديهية الأكثر طلبًا من خلال أقراص ومفاتيح دوارة تناظرية. يتم مزج أدوات التحكم اللمسية هذه بشكل مثالي مع شاشة اللمس \"Pure Black\" المتطورة. يعد هذا النظام المصمم خصيصًا لأستون مارتن هو الأفضل في فئته."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تتميز الكونسول الوسطي الجديد بتصميم فريد ومثالي بقياس بوصة ينضح بالأداء العالي. تتم إدارة الإعدادات البديهية الأكثر طلبًا من خلال أقراص ومفاتيح دوارة تناظرية. يتم مزج أدوات التحكم اللمسية هذه بشكل مثالي مع شاشة اللمس \"Pure Black\" المتطورة. يعد هذا النظام المصمم خصيصًا لأستون مارتن هو الأفضل في فئته."

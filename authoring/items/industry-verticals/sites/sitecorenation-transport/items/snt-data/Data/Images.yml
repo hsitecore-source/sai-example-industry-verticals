@@ -1,0 +1,13 @@
+---
+ID: "da43cee3-6bba-4659-923e-115e94d43b2d"
+Parent: "cc129dd9-fa7c-4817-9c7c-75a11f15313e"
+Template: "f7a45276-87f1-4ea5-bf25-e3c7cb7aa993"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/Images"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063248Z"

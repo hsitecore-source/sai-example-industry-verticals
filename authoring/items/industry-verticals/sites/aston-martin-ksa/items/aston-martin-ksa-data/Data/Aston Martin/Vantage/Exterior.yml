@@ -1,0 +1,27 @@
+---
+ID: "9c899717-4bf7-4fe0-af0a-f6e178af03d4"
+Parent: "4403bfa5-d894-5d5c-b5e0-c603593b088f"
+Template: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Exterior"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124934Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124935Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "الخارجية"

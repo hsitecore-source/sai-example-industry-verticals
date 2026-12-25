@@ -20,14 +20,20 @@
       },
       {
         "name": "snt-data",
-        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation",
-        "scope": "ItemAndDescendants",
+        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Data",
+        "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateOnly"
       },
       {
         "name": "snt-home",
         "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Home",
         "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "snt-presentation",
+        "path": "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation",
+        "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateOnly"
       }
     ]

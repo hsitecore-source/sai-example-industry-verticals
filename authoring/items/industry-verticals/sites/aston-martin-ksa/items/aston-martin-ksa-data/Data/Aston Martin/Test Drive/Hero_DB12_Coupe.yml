@@ -1,0 +1,36 @@
+---
+ID: "ea673f87-e2e0-4e5d-8a17-af9cb817b828"
+Parent: "5318d8c3-b53b-44bb-b2b1-56f58ee47bbd"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Test Drive/Hero_DB12_Coupe"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{7E30683D-9AA8-4AEC-9503-911A0F1E99C9}\" alt=\"DB12 Coupe\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T051129Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "ICON. DRIVEN."
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "Visit us to explore, test drive."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T051130Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "رمز. مدفوعة."
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "زرنا لاستكشاف وتجربة القيادة."

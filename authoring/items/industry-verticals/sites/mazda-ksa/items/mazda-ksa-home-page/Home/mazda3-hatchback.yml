@@ -1,0 +1,45 @@
+---
+ID: "827aefe4-e6d5-430e-ba91-ef6f363cc4d0"
+Parent: "e5d11dac-de26-5219-bfaa-6636eb9885c0"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3-hatchback"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{3CCDCC37-02DB-5222-B3B6-E1245B83AFC5}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{13032893-015B-48C9-93D7-605DB5CC78E2}\" ds=\"{64FE2B6D-E536-436B-AEA2-9E9C9B9AC22E}\" id=\"{A4D82E75-057B-5DFD-8407-B62F71634251}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{17E5C5C6-B2C5-4AAE-81BA-D5B9A5EFB71F}\" ds=\"{96E77745-440E-4391-B26D-B2FA80D0C500}\" id=\"{DC83712F-8613-5594-BB98-78ABF3E62452}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{F0B79986-385A-4014-9F18-916F266DDE79}\" ds=\"{28002265-8F5B-450D-9DCE-20D7FCE28E3A}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{95369F3D-BDA8-4A57-A999-6342CFF010A2}\" ds=\"{83DA3C78-579B-437D-83F6-5599F0B7CA7E}\" id=\"{577AF157-2307-5AF0-8B29-FD7F06997E1E}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{CA93ED5B-2F7D-4F82-9945-1500A4461387}\" ds=\"{03FB3B5F-975B-453C-AF02-14D5D5A1B790}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{1276D722-D90C-4FBF-95F7-C6955F0E54C0}\" ds=\"{7D9B0629-7FED-4CDF-BA2F-22D0582197CA}\" id=\"{9E51D8D9-D14B-5A3F-99FA-679CCC87D682}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{8CF74C16-D406-405A-A938-23C4D2F0C4F2}\" ds=\"{0166E380-4760-485A-B83B-65967FD5242C}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090329Z"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "mazda3-hatchback"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Mazda3 Hatchback"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T113639Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "مازدا 3 هاتشباك"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "مازدا 3 هاتشباك"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "تحقق مازدا 3 الوحدة المثالية بين التنوع والرحابة والابتكار والكفاءة المبهرة. كن جزءا من المغامرة."
+    - ID: "9857f526-390f-48df-b6d1-1a97cc328e8f"
+      Hint: __Version Name
+      Value: "Arabic"

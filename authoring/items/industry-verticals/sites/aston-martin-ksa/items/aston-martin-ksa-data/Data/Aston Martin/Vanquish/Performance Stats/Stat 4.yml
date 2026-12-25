@@ -1,0 +1,36 @@
+---
+ID: "3e8df46a-ee67-4532-9e91-0990a7c04b98"
+Parent: "ae7ca6f8-dad9-44dc-8c40-f849b7c8d432"
+Template: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Performance Stats/Stat 4"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125222Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "900"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "TORQUE NM"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125223Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "900"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "العزم NM"

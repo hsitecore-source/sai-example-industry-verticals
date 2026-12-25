@@ -1,0 +1,17 @@
+---
+ID: "f19f59c2-89ec-4f24-a768-31c3160aa639"
+Parent: "20b69682-c95c-4e08-8153-d5d9a2709030"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Placeholder Settings/Partial Design/Avercore Header"
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: "sxa-avercore-header"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T131235Z"

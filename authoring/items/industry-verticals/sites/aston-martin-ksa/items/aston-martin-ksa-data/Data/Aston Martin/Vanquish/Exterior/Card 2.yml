@@ -1,0 +1,51 @@
+---
+ID: "14c8d086-7fde-4187-9db9-c46f4fc155c7"
+Parent: "1e50caf4-a119-4733-a018-d5b5006e4c53"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Exterior/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{E04D86D1-8529-4C05-9969-0A542098D8CC}\" alt=\"Asserts only itself\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125227Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "SIDE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "Asserts only itself"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Vanquish pays homage to its heritage through a commanding aesthetic that seamlessly blends classic influences with innovative design cues, exemplified by the iconic V12 emblem symbolising its rich tradition. A new platform extends the distance between the A-pillar and front wheel, strategically positioning the V12 engine further back in the chassis. This configuration not only amplifies its dominant presence but also shifts the front wheels forward, enhancing its dynamic stance."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Vanquish pays homage to its heritage through a commanding aesthetic that seamlessly blends classic influences with innovative design cues, exemplified by the iconic V12 emblem symbolising its rich tradition. A new platform extends the distance between the A-pillar and front wheel, strategically positioning the V12 engine further back in the chassis. This configuration not only amplifies its dominant presence but also shifts the front wheels forward, enhancing its dynamic stance."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125227Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "جانب"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "يؤكد نفسه فقط"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تشيد شركة Vanquish بتراثها من خلال جمالية آسرة تمزج بسلاسة التأثيرات الكلاسيكية مع لمسات التصميم المبتكرة، والتي يتجسدها شعار V12 الأيقوني الذي يرمز إلى تقاليدها الغنية. تعمل المنصة الجديدة على توسيع المسافة بين العمود A والعجلة الأمامية، مما يضع محرك V12 بشكل استراتيجي في الخلف في الهيكل. ولا يؤدي هذا التكوين إلى تضخيم حضورها المهيمن فحسب، بل ينقل العجلات الأمامية إلى الأمام أيضًا، مما يعزز مظهرها الديناميكي."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تشيد شركة Vanquish بتراثها من خلال جمالية آسرة تمزج بسلاسة التأثيرات الكلاسيكية مع لمسات التصميم المبتكرة، والتي يتجسدها شعار V12 الأيقوني الذي يرمز إلى تقاليدها الغنية. تعمل المنصة الجديدة على توسيع المسافة بين العمود A والعجلة الأمامية، مما يضع محرك V12 بشكل استراتيجي في الخلف في الهيكل. ولا يؤدي هذا التكوين إلى تضخيم حضورها المهيمن فحسب، بل ينقل العجلات الأمامية إلى الأمام أيضًا، مما يعزز مظهرها الديناميكي."

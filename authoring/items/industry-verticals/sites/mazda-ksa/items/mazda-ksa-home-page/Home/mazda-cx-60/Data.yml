@@ -1,0 +1,13 @@
+---
+ID: "8be3c504-2d5f-4fdb-add3-73eff085f6de"
+Parent: "516d8756-e639-4576-b75b-729dabdf2a8a"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60/Data"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090444Z"

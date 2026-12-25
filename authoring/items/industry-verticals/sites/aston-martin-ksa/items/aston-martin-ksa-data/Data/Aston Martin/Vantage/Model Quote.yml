@@ -1,0 +1,39 @@
+---
+ID: "5f475390-31ae-4dda-a4a4-3cc9ae414179"
+Parent: "4403bfa5-d894-5d5c-b5e0-c603593b088f"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Model Quote"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+- ID: "ed30e26d-91bc-5921-84a1-0b5c808e3114"
+  Hint: LightText
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124948Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "ENGINEERED FOR REAL DRIVERS"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Vantage. A name ravished in racing royalty. Hardwired with the ability to get your heart racing. Forged in the fires of the limit. Not just a shrine to lap times but standing as a symbol to thrill seekers."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124948Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "مصممة للسائقين الحقيقيين"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "الفضل. اسم اغتصب في سباقات الملوك. متماسك مع القدرة على جعل قلبك يتسارع. مزورة في نيران الحد. ليس مجرد مزار لأوقات الدورة بل يقف كرمز للباحثين عن الإثارة."

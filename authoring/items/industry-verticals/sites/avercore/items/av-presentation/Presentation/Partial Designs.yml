@@ -1,0 +1,17 @@
+---
+ID: "e9d44944-1059-455d-8255-a10af1f0714e"
+Parent: "1bd5345c-a3fe-4656-a869-f5db3ccb2e38"
+Template: "e77b4077-ce17-4cde-8b9c-40d046324549"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Partial Designs"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{703ABB6D-BE33-4F9D-97FF-EE1571A14C81}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130436Z"

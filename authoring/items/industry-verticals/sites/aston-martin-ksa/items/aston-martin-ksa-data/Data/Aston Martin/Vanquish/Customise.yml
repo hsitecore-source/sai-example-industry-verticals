@@ -1,0 +1,48 @@
+---
+ID: "ca92e5cc-520f-41d5-9773-9d86aa1288bf"
+Parent: "eeab8393-ab69-5ef7-8fa0-8d6ebcac9a7b"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Customise"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{ED7C6B24-3D74-4782-B985-CF079ED8AA9F}\" alt=\"Customise an Aston Martin\" />"
+- ID: "682a91be-cbbe-5113-a7b6-744e37fb3645"
+  Hint: ImageLeft
+  Value: "1"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125246Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Use the Aston Martin configurator to design the car of your dreams. From specific grille finishes to the colour of your hand stitched leather interior, take your new Aston Martin to new levels of luxury and customise a car like no other.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"Start configuration\" linktype=\"external\" url=\"https://configurator.astonmartin.com/GB/model-select/M222/AM370\" anchor=\"\" target=\"_blank\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Customise an Aston Martin"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125246Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>استخدم مهيئ أستون مارتن لتصميم سيارتك الأحلام. من التشطيبات المحددة للشبكة إلى لون الداخل المصنوع يدويًا من الجلد، قم بأخذ أستون مارتن الجديدة الخاصة بك إلى مستويات جديدة من الفخامة وخصص سيارة لا مثيل لها.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"ابدأ التهيئة\" linktype=\"external\" url=\"https://configurator.astonmartin.com/GB/model-select/M222/AM370\" anchor=\"\" target=\"_blank\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "تخصيص أستون مارتن"

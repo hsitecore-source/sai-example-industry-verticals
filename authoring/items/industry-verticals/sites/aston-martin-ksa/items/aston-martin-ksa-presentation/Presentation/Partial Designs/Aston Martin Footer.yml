@@ -1,0 +1,20 @@
+---
+ID: "49287fb5-646a-4cd2-b63d-a0a2c58a5fe3"
+Parent: "4d0a8527-f13e-4f12-b230-615fc89cb2af"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Partial Designs/Aston Martin Footer"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: "aston-martin-footer"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\">\n  <d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\">\n    <r\n      uid=\"{B0D785C3-A992-5583-9ED1-639DC0478795}\"\n      p:before=\"*\"\n      s:ds=\"{054BDDD5-5D9E-56FF-B02A-E5E4EC19C78D}\"\n      s:id=\"{2B880777-8D65-59F0-BDCC-DD8AA6E01F18}\"\n      s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\"\n      s:ph=\"headless-footer\" />\n  </d>\n</r>\n"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122850Z"

@@ -1,0 +1,22 @@
+---
+ID: "9d170f5d-da56-40a5-a702-32a73194154c"
+Parent: "285a4bf3-2967-4769-8913-c73caabd0ee6"
+Template: "e8e8c94f-4248-43c3-a79f-99fbb49d78e6"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Media"
+SharedFields:
+- ID: "de8257d9-43aa-4eff-a2f4-2e9fbbd20e79"
+  Hint: AdditionalChildren
+  Value: |
+    {73B169E1-2370-4C8B-9CFF-12CE1AF83B8F}
+    {D6CFA4C3-B639-4C22-BFD9-24F71C3F50D7}
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{A7F39EA2-9018-4622-891D-CB65627E5AF2}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T121338Z"

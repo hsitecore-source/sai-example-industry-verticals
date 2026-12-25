@@ -1,0 +1,20 @@
+---
+ID: "713baf65-07f7-463a-a011-35a8f8c66a79"
+Parent: "d6376538-af0a-4043-adef-c351d224ebc7"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNationNewsCards/Latest"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065120Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065120Z"

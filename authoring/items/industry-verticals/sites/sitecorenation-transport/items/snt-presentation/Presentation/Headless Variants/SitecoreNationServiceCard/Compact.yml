@@ -1,0 +1,20 @@
+---
+ID: "31c56376-4e24-4d80-832f-6d34c5f1dbe6"
+Parent: "aafc31a4-fd2d-44f7-8cdc-2577995ed31f"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNationServiceCard/Compact"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065114Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065114Z"

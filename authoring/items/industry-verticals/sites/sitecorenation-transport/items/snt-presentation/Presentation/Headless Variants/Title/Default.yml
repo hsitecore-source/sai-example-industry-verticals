@@ -1,0 +1,17 @@
+---
+ID: "0d09ccd3-a9f7-4407-8c84-c9f43c5a337d"
+Parent: "a474678f-e2e9-4b50-8c55-2f9e116a53b8"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/Title/Default"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{17537200-43DF-4384-85AD-8C795BB461E6}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063302Z"

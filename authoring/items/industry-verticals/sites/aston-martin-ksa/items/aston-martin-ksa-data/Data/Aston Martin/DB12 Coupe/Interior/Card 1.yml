@@ -1,0 +1,51 @@
+---
+ID: "aab68b80-5dcf-4f84-8fe5-f9debb55f175"
+Parent: "39a7eb81-991c-4de4-96b6-e4aa0ff1fb39"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Interior/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{BC6DBB0B-EBAA-481C-9229-7469390FA57F}\" alt=\"THIS IS NO MERE GT - THIS IS PURER\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125058Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "DRIVER CONNECTION"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "THIS IS NO MERE GT - THIS IS PURER"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Next-generation technology and engineering used in the service of sublime driver engagement. Learn more about our new standard of driver connection."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Next-generation technology and engineering used in the service of sublime driver engagement. Learn more about our new standard of driver connection."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125059Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "DRIVER CONNECTION"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "THIS IS NO MERE GT - THIS IS PURER"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Next-generation technology and engineering used in the service of sublime driver engagement. Learn more about our new standard of driver connection."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Next-generation technology and engineering used in the service of sublime driver engagement. Learn more about our new standard of driver connection."

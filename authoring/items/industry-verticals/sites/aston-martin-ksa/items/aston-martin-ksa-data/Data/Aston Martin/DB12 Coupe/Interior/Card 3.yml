@@ -1,0 +1,51 @@
+---
+ID: "060fc52a-3da2-4939-a099-e904a0e9256a"
+Parent: "39a7eb81-991c-4de4-96b6-e4aa0ff1fb39"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Interior/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{E0C2C607-FF3D-421C-9BCB-F5337E118058}\" alt=\"A WORLD EXCLUSIVE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125102Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "INFOTAINMENT"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A WORLD EXCLUSIVE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "A debut with the DB12. Introducing the Aston Martin of infotainment systems. Designed, engineered and tailored in house. Ready-made, for the first time, with voice control. Set to bring satellite navigation, your favourite songs and any app under your control. With just your voice alone."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "A debut with the DB12. Introducing the Aston Martin of infotainment systems. Designed, engineered and tailored in house. Ready-made, for the first time, with voice control. Set to bring satellite navigation, your favourite songs and any app under your control. With just your voice alone."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125102Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "INFOTAINMENT"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A WORLD EXCLUSIVE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "A debut with the DB12. Introducing the Aston Martin of infotainment systems. Designed, engineered and tailored in house. Ready-made, for the first time, with voice control. Set to bring satellite navigation, your favourite songs and any app under your control. With just your voice alone."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "A debut with the DB12. Introducing the Aston Martin of infotainment systems. Designed, engineered and tailored in house. Ready-made, for the first time, with voice control. Set to bring satellite navigation, your favourite songs and any app under your control. With just your voice alone."

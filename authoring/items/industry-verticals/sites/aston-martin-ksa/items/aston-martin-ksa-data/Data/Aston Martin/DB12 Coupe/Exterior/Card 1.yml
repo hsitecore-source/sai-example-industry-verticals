@@ -1,0 +1,51 @@
+---
+ID: "a111e1ff-ad4b-4e29-ab57-91ea204d2852"
+Parent: "161495b0-7878-4738-a591-2dc877adfc3e"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Exterior/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{192B9636-6062-415D-8399-FEF623001462}\" alt=\"A 54% BIGGER GRILLE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125050Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "GRILLE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A 54% BIGGER GRILLE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "56% increase in frontal apertures for cooling, joined by a 54% bigger grille. Breathing more cold air to the radiators and centrally mounted bonnet vents, to give the powerful twin turbo V8 the cold it needs to fire on all cylinders."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "56% increase in frontal apertures for cooling, joined by a 54% bigger grille. Breathing more cold air to the radiators and centrally mounted bonnet vents, to give the powerful twin turbo V8 the cold it needs to fire on all cylinders."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125050Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "GRILLE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A 54% BIGGER GRILLE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "56% increase in frontal apertures for cooling, joined by a 54% bigger grille. Breathing more cold air to the radiators and centrally mounted bonnet vents, to give the powerful twin turbo V8 the cold it needs to fire on all cylinders."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "56% increase in frontal apertures for cooling, joined by a 54% bigger grille. Breathing more cold air to the radiators and centrally mounted bonnet vents, to give the powerful twin turbo V8 the cold it needs to fire on all cylinders."

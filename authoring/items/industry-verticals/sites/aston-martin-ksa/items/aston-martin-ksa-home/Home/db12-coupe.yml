@@ -1,0 +1,48 @@
+---
+ID: "8576815b-f219-4ac1-940f-ed182d204a71"
+Parent: "de119f9b-1777-4eb9-b222-a3f68042db9a"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Home/db12-coupe"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{425C7157-9D34-4BC8-9134-16AAB36640EC}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{2579CC4E-CAD7-4267-BAD6-459A566B08C6}\" ds=\"{55C62904-AD10-4C4A-9F60-C2086495DC10}\" id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{215CF9D9-57C6-45E9-87AD-2A52DB589E06}\" ds=\"{BD42C28A-276D-4BD2-AD64-41D54EAC59D2}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{F6355821-61BC-425E-B7BC-7CE2B081758A}\" ds=\"{C72E067A-E815-4E48-9A9A-1B29DF8EFEE5}\" id=\"{F5E6F453-570C-5C81-9EFB-EF9DD274EF59}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{FF16F612-3EFE-42BD-8683-864AE3C43CC2}\" ds=\"{161495B0-7878-4738-A591-2DC877ADFC3E}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{AE5786BB-5747-4503-B29E-DCDDAFA79ACE}\" ds=\"{7E0EC90F-C214-407D-B236-B350EEC315DB}\" id=\"{BDD89323-B9FB-5F4C-B38E-DC8491DCAA1B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{0AC08A8E-F4CA-4569-A926-D07735BDB38E}\" ds=\"{1DAAC440-6344-4115-8622-ED74D98CC237}\" id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{70612237-F75B-4538-B74F-7BD303F76BBD}\" ds=\"{39A7EB81-991C-4DE4-96B6-E4AA0FF1FB39}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /><r uid=\"{79538D8A-F24B-43BB-B0F8-D87BEAEE51E8}\" ds=\"{EA3FBD9B-5858-4786-B047-406D0F99A6B2}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8\" ph=\"headless-main\" /><r uid=\"{A55D2239-11FE-4440-A148-F19815B28423}\" ds=\"{5F684AA8-D530-4933-B004-618B8F968D77}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9\" ph=\"headless-main\" /><r uid=\"{ED84E02F-0F01-44C2-A993-0764E11B1CE0}\" ds=\"{4258E07B-88E9-4768-91F2-D2106FA0A213}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=10\" ph=\"headless-main\" /><r uid=\"{B98A2B70-2B00-44EC-B76F-5D70BB11E416}\" ds=\"{756CF1D8-F22A-4BCC-97D7-3489A0BC3CEB}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=11\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125037Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "DB12 Coupe | Aston Martin Saudi Arabia"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "db12-coupe"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "DB12 Coupe"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Discover the new DB12 Coupe at Aston Martin Saudi Arabia. Experience the ultimate luxury sports car with unparalleled design and performance."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125113Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "DB12 كوبيه | أستون مارتن"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "DB12 كوبيه"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "اكتشف سيارات أستون مارتن"

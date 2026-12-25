@@ -1,0 +1,51 @@
+---
+ID: "78cdd48d-440a-480b-8f0f-938a9db71fd9"
+Parent: "52f9e8fa-999b-44c8-be39-7c000a123c2b"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Engineering/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{A7C7F2B7-CDEC-4036-B3CE-28A8D9BB6E71}\" alt=\"HEARTBEAT TUNED 30% HARDER\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124950Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "ENGINE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "HEARTBEAT TUNED 30% HARDER"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The largest single leap in power in the 73-year legend of Vantage. Launched from a hand-built twin-turbo V8. Heavily reworked. 800Nm thrusted through your tyres and trouncing the tarmac. Road reeling with 665PS. A 30% upswell compared to its direct predecessor. The most significant surge in the 7-decade timeline of the Vantage name."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The largest single leap in power in the 73-year legend of Vantage. Launched from a hand-built twin-turbo V8. Heavily reworked. 800Nm thrusted through your tyres and trouncing the tarmac. Road reeling with 665PS. A 30% upswell compared to its direct predecessor. The most significant surge in the 7-decade timeline of the Vantage name."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124951Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "محرك"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "تم ضبط نبضات القلب بنسبة 30% أكثر صعوبة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "أكبر قفزة منفردة في السلطة في أسطورة Vantage الممتدة على مدار 73 عامًا. تم إطلاقها من محرك V8 مزدوج التوربو مصنوع يدويًا. أعيدت صياغتها بشكل كبير. تم دفع 800 نيوتن متر من خلال إطاراتك وهزم المدرج. يترنح الطريق مع 665PS. ارتفاع بنسبة 30٪ مقارنة بسابقه المباشر. أهم طفرة في الجدول الزمني الممتد لسبعة عقود لاسم Vantage."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "أكبر قفزة منفردة في السلطة في أسطورة Vantage الممتدة على مدار 73 عامًا. تم إطلاقها من محرك V8 مزدوج التوربو مصنوع يدويًا. أعيدت صياغتها بشكل كبير. تم دفع 800 نيوتن متر من خلال إطاراتك وهزم المدرج. يترنح الطريق مع 665PS. ارتفاع بنسبة 30٪ مقارنة بسابقه المباشر. أهم طفرة في الجدول الزمني الممتد لسبعة عقود لاسم Vantage."

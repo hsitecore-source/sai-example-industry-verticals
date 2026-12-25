@@ -1,0 +1,42 @@
+---
+ID: "85486691-36a8-4b6c-95c7-53af3a1cb90a"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Welcome"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{CC930327-F658-49A7-8267-C06D69B68408}\" alt=\"Welcome to Aston Martin Saudi Arabia\" />"
+- ID: "682a91be-cbbe-5113-a7b6-744e37fb3645"
+  Hint: ImageLeft
+  Value: "1"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "ed30e26d-91bc-5921-84a1-0b5c808e3114"
+  Hint: LightText
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124030Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Aston Martin Saudi Arabia is an authorised and official Aston Martin dealership dedicated to offering an unrivalled quality of service and expertise. We are committed to supporting all your Aston Martin needs and pride ourselves on providing an outstanding and personalised service whether you have a sales, after-sales or ownership requirement.</p>"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124031Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>أستون مارتن السعودية هي وكالة رسمية ومعتمدة لسيارات أستون مارتن، مكرسة لتقديم خدمة وخبرة لا مثيل لها. نحن ملتزمون بدعم جميع احتياجاتك المتعلقة بأستون مارتن ونتفخر بتقديم خدمة ممتازة وشخصية سواء كان لديك احتياجات مبيعات، ما بعد البيع أو الملكية.</p>"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "مرحبًا بك في تاجر إكس أستون مارتن"

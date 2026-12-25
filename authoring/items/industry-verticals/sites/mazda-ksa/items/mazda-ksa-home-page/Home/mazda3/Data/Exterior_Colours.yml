@@ -1,0 +1,26 @@
+---
+ID: "6cd370a6-cf23-4e8c-9254-d8dd2a62aa34"
+Parent: "7cabe491-3282-4640-af98-94ac20af9c39"
+Template: "378726d7-33f4-511b-aaf1-4bf671e229af"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3/Data/Exterior_Colours"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090451Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114241Z"
+    - ID: "3ecea062-20fe-56b8-ad41-d801c30d4510"
+      Hint: Title
+      Value: "الألوان الخارجية"
+    - ID: "7ad243e9-546e-5bd0-aa50-431e388c3972"
+      Hint: TabLabel
+      Value: "الألوان الخارجية"

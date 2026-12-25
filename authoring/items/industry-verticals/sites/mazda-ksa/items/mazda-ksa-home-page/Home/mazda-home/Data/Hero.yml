@@ -1,0 +1,26 @@
+---
+ID: "315105f9-1ecc-496d-ab84-44c24cfb912d"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "c4f1d241-e583-5114-8749-ef2adddd2f91"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Hero"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090338Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114227Z"
+    - ID: "9ea6e861-1813-5bdf-8ac5-6115ae8cdf9d"
+      Hint: CtaLink
+      Value: "<link text=\"اكتشف\" linktype=\"external\" url=\"https://mazda.com.sa/ar/vehicles/mazda-cx-60/\" anchor=\"\" target=\"\" />"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: "مازدا CX-60"

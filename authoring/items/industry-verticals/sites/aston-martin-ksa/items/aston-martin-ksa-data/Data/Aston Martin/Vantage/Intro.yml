@@ -1,0 +1,39 @@
+---
+ID: "9e37e873-6bdd-44a4-a4a9-c406558760d7"
+Parent: "4403bfa5-d894-5d5c-b5e0-c603593b088f"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Intro"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{AE7FCB9D-4473-4C7B-A620-C30D5D1AA0B7}\" alt=\"Engineered for real drivers.\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124927Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Vantage. A name ravished in racing royalty. Hardwired with the ability to get your heart racing. Forged in the fires of the limit. Not just a shrine to lap times but standing as a symbol to thrill seekers.</p>"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Engineered for real drivers."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124928Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Vantage. A name ravished in racing royalty. Hardwired with the ability to get your heart racing. Forged in the fires of the limit. Not just a shrine to lap times but standing as a symbol to thrill seekers.</p>"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Engineered for real drivers."

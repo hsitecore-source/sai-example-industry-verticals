@@ -1,0 +1,27 @@
+---
+ID: "1e50caf4-a119-4733-a018-d5b5006e4c53"
+Parent: "eeab8393-ab69-5ef7-8fa0-8d6ebcac9a7b"
+Template: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Exterior"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125223Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125224Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "الخارجية"

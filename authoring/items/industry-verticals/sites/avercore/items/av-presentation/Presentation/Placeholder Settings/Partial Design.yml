@@ -1,0 +1,13 @@
+---
+ID: "20b69682-c95c-4e08-8153-d5d9a2709030"
+Parent: "15ce3d43-3c04-400e-afa0-9d1e91b2cf26"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Placeholder Settings/Partial Design"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130446Z"

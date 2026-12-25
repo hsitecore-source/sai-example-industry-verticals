@@ -18,9 +18,22 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
-      Hint: Link
-      Value: "<link text=\"Recalls\" linktype=\"external\" url=\"https://mazda.com.sa/owners-recalls/\" anchor=\"\" target=\"\" />"
     - ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
       Hint: Subtitle
       Value: "Search Recalls"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Recalls\" linktype=\"external\" url=\"https://mazda.com.sa/owners-recalls/\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114308Z"
+    - ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
+      Hint: Subtitle
+      Value: "البحث عن استدعاء"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"الاستدعاءات\" linktype=\"external\" url=\"https://mazda.com.sa/ar/owners-recalls/\" anchor=\"\" target=\"\" />"

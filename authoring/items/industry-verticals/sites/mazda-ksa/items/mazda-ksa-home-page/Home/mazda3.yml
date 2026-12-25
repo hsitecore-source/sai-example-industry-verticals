@@ -1,0 +1,48 @@
+---
+ID: "641f8461-50ac-4c2e-ac83-83331a512548"
+Parent: "e5d11dac-de26-5219-bfaa-6636eb9885c0"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{3CCDCC37-02DB-5222-B3B6-E1245B83AFC5}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{2B785799-9233-41C3-B0D2-48C92B645448}\" ds=\"{248582A9-742F-4005-86F8-C1830AFF8AD3}\" id=\"{A4D82E75-057B-5DFD-8407-B62F71634251}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{3E5748DF-E66A-4DB8-83E3-04DA99EF7B21}\" ds=\"{E21FE47B-6399-4218-A1AA-262C1AD1B5C6}\" id=\"{DC83712F-8613-5594-BB98-78ABF3E62452}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{8F1CBA44-F908-479B-9822-0C6C86B06DAA}\" ds=\"{1F167972-4D69-4090-A2C4-8793C309235C}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{F5F5B238-01AF-461C-A2CD-CB5ECC2A6934}\" ds=\"{6CD370A6-CF23-4E8C-9254-D8DD2A62AA34}\" id=\"{577AF157-2307-5AF0-8B29-FD7F06997E1E}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{CA1E5239-BC3B-4580-8184-D06675F6BF94}\" ds=\"{0A9AC449-F1A7-4DDD-BB2C-9987F068CB1A}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{C79111D6-2D00-4B11-A9CA-1813068CD51B}\" ds=\"{3199FADE-FD14-4CC2-97FF-BA163E59E136}\" id=\"{9E51D8D9-D14B-5A3F-99FA-679CCC87D682}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{F053837C-93E5-4F11-A14E-1CEAD8CBC7DB}\" ds=\"{2697C512-EB1C-499B-969E-5532B9571BC2}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T074701Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Mazda3"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "mazda3"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Mazda3"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Mazda achieves the perfect unity of versatility, spaciousness, innovation and impressive efficiency. Be part of the adventure."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T074742Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "مازدا 3 سيدان"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "مازدا 3 سيدان"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "تحقق مازدا 3 الوحدة المثالية بين التنوع والرحابة والابتكار والكفاءة المبهرة. كن جزءا من المغامرة."

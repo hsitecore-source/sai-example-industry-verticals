@@ -1,0 +1,42 @@
+---
+ID: "3ccc7856-62e4-4111-aa11-b2bb6a29a15d"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Hero_SUV_Intender"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{39903E77-73D1-4581-9C57-3BD8546CC348}\" alt=\"DBX707\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042110Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "POWER. DRIVEN."
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"Explore\" linktype=\"external\" url=\"/dbx707\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "DBX707"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042120Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "قوة. مدفوعة."
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"استكشاف\" linktype=\"external\" url=\"/ar-SA/dbx707\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "دي بي إكس 707"

@@ -1,0 +1,13 @@
+---
+ID: "2952384d-c8cc-43d3-be3a-bd8c2e00ee49"
+Parent: "6bc2ae7b-0835-49ab-87af-4e6e54dcb0e2"
+Template: "fe5dd826-48c6-436d-b87a-7c4210c7413b"
+Path: "/sitecore/media library/Project/industry-verticals/mazda-ksa/Mazda/Mazda CX-60"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T074531Z"

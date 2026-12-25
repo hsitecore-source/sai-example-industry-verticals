@@ -1,0 +1,51 @@
+---
+ID: "7f13582c-20a5-47a5-b5c8-201cfa7ad4b5"
+Parent: "1e50caf4-a119-4733-a018-d5b5006e4c53"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Exterior/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{49B6093C-01F4-47BB-BAE0-3C14C405FB73}\" alt=\"A masterpiece’s final strokes\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125228Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "REAR"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A masterpiece’s final strokes"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Aston Martin's design innovation is evident in its distinctive features: quad exhausts with square-circular edges and a customisable Shield in the Kamm tail, reminiscent of classic Aston Martin models. Seven unique light blades mirror the front grille, emphasising the car's width, while the rear screen integrates smoothly into a panoramic glass roof. An aggressive rear diffuser with central and outer blades enhances airflow, ensuring stability at high speeds."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Aston Martin's design innovation is evident in its distinctive features: quad exhausts with square-circular edges and a customisable Shield in the Kamm tail, reminiscent of classic Aston Martin models. Seven unique light blades mirror the front grille, emphasising the car's width, while the rear screen integrates smoothly into a panoramic glass roof. An aggressive rear diffuser with central and outer blades enhances airflow, ensuring stability at high speeds."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125228Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "مؤخرة"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "السكتات الدماغية النهائية للتحفة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "ويتجلى ابتكار تصميم أستون مارتن في سماته المميزة: عوادم رباعية ذات حواف دائرية مربعة ودرع قابل للتخصيص في ذيل كام، يذكرنا بنماذج أستون مارتن الكلاسيكية. وتعكس سبع شفرات ضوئية فريدة الشبكة الأمامية، مما يؤكد على عرض السيارة، بينما تندمج الشاشة الخلفية بسلاسة في السقف الزجاجي البانورامي. يعمل الناشر الخلفي القوي المزود بشفرات مركزية وخارجية على تعزيز تدفق الهواء، مما يضمن الثبات عند السرعات العالية."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "ويتجلى ابتكار تصميم أستون مارتن في سماته المميزة: عوادم رباعية ذات حواف دائرية مربعة ودرع قابل للتخصيص في ذيل كام، يذكرنا بنماذج أستون مارتن الكلاسيكية. وتعكس سبع شفرات ضوئية فريدة الشبكة الأمامية، مما يؤكد على عرض السيارة، بينما تندمج الشاشة الخلفية بسلاسة في السقف الزجاجي البانورامي. يعمل الناشر الخلفي القوي المزود بشفرات مركزية وخارجية على تعزيز تدفق الهواء، مما يضمن الثبات عند السرعات العالية."

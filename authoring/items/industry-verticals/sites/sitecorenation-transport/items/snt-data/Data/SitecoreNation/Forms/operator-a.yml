@@ -1,0 +1,39 @@
+---
+ID: "1c3bf614-71ad-5634-82f3-1fe6c7f09bde"
+Parent: "42d1e8d2-a3a8-569d-b752-2e61494cda20"
+Template: "1317bd04-b5b7-5539-be2a-3b56ba502015"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Forms/operator-a"
+SharedFields:
+- ID: "08e5747e-cba6-55c9-94a1-73b90c30e117"
+  Hint: Key
+  Value: "operator"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bf93e439-6ca5-562c-b620-377d6ceab470"
+  Hint: SuccessLink
+  Value: "<link text=\"\" linktype=\"internal\" id=\"{6392FC75-AEBC-51C3-8613-D7CB8EAA4F61}\" />"
+- ID: "d1af04ce-16c3-5f39-84e7-7537331989a4"
+  Hint: Mode
+  Value: "native"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "49b8f307-7366-56c4-a1c8-153be32693d0"
+      Hint: FormId
+      Value: "444eea304eb740e996cc2af7fc60e425-euw"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T090000Z"
+    - ID: "49b8f307-7366-56c4-a1c8-153be32693d0"
+      Hint: FormId
+      Value: "12061ef4e2b34560bf4306d8fc7162d4-euw"

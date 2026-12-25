@@ -1,0 +1,51 @@
+---
+ID: "34da4ab6-1dbc-4003-8761-fb86d4377d4b"
+Parent: "52f9e8fa-999b-44c8-be39-7c000a123c2b"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Engineering/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{9B23C83A-458A-474D-AF72-EA210BEFE99D}\" alt=\"STEERING WHEEL FEEDING YOU BRAILLE FROM THE ROAD\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124952Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "HANDLING AND STEERING"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "STEERING WHEEL FEEDING YOU BRAILLE FROM THE ROAD"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The deletion of the isolated steering column dials up an unmediated, unfiltered line between the tarmac, the tyres and the steering wheel. An intravenous connection. Drip-feeding fluent feedback through your fingertips. Mainlining you with the information you need to throw yourself into the limit."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The deletion of the isolated steering column dials up an unmediated, unfiltered line between the tarmac, the tyres and the steering wheel. An intravenous connection. Drip-feeding fluent feedback through your fingertips. Mainlining you with the information you need to throw yourself into the limit."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124952Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "المناولة والتوجيه"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "عجلة القيادة تغذيك بطريقة برايل من الطريق"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "يؤدي حذف عمود التوجيه المعزول إلى إنشاء خط غير مفلتر وغير مفلتر بين المدرج والإطارات وعجلة القيادة. اتصال في الوريد. التغذية بالتنقيط ردود الفعل بطلاقة من خلال أطراف أصابعك. تزويدك بالمعلومات التي تحتاجها لرمي نفسك إلى الحد الأقصى."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "يؤدي حذف عمود التوجيه المعزول إلى إنشاء خط غير مفلتر وغير مفلتر بين المدرج والإطارات وعجلة القيادة. اتصال في الوريد. التغذية بالتنقيط ردود الفعل بطلاقة من خلال أطراف أصابعك. تزويدك بالمعلومات التي تحتاجها لرمي نفسك إلى الحد الأقصى."

@@ -1,0 +1,20 @@
+---
+ID: "2fa0d293-ef00-4502-9caa-4d133ad349cb"
+Parent: "2945a784-65a8-4b6b-b7fa-5837df5fea73"
+Template: "dab4372b-3e94-52bd-b8ae-44435d35cb3d"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/Data/Mazda_Vehicles_Row_1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090405Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114216Z"

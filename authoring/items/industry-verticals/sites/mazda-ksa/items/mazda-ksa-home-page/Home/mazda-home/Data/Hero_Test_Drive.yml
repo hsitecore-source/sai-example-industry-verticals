@@ -1,0 +1,16 @@
+---
+ID: "1c98f62e-8241-47b8-b934-ab56d46f7ecb"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "c4f1d241-e583-5114-8749-ef2adddd2f91"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Hero_Test_Drive"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T121902Z"
+    - ID: "9ea6e861-1813-5bdf-8ac5-6115ae8cdf9d"
+      Hint: CtaLink
+      Value: "<link text=\"Book a test drive\" linktype=\"internal\" url=\"/book-a-test-drive\" anchor=\"\" target=\"\" id=\"{2D8A1ECB-199E-42FD-AA23-C177499D0BD9}\" />"

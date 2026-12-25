@@ -1,0 +1,44 @@
+---
+ID: "b29b76f8-0006-4d24-a6b4-15ffa5ad129f"
+Parent: "54e6bae2-7e2e-51e5-94ba-d815e319991b"
+Template: "dd839674-6d23-53b2-99f6-48f4b43ddaa3"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Panels/Panel_Unfinished_Applicant"
+SharedFields:
+- ID: "0105a304-541f-583c-ad8c-5f21cdd38d70"
+  Hint: Links
+  Value: |
+    {A5EDA784-873E-4925-95E0-80188588350D}
+    {8A97896F-111A-5576-9B91-A02D0FE92AF1}
+- ID: "2e53edc8-ed57-5476-8aa7-d668f0f527ee"
+  Hint: Services
+  Value: "{8B6F637E-7A90-55AA-BE67-8CD0C94B8FB4}"
+- ID: "d74ce5cb-376a-5bff-9de3-87c172cefedc"
+  Hint: Key
+  Value: "unfinished-applicant"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092948Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "Operator licence"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "Complete the demo application."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092950Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "ترخيص مشغّل نقل"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "أكمل الطلب التجريبي."

@@ -1,0 +1,48 @@
+---
+ID: "3e4e9d35-9d3e-45bb-9b1b-f3f694f790b3"
+Parent: "de119f9b-1777-4eb9-b222-a3f68042db9a"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Home/vanquish"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{425C7157-9D34-4BC8-9134-16AAB36640EC}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{0C412A16-29E6-4904-A0DB-99D49F72D6F4}\" ds=\"{2EE6C463-C253-4101-BDA1-287E13B11E05}\" id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{4E4D92A3-6EA5-40D7-916C-0D7A991518B7}\" ds=\"{AE7CA6F8-DAD9-44DC-8C40-F849B7C8D432}\" id=\"{F5E6F453-570C-5C81-9EFB-EF9DD274EF59}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{F9BB4102-09EB-4C3C-9F27-3A4DBF4B0966}\" ds=\"{1E50CAF4-A119-4733-A018-D5B5006E4C53}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{C25D44FA-BA3D-4328-96D2-5513D9FC007D}\" ds=\"{5E2418FB-6E23-435D-9CF6-94BD48AEF432}\" id=\"{BDD89323-B9FB-5F4C-B38E-DC8491DCAA1B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{1A25709F-C904-4207-830C-7193BDDE4BD6}\" ds=\"{D466F9B2-B873-4190-BC9F-A1BBABE6F25D}\" id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{E801967D-645E-48B5-A0C6-72CAA1DCCA84}\" ds=\"{4BEC8AB6-F93E-4BBC-AFAA-97518557B59E}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{E88F0E89-EC03-4ADD-A5D9-AF36372B3DDF}\" ds=\"{676E9AFC-043B-427E-8C55-C562CD3DA272}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /><r uid=\"{B64B5B09-865C-4DCA-BF05-0D1A49C30571}\" ds=\"{04C18DCD-FB79-4396-94BA-0B89138C3CE5}\" id=\"{4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8\" ph=\"headless-main\" /><r uid=\"{27956F33-F16B-4F0F-9059-212FF8DE6B23}\" ds=\"{1297752F-6CED-471D-BFA6-ACE0C9F606F7}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=9\" ph=\"headless-main\" /><r uid=\"{7A43ACC1-940B-4BC0-8270-1BA6AF045036}\" ds=\"{CA92E5CC-520F-41D5-9773-9D86AA1288BF}\" id=\"{837A815C-9F4B-5CF5-B372-0CF64347447B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=10\" ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125214Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Vanquish | Aston Martin Saudi Arabia"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "vanquish"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Vanquish"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Discover the new Vanquish at Aston Martin Saudi Arabia. Experience the ultimate luxury sports car with unparalleled design and performance."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125248Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "قهر | أستون مارتن"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "قهر"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "اكتشف سيارات أستون مارتن"

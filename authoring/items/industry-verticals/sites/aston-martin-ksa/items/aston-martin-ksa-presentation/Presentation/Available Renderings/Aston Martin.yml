@@ -1,0 +1,44 @@
+---
+ID: "dd599b0f-cf5a-44bf-9ab7-b2cc1dd089e3"
+Parent: "0a0c857c-7492-45bc-9ab2-ee484d649033"
+Template: "76da0a8d-fc7e-42b2-af1e-205b49e43f98"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Available Renderings/Aston Martin"
+SharedFields:
+- ID: "715ae6c0-71c8-4744-ab4f-65362d20ad65"
+  Hint: Renderings
+  Value: |
+    {24EC28D4-E121-5E76-8EAC-BE658694FF07}
+    {026F4370-33BA-574A-8CBA-FCFBC140E9AA}
+    {AA613164-564F-584E-9748-73794717543B}
+    {837A815C-9F4B-5CF5-B372-0CF64347447B}
+    {F5E6F453-570C-5C81-9EFB-EF9DD274EF59}
+    {6AD01445-1DD9-5A8D-A247-153B9F4BECD1}
+    {6103AB5F-79CA-5848-BF06-5CC0A8A50251}
+    {DEEE1EA1-F445-52D5-A5C4-907A72D4BF49}
+    {BDD89323-B9FB-5F4C-B38E-DC8491DCAA1B}
+    {4BCFFD41-7C4C-5F21-BA89-D3A2F0DD0EA0}
+    {A7803D32-9B93-5E2C-AAFC-AF5AD4C7F82C}
+    {2B880777-8D65-59F0-BDCC-DD8AA6E01F18}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122852Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122852Z"
+  - Version: 2
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122904Z"
+    - ID: "c8f93afe-bfd4-4e8f-9c61-152559854661"
+      Hint: __Valid from
+      Value: "20261218T122904Z"

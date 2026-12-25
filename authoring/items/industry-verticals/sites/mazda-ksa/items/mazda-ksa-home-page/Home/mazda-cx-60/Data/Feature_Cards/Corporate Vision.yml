@@ -1,0 +1,54 @@
+---
+ID: "ff21367f-3a26-4307-b347-0d14e23741e2"
+Parent: "8486843c-ea18-49a3-b87a-4c7339b0d95c"
+Template: "c5f2ef8d-c165-5d9c-a8dd-15a07bd5c205"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60/Data/Feature_Cards/Corporate Vision"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "dc68af22-95f7-5368-8781-58952925b778"
+  Hint: Image
+  Value: "<image mediaid=\"{9DEC573F-AA61-474F-BC40-E047D3D75A52}\" alt=\"Mazda Corporate Vision\" />"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{953299B4-4AD2-5762-A7C0-10381B8305E7}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11c72f8b-91c4-5996-b68c-f3aebe601d6c"
+      Hint: Title
+      Value: "MAZDA CORPORATE VISION"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T075507Z"
+    - ID: "7786e9a8-888c-5418-a895-de0e8702b7b0"
+      Hint: ModalCopy
+      Value: "We love cars and want people to enjoy fulfilling lives through cars. We envision cars existing sustainably with the earth and society, and we will continue to tackle challenges with creative ideas."
+    - ID: "8a4bfe96-018e-5793-93f0-102ddee9f240"
+      Hint: ModalTitle
+      Value: "Mazda Corporate Vision"
+    - ID: "a5adb915-5774-54c9-9b30-b9f0f8355853"
+      Hint: Teaser
+      Value: "We love cars and want people to enjoy fulfilling lives through cars. We envision cars existing sustainably with the earth and society, and we will..."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "11c72f8b-91c4-5996-b68c-f3aebe601d6c"
+      Hint: Title
+      Value: "رؤية شركة مازدا"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T075610Z"
+    - ID: "7786e9a8-888c-5418-a895-de0e8702b7b0"
+      Hint: ModalCopy
+      Value: "نحن نحب السيارات ونريد أن يستمتع الناس بحياة مُرضية من خلال السيارات. نحن نتصور سيارات تتواجد بشكل مستدام مع الأرض والمجتمع، وسنستمر في مواجهة التحديات بأفكار إبداعية."
+    - ID: "8a4bfe96-018e-5793-93f0-102ddee9f240"
+      Hint: ModalTitle
+      Value: "رؤية شركة مازدا"
+    - ID: "a5adb915-5774-54c9-9b30-b9f0f8355853"
+      Hint: Teaser
+      Value: "نحن نحب السيارات ونريد أن يستمتع الناس بحياة مُرضية من خلال السيارات. نحن نتصور سيارات تتواجد بشكل مستدام مع الأرض والمجتمع، وسنستمر في مواجهة..."

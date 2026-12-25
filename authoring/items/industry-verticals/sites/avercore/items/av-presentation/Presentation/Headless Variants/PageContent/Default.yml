@@ -1,0 +1,17 @@
+---
+ID: "5976c994-4d5c-450a-aac8-ef3c47f4ccd4"
+Parent: "259cf3e4-8992-4c08-a2f9-ffa5ee7d9cba"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Headless Variants/PageContent/Default"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{E9B59BC9-57CB-43AC-8FD7-F9A676B0C46F}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130517Z"

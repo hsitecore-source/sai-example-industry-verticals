@@ -1,0 +1,42 @@
+---
+ID: "64dc23c6-e9b8-4413-ae53-4c914e7c5a69"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Hero_Sports_Shopper"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{8BE1CDE1-A970-475A-AF8D-C4764B192FFA}\" alt=\"Vantage\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042111Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "THRILL. DRIVEN."
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"Explore\" linktype=\"external\" url=\"/vantage\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "Vantage"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T042123Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "تشويق. مدفوعة."
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"استكشاف\" linktype=\"external\" url=\"/ar-SA/vantage\" anchor=\"\" target=\"\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "الفضل"

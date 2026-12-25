@@ -1,0 +1,17 @@
+---
+ID: "3cb0e5e1-544c-489b-a2c8-a9d613092517"
+Parent: "800a62ed-2302-446e-b37b-70a08ea9bd4a"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Placeholder Settings"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{C8F02ED4-0933-4D4D-B1C9-79A58E252BBF}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063226Z"

@@ -1,0 +1,45 @@
+---
+ID: "96e77745-440e-4391-b26d-b2fa80d0c500"
+Parent: "a7acad34-b909-4be1-a487-794ec4d6c3fb"
+Template: "c4f1d241-e583-5114-8749-ef2adddd2f91"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3-hatchback/Data/Hero"
+SharedFields:
+- ID: "19d47c68-5c78-54a5-83fe-f1ad9b1527e8"
+  Hint: MobileImage
+  Value: "<image mediaid=\"{0052089A-671E-4F6B-8654-85CAB0100613}\" alt=\"Mazda3 Hatchback\" />"
+- ID: "4c2fa574-6e10-5b4c-a136-cc50a9bea41d"
+  Hint: Image
+  Value: "<image mediaid=\"{A93F0422-F646-4563-9448-362F5EE568D5}\" alt=\"Mazda3 Hatchback\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090446Z"
+    - ID: "9ea6e861-1813-5bdf-8ac5-6115ae8cdf9d"
+      Hint: CtaLink
+      Value: "<link linktype=\"external\" url=\"\" />"
+    - ID: "ae1fa2fe-368a-5195-958b-a19acc35baef"
+      Hint: Title
+      Value: "Mazda3 Hatchback"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: " "
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114240Z"
+    - ID: "9ea6e861-1813-5bdf-8ac5-6115ae8cdf9d"
+      Hint: CtaLink
+      Value: "<link linktype=\"external\" url=\"\" />"
+    - ID: "ae1fa2fe-368a-5195-958b-a19acc35baef"
+      Hint: Title
+      Value: "مازدا 3 هاتشباك"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: " "

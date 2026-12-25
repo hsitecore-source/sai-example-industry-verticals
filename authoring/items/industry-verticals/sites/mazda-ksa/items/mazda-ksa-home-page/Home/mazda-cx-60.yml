@@ -1,0 +1,48 @@
+---
+ID: "516d8756-e639-4576-b75b-729dabdf2a8a"
+Parent: "e5d11dac-de26-5219-bfaa-6636eb9885c0"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{3CCDCC37-02DB-5222-B3B6-E1245B83AFC5}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{A92120F0-20C1-428D-B653-95B7FD28A038}\" p:before=\"*\" s:ds=\"{7949796C-B680-4151-AE33-8294CD22C44F}\" s:id=\"{A4D82E75-057B-5DFD-8407-B62F71634251}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{757BE8BD-7FED-4DA4-86C1-D0A234311F04}\" p:after=\"r[@uid='{A92120F0-20C1-428D-B653-95B7FD28A038}']\" s:ds=\"{52C03536-748E-478B-A902-6DA6F0755DD9}\" s:id=\"{DC83712F-8613-5594-BB98-78ABF3E62452}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\"><rls><ruleset s:pet=\"true\"><rule uid=\"{EFD7E84D-6D8B-4E2B-9932-CD6221A80112}\" s:name=\"757be8bd7fed4da486c1d0a234311f04_d6b3f641b7e34f19b4db881ecbfe97ff\"><conditions><condition uid=\"7BC3841139DE44B588F0086B27804AEA\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"757be8bd7fed4da486c1d0a234311f04_d6b3f641b7e34f19b4db881ecbfe97ff\" /></conditions><actions><action uid=\"{DFD59D8A-222D-4C48-AA91-3EF8B4562C31}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"local:/Data/Hero_AI_Referral\" /></actions></rule><rule uid=\"{D508B7F1-7B25-4CD3-960F-B18F13431957}\" s:name=\"757be8bd7fed4da486c1d0a234311f04_aa8a1237bbdf4cbca765175047f997cc\"><conditions><condition uid=\"984A848EE70540DAB01B1ADCC3B35924\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"757be8bd7fed4da486c1d0a234311f04_aa8a1237bbdf4cbca765175047f997cc\" /></conditions><actions><action uid=\"{CBCBF1C3-941E-4B18-8D78-1E09405820DE}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"local:/Data/Hero_Returning_Visitor\" /></actions></rule><rule uid=\"{00000000-0000-0000-0000-000000000000}\" s:name=\"Default\"><conditions><condition uid=\"C68A01DD12504E4098FAC0AD28D0B43C\" s:id=\"{4888ABBB-F17D-4485-B14B-842413F88732}\" /></conditions></rule></ruleset></rls></r><r uid=\"{554332B3-ED0B-4F21-91AA-BC8C4D77B7B4}\" p:after=\"r[@uid='{757BE8BD-7FED-4DA4-86C1-D0A234311F04}']\" s:ds=\"{8486843C-EA18-49A3-B87A-4C7339B0D95C}\" s:id=\"{BC30F6ED-4097-5CF5-99E4-F7A128FEB040}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{B0B98739-E504-4351-BF24-0AF8CE20C293}\" p:after=\"r[@uid='{554332B3-ED0B-4F21-91AA-BC8C4D77B7B4}']\" s:ds=\"{933005E8-403E-4030-96DE-A5C14F19DCB2}\" s:id=\"{FB89B512-E2FE-5730-A76D-70E0CF3CDF51}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{EEE907AB-65C0-4ED3-9DA1-B93286B7CE3A}\" p:after=\"r[@uid='{B0B98739-E504-4351-BF24-0AF8CE20C293}']\" s:ds=\"{BC637C97-2F6E-46CC-9C7B-EB1ACFE3609F}\" s:id=\"{577AF157-2307-5AF0-8B29-FD7F06997E1E}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /><r uid=\"{08AB3C0E-F5A1-42D9-8B98-AEAFAF4B1BE1}\" p:after=\"r[@uid='{EEE907AB-65C0-4ED3-9DA1-B93286B7CE3A}']\" s:ds=\"{8C6ACB14-57CD-41E9-B20F-9A833796CBE3}\" s:id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" s:ph=\"headless-main\" /><r uid=\"{396E579F-C51F-4429-881A-B726A2DB905A}\" p:after=\"r[@uid='{08AB3C0E-F5A1-42D9-8B98-AEAFAF4B1BE1}']\" s:ds=\"{9FFE4645-1978-4D2F-B1B5-E938BC1E61CB}\" s:id=\"{9E51D8D9-D14B-5A3F-99FA-679CCC87D682}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" s:ph=\"headless-main\" /><r uid=\"{84974BE4-DBFA-4290-90CE-9922DFA62685}\" p:after=\"*[1=2]\" s:ds=\"{F24F8A21-A5A5-4741-94C4-22629BAD6549}\" s:id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=8\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T074704Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Mazda CX-60"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "mazda-cx-60"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Mazda CX-60"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Design that can create a look of dignity amidst strength. At Mazda, we believe cars are more than just lumps of metal—to us, they’re living things."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T075536Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "مازدا CX-60"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "مازدا CX-60"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "تصميم يمكن أن يخلق مظهر الكرامة وسط القوة. في مازدا، نؤمن بأن السيارات ليست مجرد كتل معدنية، فهي بالنسبة لنا كائنات حية."

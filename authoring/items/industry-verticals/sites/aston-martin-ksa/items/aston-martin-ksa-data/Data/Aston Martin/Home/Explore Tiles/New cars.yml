@@ -1,0 +1,45 @@
+---
+ID: "badf8926-4003-4f8d-b107-aa6cd89f80ee"
+Parent: "ea4c2bf9-da77-4efd-9af9-0d31e3a74ea5"
+Template: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Explore Tiles/New cars"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "dec15eee-1338-52cb-ac0d-7c294a4c4ee2"
+  Hint: Image
+  Value: "<image mediaid=\"{77244A0F-9C3C-4616-800C-4BA78F7A16FA}\" alt=\"New cars\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124026Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "Discover the new Aston Martin range"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "New cars"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"Discover the new Aston Martin range\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/new-cars\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124026Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "اكتشف مجموعة أستون مارتن الجديدة"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "سيارات جديدة"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"اكتشف مجموعة أستون مارتن الجديدة\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/new-cars\" anchor=\"\" target=\"\" />"

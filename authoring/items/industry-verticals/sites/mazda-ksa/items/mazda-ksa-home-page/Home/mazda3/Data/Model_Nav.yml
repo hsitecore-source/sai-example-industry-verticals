@@ -1,0 +1,32 @@
+---
+ID: "248582a9-742f-4005-86f8-c1830aff8ad3"
+Parent: "7cabe491-3282-4640-af98-94ac20af9c39"
+Template: "6d5e27fc-bbae-5006-a220-39f47e70ad53"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3/Data/Model_Nav"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090444Z"
+    - ID: "2f342f72-ca2a-5436-b305-9909d6373a45"
+      Hint: ModelLink
+      Value: "<link text=\"Mazda3\" linktype=\"external\" url=\"/mazda3\" anchor=\"\" target=\"\" />"
+    - ID: "c7e54214-e91a-5da8-9dfe-dd609f68e6b5"
+      Hint: CtaLink
+      Value: "<link text=\"Digital Brochure\" linktype=\"external\" url=\"https://www.hha.com.sa/web/brochure/mazda3_brochure.pdf\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114237Z"
+    - ID: "2f342f72-ca2a-5436-b305-9909d6373a45"
+      Hint: ModelLink
+      Value: "<link text=\"مازدا 3\" linktype=\"external\" url=\"/mazda3\" anchor=\"\" target=\"\" />"
+    - ID: "c7e54214-e91a-5da8-9dfe-dd609f68e6b5"
+      Hint: CtaLink
+      Value: "<link text=\"كتيب رقمي\" linktype=\"external\" url=\"https://www.hha.com.sa/web/brochure/mazda3_brochure.pdf\" anchor=\"\" target=\"_blank\" />"

@@ -1,0 +1,51 @@
+---
+ID: "292fda10-b341-442c-9bc5-ca4131c8090d"
+Parent: "161495b0-7878-4738-a591-2dc877adfc3e"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Exterior/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{C0B1FDCB-ED46-4C81-AC48-226F543AB04A}\" alt=\"UNPARALLELED GRIP\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125052Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "WHEELS"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "UNPARALLELED GRIP"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Mounted on new, larger 21-inch alloy wheels, trimmed to maximise the harmony between the tyre and tarmac. DB12 also debuts the new Michelin Pilot Sport 5S tyre. Developed alongside Michelin and bespoke to Aston Martin. A hand spun compound for unparalleled lateral grip, to dampen the effects of rain and cushion comfort into every roll of tread."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Mounted on new, larger 21-inch alloy wheels, trimmed to maximise the harmony between the tyre and tarmac. DB12 also debuts the new Michelin Pilot Sport 5S tyre. Developed alongside Michelin and bespoke to Aston Martin. A hand spun compound for unparalleled lateral grip, to dampen the effects of rain and cushion comfort into every roll of tread."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125053Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "WHEELS"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "UNPARALLELED GRIP"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Mounted on new, larger 21-inch alloy wheels, trimmed to maximise the harmony between the tyre and tarmac. DB12 also debuts the new Michelin Pilot Sport 5S tyre. Developed alongside Michelin and bespoke to Aston Martin. A hand spun compound for unparalleled lateral grip, to dampen the effects of rain and cushion comfort into every roll of tread."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Mounted on new, larger 21-inch alloy wheels, trimmed to maximise the harmony between the tyre and tarmac. DB12 also debuts the new Michelin Pilot Sport 5S tyre. Developed alongside Michelin and bespoke to Aston Martin. A hand spun compound for unparalleled lateral grip, to dampen the effects of rain and cushion comfort into every roll of tread."

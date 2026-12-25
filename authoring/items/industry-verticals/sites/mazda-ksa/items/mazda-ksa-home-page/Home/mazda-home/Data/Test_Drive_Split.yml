@@ -1,0 +1,29 @@
+---
+ID: "0f64da9a-d870-434b-bf59-04fed2155bfe"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "fa93fc11-3331-5c71-a80f-6e41be06a398"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Test_Drive_Split"
+SharedFields:
+- ID: "47ed8ded-6e5f-5e4c-b19a-ad6749f486d9"
+  Hint: Image
+  Value: "<image mediaid=\"{69463BCA-FC80-41BC-9EFD-381E2271C615}\" alt=\"Mazda CX-60\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T124845Z"
+    - ID: "3cbaa891-11d3-5a8f-a839-e5d10460b9f4"
+      Hint: Title
+      Value: "Book a Test Drive"
+    - ID: "64048f5f-fec1-5878-b70f-6cd357695f3f"
+      Hint: CtaLink
+      Value: "<link text=\"Book a test drive\" linktype=\"internal\" url=\"/book-a-test-drive\" anchor=\"\" target=\"\" id=\"{2D8A1ECB-199E-42FD-AA23-C177499D0BD9}\" />"
+    - ID: "6cb78310-02b7-53ff-b044-4bc1e12e0127"
+      Hint: Copy
+      Value: "<p>Choose your Mazda and a date that suits you, and we will contact you to confirm.</p>"
+    - ID: "87510ef4-6e48-5ffb-ab7b-52a050218f49"
+      Hint: PreTitle
+      Value: "This weekend"

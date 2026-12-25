@@ -15,9 +15,22 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
-      Hint: Link
-      Value: "<link text=\"Mazda 100th Anniversay\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/\" anchor=\"\" target=\"_blank\" />"
     - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
       Hint: Group
       Value: "WHY MAZDA"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Mazda 100th Anniversay\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114312Z"
+    - ID: "8a43186f-0d45-583e-9255-cd89a0e633bd"
+      Hint: Group
+      Value: "لماذا مازدا"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"ذكرى مازدا المئوية\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/\" anchor=\"\" target=\"_blank\" />"

@@ -1,0 +1,27 @@
+---
+ID: "8bef469c-9ae4-4262-af47-272a25126627"
+Parent: "e9d44944-1059-455d-8255-a10af1f0714e"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Partial Designs/Avercore Header"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: "avercore-header"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{9CCD8F9B-8ADA-457B-895B-5CA50B103471}\" ds=\"{D5D051DF-E77F-538D-821F-9F21F882FEAE}\" id=\"{8C3CE92C-26D4-504A-911E-9EF74BCB8E50}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-header\" /><r uid=\"{A8849B41-50BE-4BE8-B8DF-F0A025A0F2B1}\" ds=\"{AC8735FF-7FD5-53CD-B1E3-CDE850110BBF}\" id=\"{3FB8406C-40A3-50DD-9C87-EC67C11FA46B}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-header\" /><r uid=\"{F63CFFEC-906D-4E4D-80A3-7C302B2030C3}\" ds=\"\" id=\"{69FBD8F3-C279-53A3-BF61-10D92A3BAF50}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-header\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T131235Z"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T131236Z"

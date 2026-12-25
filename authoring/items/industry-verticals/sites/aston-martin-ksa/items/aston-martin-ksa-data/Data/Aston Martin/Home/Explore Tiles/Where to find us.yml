@@ -1,0 +1,45 @@
+---
+ID: "070ae953-4360-4d22-9670-674a8ee97704"
+Parent: "ea4c2bf9-da77-4efd-9af9-0d31e3a74ea5"
+Template: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Explore Tiles/Where to find us"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "dec15eee-1338-52cb-ac0d-7c294a4c4ee2"
+  Hint: Image
+  Value: "<image mediaid=\"{1DCACEDC-1BF3-4FD0-A863-AFE4312A879E}\" alt=\"Where to find us\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124029Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "Arrange a valuation with us"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "Where to find us"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"Arrange a valuation with us\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/contact-us\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124030Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "ترتيب تقييم معنا"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "أين تجدنا"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"ترتيب تقييم معنا\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/contact-us\" anchor=\"\" target=\"\" />"

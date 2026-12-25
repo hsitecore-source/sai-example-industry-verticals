@@ -1,0 +1,17 @@
+---
+ID: "4d0a8527-f13e-4f12-b230-615fc89cb2af"
+Parent: "527d1835-1538-43c2-a9d5-066da7b00efd"
+Template: "e77b4077-ce17-4cde-8b9c-40d046324549"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Partial Designs"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{703ABB6D-BE33-4F9D-97FF-EE1571A14C81}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T121338Z"

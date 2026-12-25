@@ -1,0 +1,33 @@
+---
+ID: "bd42c28a-276d-4bd2-ad64-41d54eac59d2"
+Parent: "c12cb22d-d376-5216-96d8-c9ea47920705"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Intro"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{4BCC9778-1BEB-4F76-A0A3-649185FE1A98}\" alt=\"ENGINEERED FOR REAL DRIVERS\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125041Z"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "ENGINEERED FOR REAL DRIVERS"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125041Z"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "ENGINEERED FOR REAL DRIVERS"

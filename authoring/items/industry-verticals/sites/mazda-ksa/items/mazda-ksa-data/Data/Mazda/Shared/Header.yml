@@ -15,9 +15,22 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "ac977275-11a8-5d00-913e-4ddda81a06b5"
-      Hint: LogoLink
-      Value: "<link text=\"Mazda\" linktype=\"external\" url=\"/mazda-home\" anchor=\"\" target=\"\" />"
     - ID: "5ec8a377-236a-5557-bc52-72ef9a79680d"
       Hint: LanguageLink
       Value: "<link text=\"AR\" linktype=\"external\" url=\"https://mazda.com.sa/ar/\" anchor=\"\" target=\"\" />"
+    - ID: "ac977275-11a8-5d00-913e-4ddda81a06b5"
+      Hint: LogoLink
+      Value: "<link text=\"Mazda\" linktype=\"external\" url=\"/mazda-home\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114257Z"
+    - ID: "5ec8a377-236a-5557-bc52-72ef9a79680d"
+      Hint: LanguageLink
+      Value: "<link text=\"EN\" linktype=\"external\" url=\"https://mazda.com.sa/\" anchor=\"\" target=\"\" />"
+    - ID: "ac977275-11a8-5d00-913e-4ddda81a06b5"
+      Hint: LogoLink
+      Value: "<link text=\"مازدا\" linktype=\"external\" url=\"/mazda-home\" anchor=\"\" target=\"\" />"

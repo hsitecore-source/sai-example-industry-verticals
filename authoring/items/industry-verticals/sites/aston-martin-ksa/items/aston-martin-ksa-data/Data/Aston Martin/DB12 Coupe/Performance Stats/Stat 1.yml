@@ -1,0 +1,36 @@
+---
+ID: "7bc2ea20-6653-4b6c-91e5-eb94e2f44f23"
+Parent: "c72e067a-e815-4e48-9a9a-1b29df8efee5"
+Template: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Performance Stats/Stat 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125043Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "671"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "POWER PS"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125044Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "671"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "القوة PS"

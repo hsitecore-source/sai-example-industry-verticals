@@ -1,0 +1,51 @@
+---
+ID: "1d6c0817-79fe-4b8e-83fb-38d8b9b39af0"
+Parent: "4bec8ab6-f93e-4bbc-afaa-97518557b59e"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Interior/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{5631B581-8384-41F4-B079-CE1B71E5FC05}\" alt=\"The apex of aesthetics\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125234Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "DRIVER ENVIRONMENT"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "The apex of aesthetics"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Enter Vanquish’s unique 2-seat cabin, a sanctuary of power and luxury focusing on both driver and passenger. Every control is ergonomically designed, blending digital precision with analogue beauty, featuring exquisite haptic feedback to complement its advanced digital architecture. The dashboard amplifies the feeling of space and immersion, while Vanquish’s design principle emphasises a seamless surge of power and muscularity, linking the engine directly with the interior environment."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Enter Vanquish’s unique 2-seat cabin, a sanctuary of power and luxury focusing on both driver and passenger. Every control is ergonomically designed, blending digital precision with analogue beauty, featuring exquisite haptic feedback to complement its advanced digital architecture. The dashboard amplifies the feeling of space and immersion, while Vanquish’s design principle emphasises a seamless surge of power and muscularity, linking the engine directly with the interior environment."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125234Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "بيئة السائق"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "قمة الجماليات"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "ادخل إلى مقصورة Vanquish الفريدة ذات المقعدين، وهي ملاذ للقوة والرفاهية مع التركيز على السائق والراكب. تم تصميم كل عنصر تحكم بشكل مريح، حيث يمزج بين الدقة الرقمية والجمال التناظري، ويتميز بردود فعل لمسية رائعة لاستكمال بنيته الرقمية المتقدمة. تعمل لوحة القيادة على تضخيم الشعور بالمساحة والانغماس، في حين يؤكد مبدأ تصميم فانكويش على زيادة سلسة في القوة والقوة، وربط المحرك مباشرة بالبيئة الداخلية."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "ادخل إلى مقصورة Vanquish الفريدة ذات المقعدين، وهي ملاذ للقوة والرفاهية مع التركيز على السائق والراكب. تم تصميم كل عنصر تحكم بشكل مريح، حيث يمزج بين الدقة الرقمية والجمال التناظري، ويتميز بردود فعل لمسية رائعة لاستكمال بنيته الرقمية المتقدمة. تعمل لوحة القيادة على تضخيم الشعور بالمساحة والانغماس، في حين يؤكد مبدأ تصميم فانكويش على زيادة سلسة في القوة والقوة، وربط المحرك مباشرة بالبيئة الداخلية."

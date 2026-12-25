@@ -1,0 +1,17 @@
+---
+ID: "fae18f24-c90d-422c-8bdd-b07eb0a33105"
+Parent: "332e629d-102b-4b6e-bb61-f1e15fa97c8d"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Placeholder Settings/Partial Design/SitecoreNation Header"
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: "sxa-sitecorenation-header"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T065124Z"

@@ -1,0 +1,30 @@
+---
+ID: "304109a5-447f-4a73-aee6-1a519b437caa"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Latest News"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124041Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "Read our latest news"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124041Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "اقرأ آخر أخبارنا"

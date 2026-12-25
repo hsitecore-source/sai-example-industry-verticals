@@ -1,0 +1,51 @@
+---
+ID: "9faa68a3-c977-4473-b9a8-e73a4785e8b6"
+Parent: "52f9e8fa-999b-44c8-be39-7c000a123c2b"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Engineering/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{174F06C3-60FF-4906-936A-C621308CD909}\" alt=\"CORNER CONQUERING TORQUE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124953Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "TRANSMISSION AND POWERTRAIN"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "CORNER CONQUERING TORQUE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The height of intelligent torque shaping conspires with a lower final drive. To pinpoint grip more precisely. Tailoring traction and weaving it through the eye of an automatic 8-speed transmission. Recalibrated, with a shorter final drive ratio (3.083:1), to thread explosive in-gear acceleration, through the turn, catapulting you faster out of the corner."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The height of intelligent torque shaping conspires with a lower final drive. To pinpoint grip more precisely. Tailoring traction and weaving it through the eye of an automatic 8-speed transmission. Recalibrated, with a shorter final drive ratio (3.083:1), to thread explosive in-gear acceleration, through the turn, catapulting you faster out of the corner."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124953Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "ناقل الحركة ومجموعة نقل الحركة"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "عزم الدوران الذي يقهر المنعطفات"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "يترافق ارتفاع تشكيل عزم الدوران الذكي مع محرك نهائي منخفض. لتحديد قبضة أكثر دقة. تصميم الجر ونسجه من خلال عين ناقل الحركة الأوتوماتيكي ذو 8 سرعات. تمت إعادة معايرتها، مع نسبة قيادة نهائية أقصر (3.083:1)، لتحقيق تسارع هائل في الترس، خلال المنعطف، مما يقذفك بشكل أسرع خارج المنعطف."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "يترافق ارتفاع تشكيل عزم الدوران الذكي مع محرك نهائي منخفض. لتحديد قبضة أكثر دقة. تصميم الجر ونسجه من خلال عين ناقل الحركة الأوتوماتيكي ذو 8 سرعات. تمت إعادة معايرتها، مع نسبة قيادة نهائية أقصر (3.083:1)، لتحقيق تسارع هائل في الترس، خلال المنعطف، مما يقذفك بشكل أسرع خارج المنعطف."

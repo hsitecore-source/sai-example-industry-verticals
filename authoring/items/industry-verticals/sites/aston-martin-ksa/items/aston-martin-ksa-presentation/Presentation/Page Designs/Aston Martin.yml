@@ -1,0 +1,19 @@
+---
+ID: "425c7157-9d34-4bc8-9134-16aab36640ec"
+Parent: "7257e691-2c6e-46d8-ad47-454b07c3fe13"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Page Designs/Aston Martin"
+SharedFields:
+- ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
+  Hint: PartialDesigns
+  Value: |
+    {28BBE973-F550-4D7C-B8F0-8C2D8583E9BE}
+    {49287FB5-646A-4CD2-B63D-A0A2C58A5FE3}
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T122853Z"

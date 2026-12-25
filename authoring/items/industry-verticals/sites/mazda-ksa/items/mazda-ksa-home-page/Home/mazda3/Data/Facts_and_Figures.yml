@@ -1,0 +1,32 @@
+---
+ID: "3199fade-fd14-4cc2-97ff-ba163e59e136"
+Parent: "7cabe491-3282-4640-af98-94ac20af9c39"
+Template: "c8eecdb8-f876-5d0f-8538-6c3a0d49f311"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda3/Data/Facts_and_Figures"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090459Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0391de98-f27e-5fbe-9f64-d05394a51ed5"
+      Hint: SecondaryLink
+      Value: "<link text=\"دليل مازدا كونكت\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/ar/mzdconnect/gen_mzdconnect_ar_v1/index.html\" anchor=\"\" target=\"_blank\" />"
+    - ID: "20b07f0b-2631-55c8-b634-8b57d9e61d2e"
+      Hint: Title
+      Value: "الحصول على جميع الحقائق والأرقام في مكان واحد"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114248Z"
+    - ID: "346286ce-73a5-5bd7-ae45-46eb2c41a7cd"
+      Hint: Copy
+      Value: " "
+    - ID: "b4a3762a-85d2-5a06-b849-601269a47cc4"
+      Hint: PrimaryLink
+      Value: "<link text=\"دليل المالك\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/ar/mazda3/mazda3_8lr8aa23d.pdf\" anchor=\"\" target=\"_blank\" />"

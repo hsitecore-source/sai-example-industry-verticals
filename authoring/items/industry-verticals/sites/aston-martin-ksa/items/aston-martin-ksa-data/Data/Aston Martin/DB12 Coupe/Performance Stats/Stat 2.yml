@@ -1,0 +1,36 @@
+---
+ID: "578debb4-41f5-4f24-bf76-f683aba9b2a9"
+Parent: "c72e067a-e815-4e48-9a9a-1b29df8efee5"
+Template: "c3260fc5-e718-5e46-9449-9bd6368942d7"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Performance Stats/Stat 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125044Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "202"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "TOP SPEED MPH"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125045Z"
+    - ID: "c39be582-74c4-50a4-9b11-4fcad4bbb529"
+      Hint: Title
+      Value: "202"
+    - ID: "ecfbf9f1-9d01-5aad-99a1-2dac072cfe2c"
+      Hint: Copy
+      Value: "السرعة القصوى MPH"

@@ -1,0 +1,51 @@
+---
+ID: "062a0559-9918-4c87-b095-e693ba8b1fee"
+Parent: "04c18dcd-fb79-4396-94ba-0b89138c3ce5"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Engineering/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{AC472357-248A-4FD4-A8FC-F83C1D7944E0}\" alt=\"A V12 for the future\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125240Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "ENGINE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "A V12 for the future"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The new Aston Martin Vanquish ushers in an era of V12 supremacy. Designed for peak performance, the glorious new 5.2-litre twin-turbo V12 engine generates 835PS and 1000Nm of torque, reaching a top speed of 214 mph (345 km/h) and accelerating from 0 to 62mph in 3.3 seconds. Engineered to be stronger yet lighter with a reinforced cylinder block, reprofiled camshafts, strategically repositioned spark plugs and optimised intake and exhaust ports, the evolutionary engine has been crafted for ultimate exhilaration and aural drama."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The new Aston Martin Vanquish ushers in an era of V12 supremacy. Designed for peak performance, the glorious new 5.2-litre twin-turbo V12 engine generates 835PS and 1000Nm of torque, reaching a top speed of 214 mph (345 km/h) and accelerating from 0 to 62mph in 3.3 seconds. Engineered to be stronger yet lighter with a reinforced cylinder block, reprofiled camshafts, strategically repositioned spark plugs and optimised intake and exhaust ports, the evolutionary engine has been crafted for ultimate exhilaration and aural drama."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125241Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "محرك"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "محرك V12 للمستقبل"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تبشر سيارة أستون مارتن فانكويش الجديدة بعصر من تفوق محرك V12. تم تصميم المحرك الجديد الرائع V12 سعة 5.2 لتر بشاحن توربيني مزدوج لتحقيق أعلى أداء، ويولد قوة 835 حصانًا و1000 نيوتن متر من عزم الدوران، ويصل إلى سرعة قصوى تبلغ 214 ميلاً في الساعة (345 كم/ساعة) ويتسارع من 0 إلى 62 ميلاً في الساعة في 3.3 ثانية. تم تصميمه ليكون أقوى وأخف وزنًا مع كتلة أسطوانات معززة، وأعمدة كامات مُعاد تشكيلها، وشمعات إشعال تم تغيير موضعها بشكل استراتيجي، ومنافذ سحب وعادم مُحسّنة، وقد تم تصميم المحرك التطوري لتحقيق أقصى درجات الإثارة والدراما السمعية."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تبشر سيارة أستون مارتن فانكويش الجديدة بعصر من تفوق محرك V12. تم تصميم المحرك الجديد الرائع V12 سعة 5.2 لتر بشاحن توربيني مزدوج لتحقيق أعلى أداء، ويولد قوة 835 حصانًا و1000 نيوتن متر من عزم الدوران، ويصل إلى سرعة قصوى تبلغ 214 ميلاً في الساعة (345 كم/ساعة) ويتسارع من 0 إلى 62 ميلاً في الساعة في 3.3 ثانية. تم تصميمه ليكون أقوى وأخف وزنًا مع كتلة أسطوانات معززة، وأعمدة كامات مُعاد تشكيلها، وشمعات إشعال تم تغيير موضعها بشكل استراتيجي، ومنافذ سحب وعادم مُحسّنة، وقد تم تصميم المحرك التطوري لتحقيق أقصى درجات الإثارة والدراما السمعية."

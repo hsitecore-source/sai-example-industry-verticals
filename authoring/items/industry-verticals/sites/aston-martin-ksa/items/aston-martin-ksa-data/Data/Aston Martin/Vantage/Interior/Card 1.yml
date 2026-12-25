@@ -1,0 +1,51 @@
+---
+ID: "8b28aa17-b99c-4927-b0fe-78316ae1d29e"
+Parent: "21a5644c-eb0e-4294-a208-144099935b09"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Interior/Card 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{552412C0-DF00-49D8-BA43-5EF77F520881}\" alt=\"STITCHING YOURSELF INTO EVERY CHICANE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124943Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "STYLING"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "STITCHING YOURSELF INTO EVERY CHICANE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Reworked, inside out, to revel in the reality of the road. A crowning comfort with a new feeling on connectivity. Enveloped in ergonomics. And decorated in the tradition of hand-stitched Bridge of Weir hide. Tracing the edges of your newly worked cockpit and outlining the improved driver centricity and cocooned driving position. All working together to hold the driver with precision and embroidering your vision with the focus you need to stare the limit in the eye."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Reworked, inside out, to revel in the reality of the road. A crowning comfort with a new feeling on connectivity. Enveloped in ergonomics. And decorated in the tradition of hand-stitched Bridge of Weir hide. Tracing the edges of your newly worked cockpit and outlining the improved driver centricity and cocooned driving position. All working together to hold the driver with precision and embroidering your vision with the focus you need to stare the limit in the eye."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124944Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "التصميم"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "أدخل نفسك في كل قطعة"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "تمت إعادة صياغتها من الداخل إلى الخارج للاستمتاع بواقع الطريق. قمة الراحة مع شعور جديد بالاتصال. مغلفة في بيئة العمل. ومزخرف على تقليد جسر وير المخيط يدويًا. تتبع حواف قمرة القيادة التي تم تصميمها حديثًا وتحديد مركزية السائق المحسنة ووضعية القيادة المنعزلة. كل ذلك يعمل معًا لإمساك السائق بدقة وتطريز رؤيتك بالتركيز الذي تحتاجه لتحديق الحد الأقصى في العين."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "تمت إعادة صياغتها من الداخل إلى الخارج للاستمتاع بواقع الطريق. قمة الراحة مع شعور جديد بالاتصال. مغلفة في بيئة العمل. ومزخرف على تقليد جسر وير المخيط يدويًا. تتبع حواف قمرة القيادة التي تم تصميمها حديثًا وتحديد مركزية السائق المحسنة ووضعية القيادة المنعزلة. كل ذلك يعمل معًا لإمساك السائق بدقة وتطريز رؤيتك بالتركيز الذي تحتاجه لتحديق الحد الأقصى في العين."

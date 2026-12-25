@@ -1,0 +1,45 @@
+---
+ID: "f0beef1f-859d-4cd9-9a46-139e376a8108"
+Parent: "4403bfa5-d894-5d5c-b5e0-c603593b088f"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/After Sales"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{E0F0DA17-18AF-4466-84F8-89AA9E3A7111}\" alt=\"After-sales with Saudi Arabia\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124954Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Choosing to buy an Aston Martin with us means choosing the expertise of Aston Martin approved technicians. Our after-sales team offer everything from skilled servicing, extensive accident repairs or bespoke modifications.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"Explore after-sales\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/service\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "After-sales with Saudi Arabia"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124955Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>اختيار شراء أستون مارتن معنا يعني اختيار خبرة الفنيين المعتمدين من أستون مارتن. يقدم فريق ما بعد البيع لدينا كل شيء من الخدمة الماهرة، إصلاحات الحوادث الشاملة أو التعديلات المخصصة.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"استكشاف ما بعد البيع\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/service\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "ما بعد البيع في المملكة العربية السعودية"

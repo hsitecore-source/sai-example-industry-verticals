@@ -1,0 +1,17 @@
+---
+ID: "15ce3d43-3c04-400e-afa0-9d1e91b2cf26"
+Parent: "1bd5345c-a3fe-4656-a869-f5db3ccb2e38"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Placeholder Settings"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{C8F02ED4-0933-4D4D-B1C9-79A58E252BBF}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130445Z"

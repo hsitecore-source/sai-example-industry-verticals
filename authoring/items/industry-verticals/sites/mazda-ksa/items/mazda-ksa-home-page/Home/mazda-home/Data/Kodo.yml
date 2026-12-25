@@ -1,0 +1,48 @@
+---
+ID: "ad66c71d-6b29-417f-b938-ce9d39b270a1"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "fa93fc11-3331-5c71-a80f-6e41be06a398"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Kodo"
+SharedFields:
+- ID: "47ed8ded-6e5f-5e4c-b19a-ad6749f486d9"
+  Hint: Image
+  Value: "<image mediaid=\"{F63638C5-E0C8-4BFB-9663-29786AF14BB6}\" alt=\"Build Yours Rev\" />"
+- ID: "62b1dd8b-404d-5428-b604-ddec5d593ad8"
+  Hint: BackgroundImage
+  Value: "1"
+- ID: "dfaf66bc-2a12-5d77-942e-73f79b41b481"
+  Hint: LightText
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090436Z"
+    - ID: "3cbaa891-11d3-5a8f-a839-e5d10460b9f4"
+      Hint: Title
+      Value: "KODO: \"SOUL OF MOTION\""
+    - ID: "64048f5f-fec1-5878-b70f-6cd357695f3f"
+      Hint: CtaLink
+      Value: "<link text=\"Why Mazda Design\" linktype=\"external\" url=\"https://mazda.com.sa/why-mazda-design/\" anchor=\"\" target=\"\" />"
+    - ID: "6cb78310-02b7-53ff-b044-4bc1e12e0127"
+      Hint: Copy
+      Value: "<p>Creating a sense of motion, even at a standstill - That's the essence of Mazda's Kodo: \"Soul of Motion\" design philosophy. It allows designers to imbue each model with its own personality while staying true to a unifying theme. Cars are our canvas, and every one we make begs to be driven. We're honored that drivers are so happy to oblige.</p>"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114233Z"
+    - ID: "3cbaa891-11d3-5a8f-a839-e5d10460b9f4"
+      Hint: Title
+      Value: "كودو: \"روح الحركة\""
+    - ID: "64048f5f-fec1-5878-b70f-6cd357695f3f"
+      Hint: CtaLink
+      Value: "<link text=\"لماذا تصميم مازدا\" linktype=\"external\" url=\"https://mazda.com.sa/ar/why-mazda-design/\" anchor=\"\" target=\"\" />"
+    - ID: "6cb78310-02b7-53ff-b044-4bc1e12e0127"
+      Hint: Copy
+      Value: "<p>خلق شعور بالحركة، حتى في حالة الجمود -وهذا هو جوهر كودو مازدا \"روح الحركة\" هي فلسفة التصميم. تسمح للمصممين بتشرب فكرة كل نموذج بشخصيته الخاصة مع البقاء وفيا لموضوع موحد. السيارات هي لوحة الرسم القماشية لدينا، وكل تصميم نلتمس إلى أن يكون مندفع.</p>"

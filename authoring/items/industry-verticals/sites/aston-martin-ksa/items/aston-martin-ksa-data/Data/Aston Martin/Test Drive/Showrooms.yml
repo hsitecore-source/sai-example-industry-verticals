@@ -1,0 +1,26 @@
+---
+ID: "31bcf626-0244-4ef5-aab5-512bb8836875"
+Parent: "5318d8c3-b53b-44bb-b2b1-56f58ee47bbd"
+Template: "c8567047-781c-57fc-8c1a-9d7c106e2cc5"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Test Drive/Showrooms"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044618Z"
+    - ID: "9c857060-2483-50f6-b42c-f125294eae9a"
+      Hint: Title
+      Value: "Where to find us"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044653Z"
+    - ID: "9c857060-2483-50f6-b42c-f125294eae9a"
+      Hint: Title
+      Value: "أين تجدنا"

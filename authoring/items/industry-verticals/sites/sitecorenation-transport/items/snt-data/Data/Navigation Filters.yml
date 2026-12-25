@@ -1,0 +1,13 @@
+---
+ID: "cd0ba748-6e35-4526-87b3-96aa51e40c1d"
+Parent: "cc129dd9-fa7c-4817-9c7c-75a11f15313e"
+Template: "9c2d0fdf-4daf-4494-bde7-f857f1924825"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/Navigation Filters"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T063250Z"

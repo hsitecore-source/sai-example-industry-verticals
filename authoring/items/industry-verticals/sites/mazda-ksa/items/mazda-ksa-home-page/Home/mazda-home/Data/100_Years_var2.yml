@@ -1,0 +1,29 @@
+---
+ID: "f56c9be4-9f0d-4598-9bce-61780f363757"
+Parent: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Template: "fa93fc11-3331-5c71-a80f-6e41be06a398"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/100_Years_var2"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090433Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114232Z"
+    - ID: "3cbaa891-11d3-5a8f-a839-e5d10460b9f4"
+      Hint: Title
+      Value: "مازدا 100 سنة من خلال النماذج الماضية"
+    - ID: "64048f5f-fec1-5878-b70f-6cd357695f3f"
+      Hint: CtaLink
+      Value: "<link text=\"استكشف الآن\" linktype=\"external\" url=\"https://www2.mazda.com/en/100th/virtual_museum/classics/\" anchor=\"\" target=\"_blank\" />"
+    - ID: "6cb78310-02b7-53ff-b044-4bc1e12e0127"
+      Hint: Copy
+      Value: "<p>ربما رأيتها على الطريق أو ربما كانت جزءا من حياتك. لماذا لا تحاول العثور على مازدا المفضلة لديك في معرضنا؟</p>"

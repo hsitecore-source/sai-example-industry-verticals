@@ -1,0 +1,51 @@
+---
+ID: "e69a1a69-0d3b-4992-9fda-e2fcdac7b90c"
+Parent: "04c18dcd-fb79-4396-94ba-0b89138c3ce5"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vanquish/Engineering/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{696C5237-7408-4056-BE20-687C4D8F7EBE}\" alt=\"Transmission\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125242Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "TRANSMISSION AND POWERTRAIN"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "Transmission"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Power from the V12 is fed through the renowned ZF 8-speed automatic transmission paired with an Electronic Rear Differential. Through a blend of torque tuning and transmission calibration, Vanquish achieves a balance that makes it effortlessly usable for daily driving. This combination enables smooth power delivery and responsive performance, whether navigating city streets or open highways."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Power from the V12 is fed through the renowned ZF 8-speed automatic transmission paired with an Electronic Rear Differential. Through a blend of torque tuning and transmission calibration, Vanquish achieves a balance that makes it effortlessly usable for daily driving. This combination enables smooth power delivery and responsive performance, whether navigating city streets or open highways."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125242Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "ناقل الحركة ومجموعة نقل الحركة"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "الانتقال"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "يتم تغذية القوة من محرك V12 من خلال ناقل الحركة الأوتوماتيكي الشهير ZF ذو 8 سرعات والمقترن بالترس التفاضلي الخلفي الإلكتروني. ومن خلال مزيج من ضبط عزم الدوران ومعايرة ناقل الحركة، تحقق فانكويش توازنًا يجعلها قابلة للاستخدام دون عناء في القيادة اليومية. يتيح هذا المزيج توصيل الطاقة بسلاسة والأداء سريع الاستجابة، سواء أثناء التنقل في شوارع المدينة أو الطرق السريعة المفتوحة."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "يتم تغذية القوة من محرك V12 من خلال ناقل الحركة الأوتوماتيكي الشهير ZF ذو 8 سرعات والمقترن بالترس التفاضلي الخلفي الإلكتروني. ومن خلال مزيج من ضبط عزم الدوران ومعايرة ناقل الحركة، تحقق فانكويش توازنًا يجعلها قابلة للاستخدام دون عناء في القيادة اليومية. يتيح هذا المزيج توصيل الطاقة بسلاسة والأداء سريع الاستجابة، سواء أثناء التنقل في شوارع المدينة أو الطرق السريعة المفتوحة."

@@ -1,0 +1,48 @@
+---
+ID: "ab1e1da1-5394-40af-9926-9db61425ac2b"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Info 2"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{8366228F-8425-49B7-AEDF-E861533A2527}\" alt=\"Timeless Aston Martin Cars\" />"
+- ID: "682a91be-cbbe-5113-a7b6-744e37fb3645"
+  Hint: ImageLeft
+  Value: "1"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124038Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Find a timeless certified pre-owned Aston Martin which meets your needs and budget with our team of experts.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"Browse Timeless\" linktype=\"external\" url=\"https://preowned.astonmartin.com/\" anchor=\"\" target=\"_blank\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Timeless Aston Martin Cars"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124039Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>ابحث عن سيارة أستون مارتن معتمدة ومستعملة خالدة تلبي احتياجاتك وميزانيتك مع فريقنا من الخبراء.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"تصفح الخالدة\" linktype=\"external\" url=\"https://preowned.astonmartin.com/\" anchor=\"\" target=\"_blank\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "سيارات أستون مارتن الخالدة"

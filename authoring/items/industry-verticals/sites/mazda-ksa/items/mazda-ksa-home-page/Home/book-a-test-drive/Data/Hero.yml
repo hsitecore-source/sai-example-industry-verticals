@@ -1,0 +1,19 @@
+---
+ID: "d68cf46f-58bc-4d8e-9eb2-dc3e8b37d14d"
+Parent: "6287ee62-d10d-49a8-b797-f3cc0f660fd4"
+Template: "c4f1d241-e583-5114-8749-ef2adddd2f91"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/book-a-test-drive/Data/Hero"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T121542Z"
+    - ID: "ae1fa2fe-368a-5195-958b-a19acc35baef"
+      Hint: Title
+      Value: "Book a Test Drive"
+    - ID: "b022779e-9e67-5ece-a661-1480294708c5"
+      Hint: PreTitle
+      Value: "Mazda KSA"

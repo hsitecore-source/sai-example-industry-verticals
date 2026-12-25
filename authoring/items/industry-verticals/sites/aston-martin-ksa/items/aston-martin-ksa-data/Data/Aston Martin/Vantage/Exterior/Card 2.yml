@@ -1,0 +1,51 @@
+---
+ID: "e6f481b4-67ce-4ac7-b964-23b8d6cf33d1"
+Parent: "9c899717-4bf7-4fe0-af0a-f6e178af03d4"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Exterior/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{48F5D077-2467-4393-8E2B-9509A4AE58C8}\" alt=\"FLANKED BY DESIGN FURIOSITY\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124937Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "SIDE"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "FLANKED BY DESIGN FURIOSITY"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "The finest of flanks. The sides of Vantage are met with the return of the iconic Aston Martin side strake. Scored with the harmony of new side sills. Joined by the addition of the frameless door mirrors and presenting door handles."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "The finest of flanks. The sides of Vantage are met with the return of the iconic Aston Martin side strake. Scored with the harmony of new side sills. Joined by the addition of the frameless door mirrors and presenting door handles."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124937Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "جانب"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "محاطة بجنون التصميم"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "أرقى الأجنحة. تلتقي جوانب Vantage بعودة سيارة أستون مارتن الجانبية الشهيرة. تم تسجيله بتناغم العتبات الجانبية الجديدة. انضمت إليها إضافة مرايا الأبواب بدون إطار وتقديم مقابض الأبواب."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "أرقى الأجنحة. تلتقي جوانب Vantage بعودة سيارة أستون مارتن الجانبية الشهيرة. تم تسجيله بتناغم العتبات الجانبية الجديدة. انضمت إليها إضافة مرايا الأبواب بدون إطار وتقديم مقابض الأبواب."

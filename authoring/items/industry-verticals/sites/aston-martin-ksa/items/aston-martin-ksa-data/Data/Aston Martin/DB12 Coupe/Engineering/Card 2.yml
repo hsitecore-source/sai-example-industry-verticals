@@ -1,0 +1,51 @@
+---
+ID: "374e1664-d76b-4167-9b6b-bd8dd59fb9ae"
+Parent: "5f684aa8-d530-4933-b004-618b8f968d77"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Engineering/Card 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{DD2665F0-F79E-41CC-82D2-D7E1A8835A6F}\" alt=\"PRESSING AND PIROUETTING POWER\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125107Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "TRANSMISSION AND POWERTRAIN"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "PRESSING AND PIROUETTING POWER"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Geared towards power. An automatic ZF 8-speed transmission comes twinned with electronic rear differential. Channelling power into place and weaving it individually through each wheel. Offering shorter gear changes to improve acceleration, particularly across the mid-range. Allowing the world’s first super tourer to find super speeds."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Geared towards power. An automatic ZF 8-speed transmission comes twinned with electronic rear differential. Channelling power into place and weaving it individually through each wheel. Offering shorter gear changes to improve acceleration, particularly across the mid-range. Allowing the world’s first super tourer to find super speeds."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125107Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "TRANSMISSION AND POWERTRAIN"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "PRESSING AND PIROUETTING POWER"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Geared towards power. An automatic ZF 8-speed transmission comes twinned with electronic rear differential. Channelling power into place and weaving it individually through each wheel. Offering shorter gear changes to improve acceleration, particularly across the mid-range. Allowing the world’s first super tourer to find super speeds."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Geared towards power. An automatic ZF 8-speed transmission comes twinned with electronic rear differential. Channelling power into place and weaving it individually through each wheel. Offering shorter gear changes to improve acceleration, particularly across the mid-range. Allowing the world’s first super tourer to find super speeds."

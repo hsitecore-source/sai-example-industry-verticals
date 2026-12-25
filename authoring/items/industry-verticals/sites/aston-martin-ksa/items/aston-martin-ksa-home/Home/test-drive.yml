@@ -1,0 +1,51 @@
+---
+ID: "9697fad2-8218-4da6-a92b-fe713fc48001"
+Parent: "de119f9b-1777-4eb9-b222-a3f68042db9a"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Home/test-drive"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{425C7157-9D34-4BC8-9134-16AAB36640EC}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{3B1E7C2A-6D44-4F0B-9A51-2C7E8D9F1A01}\" p:before=\"*\" s:ds=\"{30F687E4-7F25-45F2-8D15-B7CEC11EAD3F}\" s:id=\"{026F4370-33BA-574A-8CBA-FCFBC140E9AA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\"><rls><ruleset s:pet=\"true\"><rule uid=\"{9AEB6F93-5513-4A6F-8BE0-78F4D843DA22}\" s:name=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_2258c59677b64abfa36fe1cef26989b5\"><conditions><condition uid=\"2B0C4FB05B754F0494A8AFA407353435\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_2258c59677b64abfa36fe1cef26989b5\" /></conditions><actions><action uid=\"{D856360D-18ED-4705-B0A2-CB22483F32C5}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"5496313a-2544-4d4d-8741-b87ea9e00a22\" /></actions></rule><rule uid=\"{681400B0-E8D1-4C86-A180-D4032034AE92}\" s:name=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_688d934d0004401e95bb8b9ef028556c\"><conditions><condition uid=\"2C4D6733F8D04ACAB5779F61746A1BE0\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_688d934d0004401e95bb8b9ef028556c\" /></conditions><actions><action uid=\"{5AB20412-C413-42BA-B5E7-45B0F571744A}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"ea673f87-e2e0-4e5d-8a17-af9cb817b828\" /></actions></rule><rule uid=\"{BBA84A6B-0E3D-43B2-B736-8857C125B85B}\" s:name=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_197c752bf6564c50ad4f837523dcca76\"><conditions><condition uid=\"3CAC2E9FE0874AC6ACB67CA7D9724690\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_197c752bf6564c50ad4f837523dcca76\" /></conditions><actions><action uid=\"{26C9F9FA-1217-4D7D-A697-3098C40DDD80}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"536230da-29b2-49bf-b48c-72db79117ddb\" /></actions></rule><rule uid=\"{0004BE5C-A7AA-498A-9472-0B06D3E74E2A}\" s:name=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_6078ac3d71d34c4a9c021fa9bace9d99\"><conditions><condition uid=\"12AB1EA0648249CB948DA85EC2C4DE3E\" s:id=\"{8E7426A4-12ED-4C44-8625-E7191860E726}\" s:VariantName=\"3b1e7c2a6d444f0b9a512c7e8d9f1a01_6078ac3d71d34c4a9c021fa9bace9d99\" /></conditions><actions><action uid=\"{D8BE7B6C-4949-42C1-87C8-3F802E898DE4}\" s:id=\"{0F3C6BEC-E56B-4875-93D7-2846A75881D2}\" s:DataSource=\"aeab37bd-3db7-415c-b0bc-e4433f4c49f6\" /></actions></rule><rule uid=\"{00000000-0000-0000-0000-000000000000}\" s:name=\"Default\"><conditions><condition uid=\"6FAFDD5FEEA14D7294319CF4026568D2\" s:id=\"{4888ABBB-F17D-4485-B14B-842413F88732}\" /></conditions></rule></ruleset></rls></r><r uid=\"{3B1E7C2A-6D44-4F0B-9A51-2C7E8D9F1A02}\" p:after=\"r[@uid='{3B1E7C2A-6D44-4F0B-9A51-2C7E8D9F1A01}']\" s:ds=\"{31BCF626-0244-4EF5-AAB5-512BB8836875}\" s:id=\"{F5E6F453-570C-5C81-9EFB-EF9DD274EF59}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{3B1E7C2A-6D44-4F0B-9A51-2C7E8D9F1A03}\" p:after=\"*[1=2]\" s:id=\"{62DD1639-9F28-4040-8738-C886480B2127}\" s:par=\"FormId=b21ac023bcf549bf9eb1a9caf2a820b4-euw&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044554Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Book a test drive | Aston Martin Saudi Arabia"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "test-drive"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Book a test drive"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Step into our state-of-the-art showroom and experience Aston Martin's latest masterpieces. Visit us to explore, test drive."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044655Z"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "احجز تجربة قيادة | أستون مارتن"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "test-drive"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "احجز تجربة قيادة"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "قم بزيارة صالة العرض الحديثة لدينا واستمتع بأحدث إبداعات أستون مارتن. زرنا لاستكشاف وتجربة القيادة."

@@ -1,0 +1,45 @@
+---
+ID: "38dd50f5-5262-4108-a276-cc4376ffcc78"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Info 1"
+SharedFields:
+- ID: "47643e59-53ab-5a9b-aa1f-42b44ce33552"
+  Hint: Image
+  Value: "<image mediaid=\"{92C97D4D-EAEA-4C93-B313-F51B5FDBF0B2}\" alt=\"New Aston Martin Models\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124037Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>Step into our state-of-the-art showroom and experience Aston Martin’s latest masterpieces. From breathtaking design to exhilarating performance, each model is crafted to perfection. Visit us to explore, test drive.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"Discover the range of models\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/explore\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "New Aston Martin Models"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124038Z"
+    - ID: "2afdd783-6e82-5537-8525-183a7e2456c4"
+      Hint: Copy
+      Value: "<p>قم بزيارة صالة العرض الحديثة لدينا واستمتع بأحدث إبداعات أستون مارتن. بدءًا من التصميم المذهل وصولاً إلى الأداء المثير، يتم تصميم كل طراز بدقة وكمال. زرنا لاستكشاف وتجربة القيادة.</p>"
+    - ID: "4f5ad552-094b-58cd-927a-4e0ff8bc7ff3"
+      Hint: CtaLink
+      Value: "<link text=\"اكتشف مجموعة الطرازات\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/explore\" anchor=\"\" target=\"\" />"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "طرازات أستون مارتن الجديدة"

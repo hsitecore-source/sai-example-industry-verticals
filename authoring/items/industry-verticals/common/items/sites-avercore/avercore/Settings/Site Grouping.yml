@@ -1,0 +1,17 @@
+---
+ID: "d9b52db3-6b57-4cef-96bc-a982698afc7f"
+Parent: "f3c457cd-f7ec-41e6-adb6-ad7d1d34308e"
+Template: "8357f958-9aaa-46db-8898-36448a96356f"
+Path: "/sitecore/content/industry-verticals/avercore/Settings/Site Grouping"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{DA3025E0-D396-4709-A975-92DB1A722710}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130437Z"

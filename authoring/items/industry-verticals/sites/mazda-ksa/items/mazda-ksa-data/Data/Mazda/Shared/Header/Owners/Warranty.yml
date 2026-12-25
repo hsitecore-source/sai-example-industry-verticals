@@ -18,9 +18,22 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261216T090000Z"
-    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
-      Hint: Link
-      Value: "<link text=\"Warranty\" linktype=\"external\" url=\"https://mazda.com.sa/owners-warranty/\" anchor=\"\" target=\"\" />"
     - ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
       Hint: Subtitle
       Value: "Owners Warranty"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"Warranty\" linktype=\"external\" url=\"https://mazda.com.sa/owners-warranty/\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114307Z"
+    - ID: "70426c82-5fb9-526f-8c03-3aed49001f68"
+      Hint: Subtitle
+      Value: "الضمان الخاص بالمالك"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"الضمان\" linktype=\"external\" url=\"https://mazda.com.sa/ar/owners-warranty/\" anchor=\"\" target=\"\" />"

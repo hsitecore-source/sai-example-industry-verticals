@@ -20,13 +20,19 @@
       },
       {
         "name": "av-data",
-        "path": "/sitecore/content/industry-verticals/avercore/Data/Avercore",
-        "scope": "ItemAndDescendants",
+        "path": "/sitecore/content/industry-verticals/avercore/Data",
+        "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateOnly"
       },
       {
         "name": "av-home",
         "path": "/sitecore/content/industry-verticals/avercore/Home",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "av-presentation",
+        "path": "/sitecore/content/industry-verticals/avercore/Presentation",
         "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateOnly"
       }

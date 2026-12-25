@@ -1,0 +1,20 @@
+---
+ID: "0c4a0f45-da7a-48f3-b9b7-ed49889d12cd"
+Parent: "2ec4c2ac-df4c-4619-a538-ce8bdf1f5e85"
+Template: "c6dc7393-15bb-4cd7-b798-ab63e77ebac4"
+Path: "/sitecore/content/industry-verticals/avercore/Presentation/Styles/Image"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "2650"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{49BC6FF2-E504-404B-A85D-04F9C6CF7B3A}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130501Z"

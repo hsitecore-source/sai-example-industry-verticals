@@ -21,3 +21,13 @@ Languages:
     - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
       Hint: Link
       Value: "<link text=\"Mazda3 Hatchback\" linktype=\"external\" url=\"/mazda3-hatchback\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114303Z"
+    - ID: "98540d25-5a28-5e55-87f0-abba4dbbbe6d"
+      Hint: Link
+      Value: "<link text=\"مازدا 3 هاتشباك\" linktype=\"external\" url=\"/mazda3-hatchback\" anchor=\"\" target=\"\" />"

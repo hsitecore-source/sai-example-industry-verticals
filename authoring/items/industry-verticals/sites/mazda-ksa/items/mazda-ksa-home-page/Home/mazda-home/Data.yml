@@ -1,0 +1,13 @@
+---
+ID: "5af6c000-1559-4bb9-9f3e-b9eaa2511638"
+Parent: "2562231c-34be-4be7-b894-45c130ffc06e"
+Template: "1c82e550-ebcd-4e5d-8abd-d50d0809541e"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090338Z"

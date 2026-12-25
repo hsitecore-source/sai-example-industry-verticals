@@ -1,0 +1,42 @@
+---
+ID: "702b708d-30cc-4f97-bcfa-690febe15246"
+Parent: "9e7b2cd1-0aac-5640-97b4-816bb11ad7fe"
+Template: "6446324e-9306-5131-ac99-c8f89ed0beb4"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Hero_Test_Drive"
+SharedFields:
+- ID: "5ee31a23-20ab-54e3-bba3-ff2a92357fc3"
+  Hint: Image
+  Value: "<image mediaid=\"{7E30683D-9AA8-4AEC-9503-911A0F1E99C9}\" alt=\"DB12 Coupe\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044617Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "BOOK A TEST DRIVE"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"Book a test drive\" linktype=\"internal\" url=\"/test-drive\" id=\"{9697FAD2-8218-4DA6-A92B-FE713FC48001}\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "Visit us to explore, test drive."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261221T044652Z"
+    - ID: "25e5f96b-a602-5ddb-9992-7068d7d6d785"
+      Hint: PreTitle
+      Value: "احجز تجربة قيادة"
+    - ID: "eddec9fc-db8f-5b8a-a64a-059c2ee38443"
+      Hint: CtaLink
+      Value: "<link text=\"احجز تجربة قيادة\" linktype=\"internal\" url=\"/test-drive\" id=\"{9697FAD2-8218-4DA6-A92B-FE713FC48001}\" />"
+    - ID: "fe8baf3b-dc0e-5a74-b467-500c18dc2787"
+      Hint: Title
+      Value: "زرنا لاستكشاف وتجربة القيادة."

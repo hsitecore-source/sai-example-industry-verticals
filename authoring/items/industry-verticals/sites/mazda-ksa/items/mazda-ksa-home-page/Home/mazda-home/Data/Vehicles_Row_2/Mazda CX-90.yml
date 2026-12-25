@@ -1,0 +1,39 @@
+---
+ID: "601f46fb-3ef0-41d5-b223-1facfcaa0d54"
+Parent: "0887c4f2-2b79-4133-934a-f15dcd5c8425"
+Template: "7ddfce1e-f2bb-5b45-9175-09fac76b46c8"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-home/Data/Vehicles_Row_2/Mazda CX-90"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "dcf57e22-4955-5518-95ca-bea1a9499e53"
+  Hint: Image
+  Value: "<image mediaid=\"{2068F758-ED4F-4A82-A7E1-8BBECD7BD746}\" alt=\"Mazda CX-90\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090552Z"
+    - ID: "5611ba78-358e-5916-b6d7-61117a7b454c"
+      Hint: Title
+      Value: "Mazda CX-90"
+    - ID: "c7c7081c-ac60-5c61-92c7-bdb32b153966"
+      Hint: Link
+      Value: "<link text=\"Mazda CX-90\" linktype=\"external\" url=\"https://mazda.com.sa/vehicles/mazda-cx-90/\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114232Z"
+    - ID: "5611ba78-358e-5916-b6d7-61117a7b454c"
+      Hint: Title
+      Value: "مازدا CX-90"
+    - ID: "c7c7081c-ac60-5c61-92c7-bdb32b153966"
+      Hint: Link
+      Value: "<link text=\"مازدا CX-90\" linktype=\"external\" url=\"https://mazda.com.sa/ar/vehicles/mazda-cx-90/\" anchor=\"\" target=\"\" />"

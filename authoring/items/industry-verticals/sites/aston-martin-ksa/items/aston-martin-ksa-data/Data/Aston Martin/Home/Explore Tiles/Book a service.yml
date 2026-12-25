@@ -1,0 +1,45 @@
+---
+ID: "117464a1-e8a3-4ac9-ac3f-b776f39d315e"
+Parent: "ea4c2bf9-da77-4efd-9af9-0d31e3a74ea5"
+Template: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Explore Tiles/Book a service"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "dec15eee-1338-52cb-ac0d-7c294a4c4ee2"
+  Hint: Image
+  Value: "<image mediaid=\"{D33B520F-7B59-400F-A571-882939E9EC2B}\" alt=\"Book a service\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124028Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "Book your next service online"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "Book a service"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"Book your next service online\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/service\" anchor=\"\" target=\"\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124029Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "حجز خدمتك القادمة عبر الإنترنت"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "حجز خدمة"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"حجز خدمتك القادمة عبر الإنترنت\" linktype=\"external\" url=\"https://astonmartinsaudiarabia.com/ar/service\" anchor=\"\" target=\"\" />"

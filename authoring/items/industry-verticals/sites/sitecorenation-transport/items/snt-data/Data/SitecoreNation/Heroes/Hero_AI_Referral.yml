@@ -1,0 +1,42 @@
+---
+ID: "619fcc4d-e259-4bb2-877f-cd53d2c1860e"
+Parent: "a457d8bf-e142-4e4b-925a-2bb4f1659bb0"
+Template: "2c8f2fdc-d0b6-5b1d-bf56-8c4432ac9a32"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Heroes/Hero_AI_Referral"
+SharedFields:
+- ID: "e3a8d26d-ec50-54bc-ba3d-6038c4a4f71e"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{9A19DA27-05B3-568D-9D36-5D4BDB2644DB}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "Services"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092941Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "Find a transport service and review its requirements."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "Transport manager reviewing depot operations"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a570952-dcc6-5b55-b627-9bc7405c0c90"
+      Hint: Title
+      Value: "الخدمات"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261222T092942Z"
+    - ID: "84254ea1-40c3-5e12-85e9-0e80bf687f3f"
+      Hint: Summary
+      Value: "ابحث عن خدمة نقل واطّلع على متطلباتها."
+    - ID: "eb36fe1c-2b0b-5bf3-af68-f470cb95fd2c"
+      Hint: HeroAlt
+      Value: "مديرة نقل تتابع عمليات المستودع"

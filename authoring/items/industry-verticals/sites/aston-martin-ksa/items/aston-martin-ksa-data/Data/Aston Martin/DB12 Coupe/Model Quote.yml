@@ -1,0 +1,39 @@
+---
+ID: "ea3fbd9b-5858-4786-b047-406d0f99a6b2"
+Parent: "c12cb22d-d376-5216-96d8-c9ea47920705"
+Template: "06aac99f-a947-599c-8b57-8a8c605da205"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Model Quote"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+- ID: "ed30e26d-91bc-5921-84a1-0b5c808e3114"
+  Hint: LightText
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125103Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "Roberto Fedeli, Chief Technical Officer"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "Piece by piece made from poise and purity to seek exhilaration at the speed of missiles. DB12 is a statement car. One that asserts Aston Martin’s position as a leader in performance, dynamics, engineering, and technology."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125103Z"
+    - ID: "96910e44-76c5-59c3-a980-c434c6ae6a52"
+      Hint: PreTitle
+      Value: "روبرتو فيديلي، كبير المسؤولين الفنيين"
+    - ID: "f98a9697-f656-5e58-95a7-8746c702c10b"
+      Hint: Title
+      Value: "قطعة قطعة مصنوعة من الاتزان والنقاء للبحث عن البهجة في سرعة الصواريخ. DB12 هي سيارة مميزة. سيارة تؤكد مكانة أستون مارتن كشركة رائدة في الأداء والديناميكيات والهندسة والتكنولوجيا."

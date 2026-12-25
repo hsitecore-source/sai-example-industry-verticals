@@ -1,0 +1,23 @@
+---
+ID: "933005e8-403e-4030-96de-a5c14f19dcb2"
+Parent: "8be3c504-2d5f-4fdb-add3-73eff085f6de"
+Template: "61b3233f-1ef1-519f-a669-7cdff1b5e8ea"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60/Data/Button_Band"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T075456Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0a506002-9024-58e1-8752-d04f6b41524e"
+      Hint: Link
+      Value: "<link text=\"Features\" linktype=\"external\" url=\"https://mazda.com.sa/ar/vehicles/mazda-cx-60/features/\" anchor=\"\" target=\"\" />"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261217T075608Z"

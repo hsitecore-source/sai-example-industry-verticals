@@ -1,0 +1,51 @@
+---
+ID: "3f9c3ee2-3c93-4bb3-99c0-7f94668b5b58"
+Parent: "21a5644c-eb0e-4294-a208-144099935b09"
+Template: "d365c782-a9ee-55c6-87d3-930a5c75c0a8"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Vantage/Interior/Card 3"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "bb5a998b-6b52-5008-a3b4-2bea61780cc7"
+  Hint: Image
+  Value: "<image mediaid=\"{86539100-16EC-4B41-929E-D3D4A0CFC1B6}\" alt=\"AN EPICENTRE OF INTELLIGENCE\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124946Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "TOUCHSCREEN"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "AN EPICENTRE OF INTELLIGENCE"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "Screened with intelligence. Vantage comes pulsing with connectivity. A driver-centric dashboard in tune with every beat of the engine. Together with 10.25-inch, Pure Black touchscreen technology. Putting the digital in harmony with the analogue. And immediate command in the driver’s fingertips, ensuring the most used controls are intuitively available. Without the need to take your eyes off the corner."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "Screened with intelligence. Vantage comes pulsing with connectivity. A driver-centric dashboard in tune with every beat of the engine. Together with 10.25-inch, Pure Black touchscreen technology. Putting the digital in harmony with the analogue. And immediate command in the driver’s fingertips, ensuring the most used controls are intuitively available. Without the need to take your eyes off the corner."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124947Z"
+    - ID: "7b4f91fc-50af-5865-8f70-cc75b43df14b"
+      Hint: ModalTitle
+      Value: "شاشة تعمل باللمس"
+    - ID: "96c73155-6b74-55f0-892a-0e9fd3ec3e1f"
+      Hint: Title
+      Value: "مركز الذكاء"
+    - ID: "a1ec7006-c474-51d3-bf14-9f0c70abeae2"
+      Hint: Teaser
+      Value: "فحصت بالذكاء. الفضل يأتي ينبض مع الاتصال. لوحة قيادة تتمحور حول السائق وتتناغم مع كل نبضة للمحرك. مع تقنية شاشة اللمس Pure Black مقاس 10.25 بوصة. وضع الرقمي في وئام مع التناظرية. والأوامر الفورية في متناول السائق، مما يضمن توفر أدوات التحكم الأكثر استخدامًا بشكل حدسي. دون الحاجة إلى رفع عينيك عن الزاوية."
+    - ID: "d42f346c-2ff9-520b-9c0f-4471134deabc"
+      Hint: ModalCopy
+      Value: "فحصت بالذكاء. الفضل يأتي ينبض مع الاتصال. لوحة قيادة تتمحور حول السائق وتتناغم مع كل نبضة للمحرك. مع تقنية شاشة اللمس Pure Black مقاس 10.25 بوصة. وضع الرقمي في وئام مع التناظرية. والأوامر الفورية في متناول السائق، مما يضمن توفر أدوات التحكم الأكثر استخدامًا بشكل حدسي. دون الحاجة إلى رفع عينيك عن الزاوية."

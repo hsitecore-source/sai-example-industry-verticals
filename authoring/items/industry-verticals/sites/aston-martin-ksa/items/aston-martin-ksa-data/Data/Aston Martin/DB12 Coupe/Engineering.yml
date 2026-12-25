@@ -1,0 +1,30 @@
+---
+ID: "5f684aa8-d530-4933-b004-618b8f968d77"
+Parent: "c12cb22d-d376-5216-96d8-c9ea47920705"
+Template: "484f8cbe-3503-5fb3-9c3e-aa962ad20431"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/DB12 Coupe/Engineering"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125104Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "Engineering and performance"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T125104Z"
+    - ID: "7b46389c-45a4-5737-8973-9f9084068005"
+      Hint: Title
+      Value: "الهندسة والأداء"

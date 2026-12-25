@@ -29,6 +29,12 @@
         "path": "/sitecore/content/industry-verticals/mazda-ksa/Presentation",
         "scope": "DescendantsOnly",
         "allowedPushOperations": "CreateAndUpdate"
+      },
+      {
+        "name": "mazda-ksa-media",
+        "path": "/sitecore/media library/Project/industry-verticals/mazda-ksa/Mazda",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
       }
     ]
   }

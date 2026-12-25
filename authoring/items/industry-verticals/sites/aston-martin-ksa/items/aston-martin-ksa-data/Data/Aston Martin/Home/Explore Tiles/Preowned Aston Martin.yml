@@ -1,0 +1,45 @@
+---
+ID: "b544fb97-2f6c-4b85-9b7c-6ab67db4d74a"
+Parent: "ea4c2bf9-da77-4efd-9af9-0d31e3a74ea5"
+Template: "06656bb5-cf6c-55b1-9fd2-91865dd56141"
+Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Data/Aston Martin/Home/Explore Tiles/Preowned Aston Martin"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "dec15eee-1338-52cb-ac0d-7c294a4c4ee2"
+  Hint: Image
+  Value: "<image mediaid=\"{143E5E74-4320-4FD0-BE16-279296417903}\" alt=\"Pre-owned Aston Martin\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124027Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "Browse pre-owned Aston Martin cars"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "Pre-owned Aston Martin"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"Browse pre-owned Aston Martin cars\" linktype=\"external\" url=\"https://preowned.astonmartin.com/en_us/searchresults?subregions=Saudi%20Arabia\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261218T124027Z"
+    - ID: "27dcbc46-a759-5cbf-aa39-99732d1f337e"
+      Hint: Copy
+      Value: "تصفح سيارات أستون مارتن المستعملة"
+    - ID: "912b0327-c647-5d63-a59b-b7a4ecd92097"
+      Hint: Title
+      Value: "أستون مارتن مستعملة"
+    - ID: "c3b934b4-ac92-5f78-8bc9-54e91bb0800b"
+      Hint: Link
+      Value: "<link text=\"تصفح سيارات أستون مارتن المستعملة\" linktype=\"external\" url=\"https://preowned.astonmartin.com/en_us/searchresults?subregions=Saudi%20Arabia\" anchor=\"\" target=\"_blank\" />"

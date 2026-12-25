@@ -1,0 +1,44 @@
+---
+ID: "9ffe4645-1978-4d2f-b1b5-e938bc1e61cb"
+Parent: "8be3c504-2d5f-4fdb-add3-73eff085f6de"
+Template: "c8eecdb8-f876-5d0f-8538-6c3a0d49f311"
+Path: "/sitecore/content/industry-verticals/mazda-ksa/Home/mazda-cx-60/Data/Facts_and_Figures"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0391de98-f27e-5fbe-9f64-d05394a51ed5"
+      Hint: SecondaryLink
+      Value: "<link text=\"Mazda Connect Manual\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/mzdconnect/gen_mzdconnect_en_t1/index.html\" anchor=\"\" target=\"_blank\" />"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T090459Z"
+    - ID: "50770f12-67f1-5997-a0f2-0fa59e667f8d"
+      Hint: TertiaryLink
+      Value: "<link text=\"Navigation Manual\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/navi/gen_navi_en_v1.pdf\" anchor=\"\" target=\"_blank\" />"
+    - ID: "b4a3762a-85d2-5a06-b849-601269a47cc4"
+      Hint: PrimaryLink
+      Value: "<link text=\"Owners Manual\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/en/cx-60/cx-60_8lq6ee23b.pdf\" anchor=\"\" target=\"_blank\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0391de98-f27e-5fbe-9f64-d05394a51ed5"
+      Hint: SecondaryLink
+      Value: "<link text=\"دليل مازدا كونكت\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/ar/mzdconnect/gen_mzdconnect_ar_t1/index.html\" anchor=\"\" target=\"_blank\" />"
+    - ID: "20b07f0b-2631-55c8-b634-8b57d9e61d2e"
+      Hint: Title
+      Value: "الحصول على جميع الحقائق والأرقام في مكان واحد"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114248Z"
+    - ID: "346286ce-73a5-5bd7-ae45-46eb2c41a7cd"
+      Hint: Copy
+      Value: " "
+    - ID: "50770f12-67f1-5997-a0f2-0fa59e667f8d"
+      Hint: TertiaryLink
+      Value: "<link text=\"دليل الملاحة\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/ar/navi/gen_navi_ar_v1.pdf\" anchor=\"\" target=\"_blank\" />"
+    - ID: "b4a3762a-85d2-5a06-b849-601269a47cc4"
+      Hint: PrimaryLink
+      Value: "<link text=\"دليل المالك\" linktype=\"external\" url=\"https://owners-manual.mazda.com/gen/ar/cx-60/cx-60_8lq9aa23b.pdf\" anchor=\"\" target=\"_blank\" />"

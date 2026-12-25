@@ -3,83 +3,46 @@ ID: "e5d11dac-de26-5219-bfaa-6636eb9885c0"
 Parent: "bfc78d9b-6fbc-5f1e-ad63-6f665c66ef37"
 Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
 Path: "/sitecore/content/industry-verticals/mazda-ksa/Home"
-BranchID: "45cf9f42-b3ac-4412-aab9-f8441c7e448e"
 SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{3CCDCC37-02DB-5222-B3B6-E1245B83AFC5}"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 0
+  Value: "0"
 - ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
   Hint: __Renderings
-  Value: |
-    <r xmlns:p="p" xmlns:s="s" p:p="1">
-      <d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
-        <r
-          uid="{C688EE80-7436-5ED1-8625-4392352E0670}"
-          p:before="*"
-          s:ds="{D9F7BBCB-2FE6-5089-8569-7C0364C99523}"
-          s:id="{FD5DF6EA-F337-5074-99DA-EF95A0C38A23}"
-          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
-          s:ph="headless-main" />
-        <r
-          uid="{1F6ADE38-A18E-58C1-AA83-3EC7CD449FD3}"
-          p:after="r[@uid='{C688EE80-7436-5ED1-8625-4392352E0670}']"
-          s:ds="{8FF476BB-5342-5A06-A39A-D0E65CA24C6C}"
-          s:id="{3D815BBE-7C00-5E8A-8F79-9842AD93F7EC}"
-          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
-          s:ph="headless-main" />
-        <r
-          uid="{C6FFA7B0-3DD9-5EC4-A9A6-1B70F2E480ED}"
-          p:after="r[@uid='{1F6ADE38-A18E-58C1-AA83-3EC7CD449FD3}']"
-          s:ds="{74AA070F-67F5-536D-B1D7-1F44F756B838}"
-          s:id="{71172BF7-2B7F-5C87-B491-9653DCCC8941}"
-          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3"
-          s:ph="headless-main" />
-        <r
-          uid="{78B5DD2A-1D3E-5EFE-BCCA-F6CDF77987FE}"
-          p:after="r[@uid='{C6FFA7B0-3DD9-5EC4-A9A6-1B70F2E480ED}']"
-          s:ds="{4E3E04C1-7173-50E9-A059-600D1F719687}"
-          s:id="{1AB607C8-95F8-517B-8D48-4CFB18060B52}"
-          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4"
-          s:ph="headless-main" />
-        <r
-          uid="{C3308744-23C1-5056-BA6A-D73BC411C40A}"
-          p:after="r[@uid='{78B5DD2A-1D3E-5EFE-BCCA-F6CDF77987FE}']"
-          s:ds="{1B5D465E-EB2F-5C04-BFC0-CA29DB15181B}"
-          s:id="{3EBF48B7-DAB4-542B-A6E6-A5962A052C29}"
-          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5"
-          s:ph="headless-main" />
-      </d>
-    </r>
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{6DC6502E-E9A7-48A3-930C-AB7B6B8912E2}\" ds=\"{39DD232C-37C6-472A-A121-A91FE6F7452D}\" id=\"{DC83712F-8613-5594-BB98-78ABF3E62452}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{E5E4A245-38BF-4257-BF05-11DBCF1B0C81}\" ds=\"{2FA0D293-EF00-4502-9CAA-4D133AD349CB}\" id=\"{55927C50-4DC9-5E17-A622-BEDD1A408C67}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /><r uid=\"{9398351D-15CA-41D5-BF03-1D622D8F330E}\" ds=\"{1F8B5023-2C83-406C-9797-37FF7440BC7C}\" id=\"{55927C50-4DC9-5E17-A622-BEDD1A408C67}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" ph=\"headless-main\" /><r uid=\"{4D949432-0586-4905-BA3D-18D88E2BAD88}\" ds=\"{97EAF800-0843-4BFE-A722-34B0D2120645}\" id=\"{C81C4039-5B03-503A-B978-5731AE891890}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" ph=\"headless-main\" /><r uid=\"{A66CA094-DADD-452F-88AB-1F289D124298}\" ds=\"{4A2CAD41-B1C8-4480-94D3-AF05D90E5303}\" id=\"{C81C4039-5B03-503A-B978-5731AE891890}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" ph=\"headless-main\" /><r uid=\"{CD47CA13-2D22-4624-9C6B-C9BEE11682BF}\" ds=\"{05FD1FFB-456D-4995-A2D7-0B04E05B850A}\" id=\"{A9CBDF1C-7EE5-50E5-8693-001C5F156704}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=6\" ph=\"headless-main\" /><r uid=\"{7436B3B0-B38E-4DFF-8C93-BD7C417591B0}\" ds=\"{4F57CA57-EEB8-4ADC-8233-F35127CB0DB2}\" id=\"{064DBA78-1DF3-504C-A6BC-67250289B84C}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=7\" ph=\"headless-main\" /></d></r>"
 Languages:
 - Language: "en"
   Versions:
   - Version: 1
     Fields:
-    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
-      Hint: Title
-      Value: "Home"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T103555Z"
     - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
       Hint: metadataTitle
-      Value: "Bupa Arabia | Health Insurance for Individuals, Families and Businesses in Saudi Arabia"
+      Value: "Mazda Saudi Arabia Official Site | Mazda.com.sa"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Mazda Saudi Arabia Official Site"
     - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
       Hint: metadataDescription
-      Value: "Buy your health insurance within minutes in Saudi Arabia. Bupa Arabia offers plans for corporates, SMEs, families and domestic helpers, with 24/7 telehealth, medication delivery and a wide hospital network."
-    - ID: "13fe722e-a8c7-4432-a983-23fb28ffab05"
-      Hint: metadataKeywords
-      Value: "Bupa Arabia, health insurance Saudi Arabia, medical insurance, Bupa Family, Bupa Corporate, Bupa Munshaat, Bupa Helpers, telemedicine"
+      Value: "Explore the Official Mazda Saudi Arabia site and know more about the features, photos, and specs of all our vehicles."
 - Language: "ar-SA"
   Versions:
   - Version: 1
     Fields:
-    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
-      Hint: Title
-      Value: "الرئيسية"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261216T114249Z"
     - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
       Hint: metadataTitle
-      Value: "تأمين طبي للأفراد والشركات والعمالة المنزلية في السعودية | بوبا"
+      Value: "موقع مازدا السعودية الرسمي | Mazda.com.sa"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "موقع مازدا السعودية الرسمي"
     - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
       Hint: metadataDescription
-      Value: "احصل على تأمين صحي خلال دقائق في السعودية. تقدم بوبا العربية خطط تأمين للشركات والمنشآت الصغيرة والمتوسطة والعائلات والعمالة المنزلية، مع التطبيب عن بعد على مدار الساعة وتوصيل الأدوية وشبكة واسعة من المستشفيات."
-    - ID: "13fe722e-a8c7-4432-a983-23fb28ffab05"
-      Hint: metadataKeywords
-      Value: "بوبا العربية، تأمين صحي، تأمين طبي، بوبا أسرتي، بوبا شركات، بوبا منشآت، بوبا ساعد، التطبيب عن بعد"
+      Value: "اكتشف موقع مازدا السعودية الرسمي واعرف المزيد عن ميزات وصور ومواصفات جميع سياراتنا ، سيارات الدفع الرباعي."
