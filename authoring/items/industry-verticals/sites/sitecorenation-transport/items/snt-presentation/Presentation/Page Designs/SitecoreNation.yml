@@ -6,9 +6,7 @@ Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentatio
 SharedFields:
 - ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
   Hint: PartialDesigns
-  Value: |
-    {DD932C5A-3EA4-4FFC-9952-113EC05A133C}
-    {0AE2413C-D79B-43C0-84B1-FC465E78934D}
+  Value: "{DD932C5A-3EA4-4FFC-9952-113EC05A133C}|{0AE2413C-D79B-43C0-84B1-FC465E78934D}"
 Languages:
 - Language: "en"
   Versions:

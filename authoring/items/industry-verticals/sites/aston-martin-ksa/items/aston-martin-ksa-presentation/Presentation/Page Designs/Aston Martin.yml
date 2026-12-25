@@ -6,9 +6,7 @@ Path: "/sitecore/content/industry-verticals/aston-martin-ksa/Presentation/Page D
 SharedFields:
 - ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
   Hint: PartialDesigns
-  Value: |
-    {28BBE973-F550-4D7C-B8F0-8C2D8583E9BE}
-    {49287FB5-646A-4CD2-B63D-A0A2C58A5FE3}
+  Value: "{28BBE973-F550-4D7C-B8F0-8C2D8583E9BE}|{49287FB5-646A-4CD2-B63D-A0A2C58A5FE3}"
 Languages:
 - Language: "en"
   Versions:

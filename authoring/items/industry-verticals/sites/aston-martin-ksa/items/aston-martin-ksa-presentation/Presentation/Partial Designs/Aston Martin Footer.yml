@@ -9,7 +9,18 @@ SharedFields:
   Value: "aston-martin-footer"
 - ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
   Hint: __Renderings
-  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\">\n  <d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\">\n    <r\n      uid=\"{B0D785C3-A992-5583-9ED1-639DC0478795}\"\n      p:before=\"*\"\n      s:ds=\"{054BDDD5-5D9E-56FF-B02A-E5E4EC19C78D}\"\n      s:id=\"{2B880777-8D65-59F0-BDCC-DD8AA6E01F18}\"\n      s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\"\n      s:ph=\"headless-footer\" />\n  </d>\n</r>\n"
+  Value: |
+    <r xmlns:p="p" xmlns:s="s" p:p="1">
+      <d id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{B0D785C3-A992-5583-9ED1-639DC0478795}"
+          p:before="*"
+          s:ds="{054BDDD5-5D9E-56FF-B02A-E5E4EC19C78D}"
+          s:id="{2B880777-8D65-59F0-BDCC-DD8AA6E01F18}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+          s:ph="headless-footer" />
+      </d>
+    </r>
 Languages:
 - Language: "en"
   Versions:
