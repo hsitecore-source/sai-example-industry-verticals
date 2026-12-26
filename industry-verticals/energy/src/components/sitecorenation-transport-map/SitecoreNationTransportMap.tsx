@@ -10,13 +10,11 @@ import {
   SnEmptyHint,
   SnField,
   SnImage,
-  SnTarget,
   SnValue,
   usePageSector,
   useT,
 } from '../non-sitecore/sitecorenationShared';
 
-type Sector = SnTarget<{ key: SnValue; title: SnValue }>;
 type MapItem = {
   id: string;
   key: SnValue;
@@ -29,15 +27,15 @@ type MapItem = {
   image: SnField<ImageField>;
   imageAlt: SnValue;
   link: SnField<LinkField>;
+  /** Line drawn on the map together with this place (SVG path) */
   path: SnValue;
-  sector: Sector;
+  /** Sector key: a plain value, because a lookup per place makes the query too heavy for the CM */
+  sector: SnValue;
 };
 
 export type SitecoreNationTransportMapProps = ComponentProps & {
-  /** Datasource: the Map folder, with a folder of places and a folder of routes */
-  fields: SnDatasource<{
-    children?: { results?: { name: string; children?: { results?: MapItem[] } }[] };
-  }>;
+  /** Datasource: the folder of Map Place items (10 at most) */
+  fields: SnDatasource<{ children?: { results?: MapItem[] } }>;
 };
 
 /** Width and height of the drawing. Place positions are percentages of it, route paths use its units. */
@@ -46,7 +44,8 @@ const HEIGHT = 700;
 const COAST =
   'M770 0C800 40 842 74 826 122S752 178 764 226 838 262 852 288 884 276 912 288 924 372 892 386 830 384 812 420 752 470 736 506 690 524 704 556 772 566 778 606 744 660 750 700';
 
-const sectorOf = (item: MapItem): string => item.sector?.targetItem?.key?.value || '';
+const SECTORS = ['roads', 'land', 'maritime'];
+const sectorOf = (item: MapItem): string => item.sector?.value || '';
 
 /** Simple marks drawn on a 24 x 24 grid */
 const ICONS: Record<string, string> = {
@@ -131,14 +130,14 @@ const TransportMap = (
   const pageSector = usePageSector();
   const [filter, setFilter] = useState('');
   const [chosen, setChosen] = useState('');
-  const groups = props.fields?.data?.datasource?.children?.results;
+  const items = props.fields?.data?.datasource?.children?.results;
   const { places, routes } = useMemo(() => {
-    const all = (groups || []).flatMap((group) => group.children?.results || []);
+    const all = items || [];
     return {
       places: all.filter((item) => item.x?.value && item.y?.value),
       routes: all.filter((item) => item.path?.value),
     };
-  }, [groups]);
+  }, [items]);
 
   // /map#port-lulwa opens that place. The page is static, so the address is read after hydration
   useEffect(() => {
@@ -153,14 +152,7 @@ const TransportMap = (
   const active = pageSector || filter;
   const shown = places.filter((place) => !active || sectorOf(place) === active);
   const selected = shown.find((place) => place.key?.value === chosen) || shown[0];
-  const sectors = Array.from(
-    new Map(
-      [...routes, ...places].map((item) => [
-        sectorOf(item),
-        item.sector?.targetItem?.title?.value || '',
-      ])
-    )
-  ).filter(([key]) => key);
+  const sectors = SECTORS.filter((key) => places.some((place) => sectorOf(place) === key));
   const progress = Number(selected?.progress?.value);
   const target = linkTarget(selected?.link);
 
@@ -184,7 +176,7 @@ const TransportMap = (
         </div>
         {!pageSector && (
           <div className="sn-chips" role="group" aria-label={t('search.sector')}>
-            {[['', t('search.allSectors')], ...sectors].map(([key, title]) => (
+            {['', ...sectors].map((key) => (
               <button
                 key={key || 'all'}
                 type="button"
@@ -193,7 +185,7 @@ const TransportMap = (
                 aria-pressed={filter === key}
                 onClick={() => setFilter(key)}
               >
-                {title}
+                {t(key ? `sector.${key}` : 'search.allSectors')}
               </button>
             ))}
           </div>
@@ -240,8 +232,7 @@ const TransportMap = (
               />
               <div className="sn-place__text">
                 <p className="sn-tag">
-                  {t(`map.kind.${selected.kind?.value}`)} ·{' '}
-                  {selected.sector?.targetItem?.title?.value}
+                  {t(`map.kind.${selected.kind?.value}`)} · {t(`sector.${sectorOf(selected)}`)}
                 </p>
                 <h3>{plain(selected.title)}</h3>
                 <p>{plain(selected.summary)}</p>

@@ -10,6 +10,9 @@ SharedFields:
 - ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
   Hint: Kind
   Value: "city"
+- ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
+  Hint: Sector
+  Value: "land"
 - ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
   Hint: SectorRef
   Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"

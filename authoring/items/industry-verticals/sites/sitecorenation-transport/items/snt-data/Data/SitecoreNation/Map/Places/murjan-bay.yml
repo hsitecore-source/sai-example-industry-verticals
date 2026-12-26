@@ -10,6 +10,9 @@ SharedFields:
 - ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
   Hint: Kind
   Value: "marina"
+- ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
+  Hint: Sector
+  Value: "maritime"
 - ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
   Hint: SectorRef
   Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"

@@ -16,7 +16,7 @@ SharedFields:
     query SNTransportMap($datasource: String!, $language: String!) {
       datasource: item(path: $datasource, language: $language) {
         id
-        children { results { name children { results { id key: field(name: "Key") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } kind: field(name: "Kind") { value } x: field(name: "X") { value } y: field(name: "Y") { value } progress: field(name: "Progress") { value } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } link: field(name: "Link") { jsonValue } path: field(name: "Path") { value } sector: field(name: "SectorRef") { ... on LookupField { targetItem { key: field(name: "Key") { value } title: field(name: "Title") { value } } } } } } } }
+        children { results { id key: field(name: "Key") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } kind: field(name: "Kind") { value } sector: field(name: "Sector") { value } x: field(name: "X") { value } y: field(name: "Y") { value } progress: field(name: "Progress") { value } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } link: field(name: "Link") { jsonValue } path: field(name: "RoutePath") { value } } }
       }
     }
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"

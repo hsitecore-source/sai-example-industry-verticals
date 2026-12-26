@@ -10,6 +10,9 @@ SharedFields:
 - ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
   Hint: Kind
   Value: "station"
+- ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
+  Hint: Sector
+  Value: "land"
 - ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
   Hint: SectorRef
   Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
@@ -28,6 +31,9 @@ SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: "200"
+- ID: "0c60d0eb-fb7b-5eff-af4a-ddf063102872"
+  Hint: RoutePath
+  Value: "M250 165C330 210 430 200 470 260S520 300 520 330S560 480 703 530"
 Languages:
 - Language: "en"
   Versions:
