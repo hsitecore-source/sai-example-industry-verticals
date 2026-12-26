@@ -27,7 +27,6 @@ import {
   VisitorVisit,
 } from 'lib/visitor-events';
 import {
-  DEMO_APPLICATION_KEY,
   linkTarget,
   plain,
   SnDatasource,
@@ -69,8 +68,13 @@ const takeSnapshot = (): Snapshot => ({
   visit: getVisit(),
   events: getEvents(),
   device: deviceOf(),
-  // The cookie banner sits at the bottom of the window, so the button moves above it
-  lift: document.querySelector<HTMLElement>('.sn-consent, .av-consent')?.offsetHeight || 0,
+  // Bars fixed to the bottom of the window (cookie banner, compare tray): the button moves above them
+  lift: Math.max(
+    0,
+    ...[...document.querySelectorAll<HTMLElement>('.sn-consent, .av-consent, .av-tray')].map(
+      (bar) => bar.offsetHeight
+    )
+  ),
 });
 
 const Icon = ({ path }: { path: string }): JSX.Element => (
@@ -240,7 +244,9 @@ const Panel = ({ content }: { content?: PanelContent | null }): JSX.Element | nu
   const startAgain = () => {
     forgetVisitor();
     try {
-      sessionStorage.removeItem(DEMO_APPLICATION_KEY);
+      // Also what the site itself remembers for this visit, such as an application or compared cars
+      sessionStorage.clear();
+      sessionStorage.setItem(OPEN_KEY, '1');
     } catch {
       // Nothing was stored
     }
@@ -248,7 +254,10 @@ const Panel = ({ content }: { content?: PanelContent | null }): JSX.Element | nu
   };
 
   return (
-    <div className="visitor-panel" style={{ '--vp-lift': `${data.lift}px` } as CSSProperties}>
+    <div
+      className={`visitor-panel is-${page.siteName}`}
+      style={{ '--vp-lift': `${data.lift}px` } as CSSProperties}
+    >
       {open && (
         <section
           className="visitor-panel__box"

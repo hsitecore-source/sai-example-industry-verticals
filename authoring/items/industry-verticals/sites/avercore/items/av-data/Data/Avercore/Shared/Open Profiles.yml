@@ -1,0 +1,30 @@
+---
+ID: "297a3d09-870d-5e80-b706-15cacb7ee21c"
+Parent: "85588414-c49e-54d4-ad9d-f264044e150e"
+Template: "b290f873-977a-5aac-bc7d-3f2fe5d26295"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Open Profiles"
+SharedFields:
+- ID: "cfe19a1b-9274-5ca0-98e4-9dbd06699242"
+  Hint: Target
+  Value: "<link text=\"\" linktype=\"external\" url=\"https://app.sitecorecloud.io/optimization/profiles/list?organization=org_o6gXoDIvD08DP9tZ&amp;tenantName=sitecoresaa4a44-hossproject4832-devhoss225c\" anchor=\"\" target=\"_blank\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "Open Profiles"
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "3b3bca06-88ac-5d47-9134-11472f200988"
+      Hint: Label
+      Value: "فتح ملفات الزوار"

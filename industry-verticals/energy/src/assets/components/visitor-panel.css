@@ -5,13 +5,15 @@
   --vp-line: #d9e4e7;
   --vp-soft: #f4f8f8;
   --vp-muted: #496273;
+  --vp-focus: #00a6a0;
+  --vp-font: 'SN Sans', 'SN Arabic', Arial, sans-serif;
 
   align-items: flex-end;
   bottom: calc(20px + var(--vp-lift, 0px));
   color: var(--vp-head);
   display: flex;
   flex-direction: column;
-  font-family: 'SN Sans', 'SN Arabic', Arial, sans-serif;
+  font-family: var(--vp-font);
   font-size: 14px;
   gap: 12px;
   inset-inline-end: 20px;
@@ -20,6 +22,16 @@
   pointer-events: none;
   position: fixed;
   z-index: 70;
+}
+
+.visitor-panel.is-avercore {
+  --vp-head: #19232d;
+  --vp-action: #007f83;
+  --vp-line: #cbd8dc;
+  --vp-soft: #f1f5f6;
+  --vp-muted: #506471;
+  --vp-focus: #35b8ba;
+  --vp-font: 'Readex Pro', Arial, sans-serif;
 }
 
 .visitor-panel > * {
@@ -31,7 +43,7 @@
 }
 
 .visitor-panel :focus-visible {
-  outline: 3px solid #00a6a0;
+  outline: 3px solid var(--vp-focus);
   outline-offset: 2px;
 }
 

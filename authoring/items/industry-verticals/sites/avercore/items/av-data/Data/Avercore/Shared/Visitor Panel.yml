@@ -1,0 +1,39 @@
+---
+ID: "1038edf4-6ed7-543e-89be-2f1bf1fc96a2"
+Parent: "85588414-c49e-54d4-ad9d-f264044e150e"
+Template: "dd839674-6d23-53b2-99f6-48f4b43ddaa3"
+Path: "/sitecore/content/industry-verticals/avercore/Data/Avercore/Shared/Visitor Panel"
+SharedFields:
+- ID: "0105a304-541f-583c-ad8c-5f21cdd38d70"
+  Hint: Links
+  Value: "{297A3D09-870D-5E80-B706-15CACB7EE21C}"
+- ID: "d74ce5cb-376a-5bff-9de3-87c172cefedc"
+  Hint: Key
+  Value: "visitor"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "What SitecoreAI captures"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "Live data sent by this browser during this visit."
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4510c354-7814-560b-b419-01f1d879142d"
+      Hint: Title
+      Value: "ما يلتقطه SitecoreAI"
+    - ID: "cb72884d-1dc8-5018-9dc6-6a79ab02e302"
+      Hint: Intro
+      Value: "بيانات مباشرة يرسلها هذا المتصفح خلال هذه الزيارة."

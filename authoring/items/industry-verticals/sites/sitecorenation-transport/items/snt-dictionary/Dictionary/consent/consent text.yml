@@ -12,7 +12,7 @@ Languages:
   Fields:
   - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
     Hint: Phrase
-    Value: "This demo uses cookies to measure visits and personalise content. No personal data is collected."
+    Value: "This demo uses cookies to measure visits and personalise content. Please use made-up details only."
   Versions:
   - Version: 1
     Fields:
@@ -23,7 +23,7 @@ Languages:
   Fields:
   - ID: "2ba3454a-9a9c-4cdf-a9f8-107fd484eb6e"
     Hint: Phrase
-    Value: "يستخدم هذا العرض التجريبي ملفات تعريف الارتباط لقياس الزيارات وتخصيص المحتوى. لا نجمع أي بيانات شخصية."
+    Value: "يستخدم هذا العرض التجريبي ملفات تعريف الارتباط لقياس الزيارات وتخصيص المحتوى. يُرجى استخدام بيانات وهمية فقط."
   Versions:
   - Version: 1
     Fields:
