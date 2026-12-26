@@ -15,7 +15,7 @@ SharedFields:
   Value: "/services/leisure-boat-licence"
 - ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
   Hint: HeroImage
-  Value: "<image mediaid=\"{B662E7D9-C13A-5050-8921-2EE3808D68A9}\" alt=\"\" />"
+  Value: "<image mediaid=\"{BB2081C2-4EA2-52EC-B962-CEE5C17F2C2E}\" alt=\"\" />"
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: "1200"
@@ -47,7 +47,7 @@ Languages:
       Value: "Keep your boat licence valid for the season."
     - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
       Hint: HeroAlt
-      Value: "Highway leading to a coastal city and port"
+      Value: "Family beside a white leisure boat in a calm marina"
 - Language: "ar-SA"
   Versions:
   - Version: 1
@@ -72,4 +72,4 @@ Languages:
       Value: "حافظ على سريان رخصة قاربك خلال الموسم."
     - ID: "a906e22f-5b14-5afd-a840-0517dbbe5118"
       Hint: HeroAlt
-      Value: "طريق سريع يؤدي إلى مدينة ساحلية وميناء"
+      Value: "عائلة بجانب قارب نزهة أبيض في مرسى هادئ"

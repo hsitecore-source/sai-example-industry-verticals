@@ -21,7 +21,7 @@ SharedFields:
   Value: "29.3"
 - ID: "e5df8913-791f-5a5a-9167-997137765101"
   Hint: Image
-  Value: "<image mediaid=\"{B662E7D9-C13A-5050-8921-2EE3808D68A9}\" alt=\"\" />"
+  Value: "<image mediaid=\"{BB2081C2-4EA2-52EC-B962-CEE5C17F2C2E}\" alt=\"\" />"
 - ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
   Hint: Link
   Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{34C72C8A-BB2C-530C-9B52-EFDBFA995B58}\" />"
@@ -44,7 +44,7 @@ Languages:
       Value: "Marina with berths for leisure boats and passenger ferries."
     - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
       Hint: ImageAlt
-      Value: "Highway leading to a coastal city and port"
+      Value: "Family beside a white leisure boat in a calm marina"
 - Language: "ar-SA"
   Versions:
   - Version: 1
@@ -60,4 +60,4 @@ Languages:
       Value: "مرسى يضم أرصفة لقوارب النزهة وعبّارات الركاب."
     - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
       Hint: ImageAlt
-      Value: "طريق سريع يؤدي إلى مدينة ساحلية وميناء"
+      Value: "عائلة بجانب قارب نزهة أبيض في مرسى هادئ"

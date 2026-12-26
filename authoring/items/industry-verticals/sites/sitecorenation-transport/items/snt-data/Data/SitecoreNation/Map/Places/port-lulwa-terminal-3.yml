@@ -21,7 +21,7 @@ SharedFields:
   Value: "42.4"
 - ID: "e5df8913-791f-5a5a-9167-997137765101"
   Hint: Image
-  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+  Value: "<image mediaid=\"{08FCF122-B05C-58B4-BA0A-2BAEC1CC92F2}\" alt=\"\" />"
 - ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
   Hint: Link
   Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{EC9CA34C-423B-54DB-B4CF-58F0678DB492}\" />"
@@ -47,7 +47,7 @@ Languages:
       Value: "More berths for container ships and a direct rail link."
     - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
       Hint: ImageAlt
-      Value: "Container ship and cranes at a seaport"
+      Value: "New quay wall and cranes at a port expansion site"
 - Language: "ar-SA"
   Versions:
   - Version: 1
@@ -63,4 +63,4 @@ Languages:
       Value: "أرصفة إضافية لسفن الحاويات وربط مباشر بالسكك الحديدية."
     - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
       Hint: ImageAlt
-      Value: "سفينة حاويات ورافعات في ميناء بحري"
+      Value: "جدار رصيف جديد ورافعات في موقع توسعة ميناء"

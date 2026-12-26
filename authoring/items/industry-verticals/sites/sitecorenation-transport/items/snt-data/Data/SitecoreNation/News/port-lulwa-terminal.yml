@@ -12,7 +12,7 @@ SharedFields:
   Value: "20261217T000000Z"
 - ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
   Hint: Image
-  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+  Value: "<image mediaid=\"{08FCF122-B05C-58B4-BA0A-2BAEC1CC92F2}\" alt=\"\" />"
 - ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
   Hint: SectorRef
   Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"
@@ -38,7 +38,7 @@ Languages:
       Value: "<p>Construction of Terminal 3 has started at Port Lulwa. The first stage covers the new quay wall and the ground works behind it.</p><p>When it opens, the terminal will give container ships more berths and a direct link to the Coastal Rail Line.</p><p>The existing terminals stay open during the works.</p>"
     - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
       Hint: ImageAlt
-      Value: "Container ship and cranes at a seaport"
+      Value: "New quay wall and cranes at a port expansion site"
 - Language: "ar-SA"
   Versions:
   - Version: 1
@@ -57,4 +57,4 @@ Languages:
       Value: "<p>بدأت أعمال إنشاء المحطة الثالثة في ميناء لولوة. وتشمل المرحلة الأولى جدار الرصيف الجديد وأعمال الأرض خلفه.</p><p>ستوفر المحطة عند افتتاحها أرصفة إضافية لسفن الحاويات وربطاً مباشراً بخط السكك الحديدية الساحلي.</p><p>تبقى المحطات الحالية مفتوحة خلال الأعمال.</p>"
     - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
       Hint: ImageAlt
-      Value: "سفينة حاويات ورافعات في ميناء بحري"
+      Value: "جدار رصيف جديد ورافعات في موقع توسعة ميناء"
