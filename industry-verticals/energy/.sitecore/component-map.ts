@@ -6,6 +6,7 @@ import { BYOCWrapper, FEaaSWrapper } from '@sitecore-content-sdk/nextjs';
 import { Form } from '@sitecore-content-sdk/nextjs';
 
 // end of built-in import section
+import * as VisitorDataPanel from 'src/components/visitor-data-panel/VisitorDataPanel';
 import * as Title from 'src/components/title/Title';
 import * as ThemeEditor from 'src/components/theme-editor/ThemeEditor';
 import * as SocialFollow from 'src/components/social-follow/SocialFollow';
@@ -129,6 +130,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['BYOCWrapper', BYOCWrapper],
   ['FEaaSWrapper', FEaaSWrapper],
   ['Form', Form],
+  ['VisitorDataPanel', { ...VisitorDataPanel }],
   ['Title', { ...Title }],
   ['ThemeEditor', { ...ThemeEditor }],
   ['SocialFollow', { ...SocialFollow }],
