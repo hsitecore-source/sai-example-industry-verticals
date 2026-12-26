@@ -13,9 +13,6 @@ SharedFields:
 - ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
   Hint: Sector
   Value: "land"
-- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
-  Hint: SectorRef
-  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
 - ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
   Hint: X
   Value: "60.2"

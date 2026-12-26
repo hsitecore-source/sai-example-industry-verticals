@@ -13,9 +13,6 @@ SharedFields:
 - ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
   Hint: Sector
   Value: "roads"
-- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
-  Hint: SectorRef
-  Value: "{B3F67737-D113-57DA-9C9B-B12AD904E771}"
 - ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
   Hint: X
   Value: "29.2"

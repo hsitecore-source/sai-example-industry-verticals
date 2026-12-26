@@ -13,9 +13,6 @@ SharedFields:
 - ID: "260639c5-66ee-5493-8810-7de2b1f59bea"
   Hint: Sector
   Value: "maritime"
-- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
-  Hint: SectorRef
-  Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"
 - ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
   Hint: X
   Value: "58.6"
