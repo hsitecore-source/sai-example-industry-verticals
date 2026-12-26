@@ -120,6 +120,14 @@ export const SnAnchor = ({
   children: ReactNode;
 } & Omit<JSX.IntrinsicElements['a'], 'href' | 'ref'>): JSX.Element => {
   const { url } = useRoute();
+  // next/link resolves "#id" against the internal site path (/_site_...) on multisite hosts
+  if (href.startsWith('#')) {
+    return (
+      <a href={href} className={className} {...rest}>
+        {children}
+      </a>
+    );
+  }
   return (
     <Link href={url(href)} locale={false} className={className} {...rest}>
       {children}
