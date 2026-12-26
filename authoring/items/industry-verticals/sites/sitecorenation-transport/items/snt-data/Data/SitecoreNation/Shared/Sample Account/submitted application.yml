@@ -1,0 +1,48 @@
+---
+ID: "73c0a94c-713d-5949-8a84-91eefc410711"
+Parent: "fcfab8d5-4a7e-5343-93ad-60ce231b7e93"
+Template: "b4d01485-3469-5d8a-ae1d-7cec318061c4"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Sample Account/submitted application"
+SharedFields:
+- ID: "0b80e7cc-5742-566c-aeeb-862a5442ce2f"
+  Hint: Kind
+  Value: "submitted"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "287b99ae-a505-5b1c-9781-5af5fa182e81"
+  Hint: Reference
+  Value: "SN-DEMO-001"
+- ID: "00bca6f7-9c4d-5392-823d-51ff000a5a41"
+  Hint: Progress
+  Value: "1"
+- ID: "62b373c2-690c-53fb-8dbd-a8bf9194babe"
+  Hint: ServiceRef
+  Value: "{8B6F637E-7A90-55AA-BE67-8CD0C94B8FB4}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "Transport operator licence"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "Received"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "ترخيص مشغّل نقل"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "تم الاستلام"

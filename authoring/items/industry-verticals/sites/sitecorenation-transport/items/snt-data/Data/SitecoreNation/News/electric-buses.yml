@@ -1,0 +1,60 @@
+---
+ID: "6d1da14e-2741-55b6-9173-322fd22f4216"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/electric-buses"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "electric-buses"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261209T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{EC01C52C-EE81-5D36-BD9C-63801A7448AA}\" alt=\"\" />"
+- ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{66BC1DEE-0FFD-5E18-B19A-789DB04228DD}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "Electric buses join the Nakhla City network"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "Quieter buses with low floors now serve the busiest city routes."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>New electric buses are now running on the busiest routes in Nakhla City, bringing the national electric fleet to 480.</p><p>Every bus has a low floor, space for wheelchairs and pushchairs, and screens in Arabic and English.</p><p>The buses charge at the main station between journeys.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "Teal and white electric bus charging at a city station"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "الحافلات الكهربائية تنضم إلى شبكة مدينة النخلة"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "حافلات أكثر هدوءاً بأرضيات منخفضة تخدم أكثر خطوط المدينة ازدحاماً."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>بدأت حافلات كهربائية جديدة العمل على أكثر الخطوط ازدحاماً في مدينة النخلة، ليصل الأسطول الكهربائي الوطني إلى 480 حافلة.</p><p>تتميز كل حافلة بأرضية منخفضة ومساحة للكراسي المتحركة وعربات الأطفال وشاشات بالعربية والإنجليزية.</p><p>تُشحن الحافلات في المحطة الرئيسية بين الرحلات.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "حافلة كهربائية تُشحن في محطة بالمدينة"

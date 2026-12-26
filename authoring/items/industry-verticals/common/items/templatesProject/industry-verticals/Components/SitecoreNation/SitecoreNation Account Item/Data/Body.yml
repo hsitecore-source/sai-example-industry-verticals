@@ -1,0 +1,12 @@
+---
+ID: "c397806a-9b81-582a-b2a7-74b81dc1c569"
+Parent: "bb9f0b5b-fa57-5aa4-bd99-2baa775413d2"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Account Item/Data/Body"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Rich Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"

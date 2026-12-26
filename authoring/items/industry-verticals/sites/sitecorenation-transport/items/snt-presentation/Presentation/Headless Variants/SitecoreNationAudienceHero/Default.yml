@@ -1,0 +1,20 @@
+---
+ID: "4a6a3422-5c56-598a-8a03-a91d02742b66"
+Parent: "c9df9c96-a5d7-5d01-8087-02e326ef3196"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNationAudienceHero/Default"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

@@ -1,0 +1,24 @@
+---
+ID: "d358320f-c8d1-5809-b8e9-e44fa82a64a6"
+Parent: "6431ec81-07ae-5c50-ad2a-85f012e2af47"
+Template: "78a9e7bb-5acd-5fa9-bcfe-209dd1beb67b"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Options/Place Kind/marina"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

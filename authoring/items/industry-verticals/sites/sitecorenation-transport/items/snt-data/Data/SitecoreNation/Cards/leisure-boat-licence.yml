@@ -1,0 +1,27 @@
+---
+ID: "cfb3f544-2a02-503f-a450-c35dd4893aa9"
+Parent: "348ebf5c-365a-5769-b39a-a50d9ab08a15"
+Template: "fd706b0d-7574-5165-bbe7-7de15f5628f6"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Cards/leisure-boat-licence"
+SharedFields:
+- ID: "eb7c41ed-ce4f-5175-b551-72f466a56460"
+  Hint: ServiceRef
+  Value: "{5479F00C-4A8E-56C7-A086-D7AAA01B6CBD}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

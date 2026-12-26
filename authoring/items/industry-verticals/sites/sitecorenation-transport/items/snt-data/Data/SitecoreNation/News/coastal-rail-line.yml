@@ -1,0 +1,60 @@
+---
+ID: "d9ab511f-f22a-5922-af8d-790f6dc23d99"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/coastal-rail-line"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "coastal-rail-line"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261222T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{8B307553-DD71-58E3-A8BB-14CDDF207EC7}\" alt=\"\" />"
+- ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{48E92437-3C5A-54DA-8BE9-B2C8235F1C76}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "Coastal Rail Line reaches 72% completion"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "Track now runs along most of the coast between Murjan Bay and Khor Safa."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>Work on the Coastal Rail Line has reached 72%. Track is in place along most of the coast between Murjan Bay and Khor Safa.</p><p>The line will connect Murjan Bay, Port Lulwa and Khor Safa. Passengers will be able to change to intercity trains, and freight will move from port to rail without using the road.</p><p>Teams will now finish the remaining viaducts and stations before test trains begin.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "Engineers beside new railway track along the coast"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "إنجاز 72% من خط السكك الحديدية الساحلي"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "تمتد السكة الآن على معظم الساحل بين خليج المرجان وخور صفا."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>بلغت نسبة الإنجاز في خط السكك الحديدية الساحلي 72%. اكتمل مدّ السكة على معظم الساحل بين خليج المرجان وخور صفا.</p><p>سيربط الخط خليج المرجان وميناء لولوة وخور صفا. وسيتمكن الركاب من الانتقال إلى قطارات المدن، وستنتقل البضائع من الميناء إلى القطار دون استخدام الطرق.</p><p>ستستكمل الفرق الجسور والمحطات المتبقية قبل بدء تشغيل القطارات التجريبية.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "مهندسون بجانب سكة حديدية جديدة على الساحل"

@@ -16,7 +16,7 @@ SharedFields:
     query SNNewsCards($datasource: String!, $language: String!) {
       datasource: item(path: $datasource, language: $language) {
         id
-        children { results { id slug: field(name: "Slug") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } date: field(name: "Date") { value } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } } }
+        children { results { id slug: field(name: "Slug") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } date: field(name: "Date") { value } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } sector: field(name: "SectorRef") { ... on LookupField { targetItem { key: field(name: "Key") { value } } } } } }
       }
     }
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"

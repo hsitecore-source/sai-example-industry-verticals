@@ -1,0 +1,45 @@
+---
+ID: "14dc2208-5282-5413-b765-46ef29b85759"
+Parent: "8463a228-4ac5-5c70-83b6-061b0d640aee"
+Template: "6a474ed9-0e3a-52f1-a479-6b70e236adb1"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Figures/national-roads"
+SharedFields:
+- ID: "705d887f-22c5-51e5-ade2-3e461f9266d2"
+  Hint: Value
+  Value: "18400"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "784c2bc8-6080-5671-94ed-9b0ef863573c"
+  Hint: SectorRef
+  Value: "{B3F67737-D113-57DA-9C9B-B12AD904E771}"
+- ID: "ee2406ed-d391-5bfe-aa8b-32ff151c613a"
+  Hint: ShowOnHome
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: "km"
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "National roads"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: "كم"
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "طرق وطنية"

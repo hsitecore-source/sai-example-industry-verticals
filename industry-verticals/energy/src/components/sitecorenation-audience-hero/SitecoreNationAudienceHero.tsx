@@ -20,8 +20,10 @@ export type SitecoreNationAudienceHeroProps = ComponentProps & {
   }>;
 };
 
-/** Home hero whose text and photo come from a datasource, so each audience can have its own */
-export const Default = (props: SitecoreNationAudienceHeroProps): JSX.Element => {
+const Hero = ({
+  wide,
+  ...props
+}: SitecoreNationAudienceHeroProps & { wide?: boolean }): JSX.Element => {
   const { styles, RenderingIdentifier: id } = props.params;
   const hero = props.fields?.data?.datasource;
   if (!hero) return <SnEmptyHint name="SitecoreNation Audience Hero" />;
@@ -30,7 +32,7 @@ export const Default = (props: SitecoreNationAudienceHeroProps): JSX.Element => 
 
   return (
     <section
-      className={`component sitecorenation sn-hero sn-hero--home ${photo ? 'has-photo' : ''} ${styles ?? ''}`}
+      className={`component sitecorenation sn-hero sn-hero--home ${wide && photo ? 'sn-hero--wide' : ''} ${photo ? 'has-photo' : ''} ${styles ?? ''}`}
       id={id}
     >
       <div className="sn-container">
@@ -44,7 +46,7 @@ export const Default = (props: SitecoreNationAudienceHeroProps): JSX.Element => 
           <SnImage
             field={hero.heroImage}
             alt={hero.heroAlt?.value?.trim() || ''}
-            sizes="(min-width: 768px) 50vw, 100vw"
+            sizes={wide ? '100vw' : '(min-width: 768px) 50vw, 100vw'}
             priority
           />
         </div>
@@ -52,3 +54,10 @@ export const Default = (props: SitecoreNationAudienceHeroProps): JSX.Element => 
     </section>
   );
 };
+
+/** Home hero whose text and photo come from a datasource, so each audience can have its own */
+export const Default = (props: SitecoreNationAudienceHeroProps): JSX.Element => <Hero {...props} />;
+/** The photo fills the whole band and moves slowly behind the text */
+export const Wide = (props: SitecoreNationAudienceHeroProps): JSX.Element => (
+  <Hero {...props} wide />
+);

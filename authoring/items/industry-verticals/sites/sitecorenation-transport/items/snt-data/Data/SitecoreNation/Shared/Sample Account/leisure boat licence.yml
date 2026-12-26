@@ -1,0 +1,51 @@
+---
+ID: "1f40b8a9-95ec-55d3-820f-8cffe74ce589"
+Parent: "fcfab8d5-4a7e-5343-93ad-60ce231b7e93"
+Template: "b4d01485-3469-5d8a-ae1d-7cec318061c4"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Sample Account/leisure boat licence"
+SharedFields:
+- ID: "0b80e7cc-5742-566c-aeeb-862a5442ce2f"
+  Hint: Kind
+  Value: "permit"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "287b99ae-a505-5b1c-9781-5af5fa182e81"
+  Hint: Reference
+  Value: "SN-B-204"
+- ID: "d9c12e2c-5ae2-5942-9fd5-524e8234a95e"
+  Hint: Date
+  Value: "20270120T000000Z"
+- ID: "27c05068-3586-5e5f-af70-edb899ec078d"
+  Hint: NeedsAction
+  Value: "1"
+- ID: "62b373c2-690c-53fb-8dbd-a8bf9194babe"
+  Hint: ServiceRef
+  Value: "{5479F00C-4A8E-56C7-A086-D7AAA01B6CBD}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "Leisure boat licence"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "Expires"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "رخصة قارب نزهة"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "تنتهي في"

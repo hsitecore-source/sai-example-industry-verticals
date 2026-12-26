@@ -1,0 +1,60 @@
+---
+ID: "a9d2ae75-5f56-5a6e-8bfc-7a123f654451"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/smart-signals"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "smart-signals"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261205T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{0A4677F6-B16B-56E5-AA08-945A5C7AD489}\" alt=\"\" />"
+- ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
+  Hint: SectorRef
+  Value: "{B3F67737-D113-57DA-9C9B-B12AD904E771}"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{E53FDC8B-32CE-5083-8F7D-89BF0E6D1463}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "Smart signals cut waiting times at 60 junctions"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "Signals in Nakhla City now adjust to live traffic."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>Smart signals are now working at 60 junctions in Nakhla City. They adjust green time to the traffic they detect.</p><p>Emergency vehicles and buses get priority, and pedestrians get a longer crossing time where it is needed.</p><p>The ministry will use the results to choose the next cities.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "City junction with modern traffic signals at dusk"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "الإشارات الذكية تقلّص أوقات الانتظار في 60 تقاطعاً"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "تتكيف الإشارات في مدينة النخلة الآن مع حركة المرور المباشرة."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>تعمل الإشارات الذكية الآن في 60 تقاطعاً في مدينة النخلة، وتضبط مدة الضوء الأخضر حسب حركة المرور التي ترصدها.</p><p>تحصل مركبات الطوارئ والحافلات على الأولوية، ويحصل المشاة على وقت عبور أطول عند الحاجة.</p><p>ستستخدم الوزارة النتائج لاختيار المدن التالية.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "تقاطع في المدينة بإشارات مرور حديثة عند الغروب"

@@ -16,6 +16,9 @@ SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: "300"
+- ID: "6b45ded7-2920-5f54-8fe5-c2417420ca6a"
+  Hint: PageRef
+  Value: "{56ECF60C-6A6A-525A-A3E5-CEF3E964FE60}"
 Languages:
 - Language: "en"
   Versions:
@@ -29,10 +32,10 @@ Languages:
       Value: "Maritime transport"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "Information about maritime transport."
+      Value: "Ports, vessels and marinas along the national coast."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>Information about maritime transport.</p>"
+      Value: "<p>Four commercial ports link SitecoreNation to world trade, and marinas along the coast serve residents and visitors.</p><p>The ministry registers vessels, manages access to ports and renews leisure boat licences. A third terminal is now under construction at Port Lulwa.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "Container ship and cranes at a seaport"
@@ -48,10 +51,10 @@ Languages:
       Value: "النقل البحري"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "معلومات عن النقل البحري."
+      Value: "الموانئ والسفن والمراسي على امتداد الساحل الوطني."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>معلومات عن النقل البحري.</p>"
+      Value: "<p>تربط أربعة موانئ تجارية SitecoreNation بالتجارة العالمية، وتخدم المراسي على امتداد الساحل السكان والزوار.</p><p>تسجّل الوزارة السفن وتنظّم الدخول إلى الموانئ وتجدّد رخص قوارب النزهة. ويجري حالياً إنشاء محطة ثالثة في ميناء لولوة.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "سفينة حاويات ورافعات في ميناء بحري"

@@ -18,17 +18,19 @@ export type SitecoreNationContentBodyProps = ComponentProps & {
     summary: SnField;
     service: SnTarget<{ summary: SnField; audience: SnValue; sector: SnTarget<SnSector> }>;
     news: SnTarget<{ body: SnField }>;
+    sector?: SnTarget<{ body: SnField }>;
   }>;
 };
 
-/** C09: service summary with sector and audience, article body, or a way back to the services (the hero shows the summary) */
+/** C09: service summary with sector and audience, article or sector body, or a way back to the services (the hero shows the summary) */
 export const Default = (props: SitecoreNationContentBodyProps): JSX.Element | null => {
   const { styles, RenderingIdentifier: id } = props.params;
   const page = props.fields?.data?.contextItem;
   const t = useT();
   const service = page?.service?.targetItem;
   const news = page?.news?.targetItem;
-  if (!plain(service?.summary || news?.body || page?.summary))
+  const pageSector = page?.sector?.targetItem;
+  if (!plain(service?.summary || news?.body || pageSector?.body || page?.summary))
     return <SnEmptyHint name="SitecoreNation Content Body" />;
 
   const audience = service?.audience?.value;
@@ -65,7 +67,10 @@ export const Default = (props: SitecoreNationContentBodyProps): JSX.Element | nu
             </SnAnchor>
           </>
         )}
-        {!service && !news && (
+        {pageSector && (
+          <ContentSdkRichText className="sn-rich" field={pageSector.body?.jsonValue} />
+        )}
+        {!service && !news && !pageSector && (
           <SnAnchor href="/services" className="sn-button sn-button--secondary">
             {t('nav.services')}
           </SnAnchor>

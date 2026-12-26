@@ -1,0 +1,66 @@
+---
+ID: "758c28ff-66a7-5df0-9e24-7add7279d259"
+Parent: "8c89600d-dfed-56a4-b985-9fbcea5109b9"
+Template: "0164b66d-1e19-509a-8024-217d6b04d938"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Map/Places/coastal-rail-line"
+SharedFields:
+- ID: "f3924a72-39a5-53e7-a1d4-bf824240f893"
+  Hint: Key
+  Value: "coastal-rail-line"
+- ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
+  Hint: Kind
+  Value: "project"
+- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
+  Hint: X
+  Value: "60.2"
+- ID: "0f0e9190-160a-5c8c-90f8-02803e2c44dc"
+  Hint: Y
+  Value: "61.4"
+- ID: "e5df8913-791f-5a5a-9167-997137765101"
+  Hint: Image
+  Value: "<image mediaid=\"{8B307553-DD71-58E3-A8BB-14CDDF207EC7}\" alt=\"\" />"
+- ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
+  Hint: Link
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{48E92437-3C5A-54DA-8BE9-B2C8235F1C76}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "74304586-321b-59ee-88a2-1918f7597198"
+  Hint: Progress
+  Value: "72"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "Coastal Rail Line"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "New line between Murjan Bay, Port Lulwa and Khor Safa."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "Engineers beside new railway track along the coast"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "خط السكك الحديدية الساحلي"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "خط جديد بين خليج المرجان وميناء لولوة وخور صفا."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "مهندسون بجانب سكة حديدية جديدة على الساحل"

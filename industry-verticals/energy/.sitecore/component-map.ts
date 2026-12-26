@@ -9,13 +9,17 @@ import { Form } from '@sitecore-content-sdk/nextjs';
 import * as Title from 'src/components/title/Title';
 import * as ThemeEditor from 'src/components/theme-editor/ThemeEditor';
 import * as SocialFollow from 'src/components/social-follow/SocialFollow';
+import * as SitecoreNationTransportMap from 'src/components/sitecorenation-transport-map/SitecoreNationTransportMap';
 import * as SitecoreNationSteps from 'src/components/sitecorenation-steps/SitecoreNationSteps';
 import * as SitecoreNationServiceSearch from 'src/components/sitecorenation-service-search/SitecoreNationServiceSearch';
 import * as SitecoreNationServiceCard from 'src/components/sitecorenation-service-card/SitecoreNationServiceCard';
+import * as SitecoreNationSectorServices from 'src/components/sitecorenation-sector-services/SitecoreNationSectorServices';
 import * as SitecoreNationSectorCards from 'src/components/sitecorenation-sector-cards/SitecoreNationSectorCards';
 import * as SitecoreNationRequirements from 'src/components/sitecorenation-requirements/SitecoreNationRequirements';
 import * as SitecoreNationQuickActions from 'src/components/sitecorenation-quick-actions/SitecoreNationQuickActions';
 import * as SitecoreNationNewsCards from 'src/components/sitecorenation-news-cards/SitecoreNationNewsCards';
+import * as SitecoreNationMyTransport from 'src/components/sitecorenation-my-transport/SitecoreNationMyTransport';
+import * as SitecoreNationKeyFigures from 'src/components/sitecorenation-key-figures/SitecoreNationKeyFigures';
 import * as SitecoreNationHero from 'src/components/sitecorenation-hero/SitecoreNationHero';
 import * as SitecoreNationHeader from 'src/components/sitecorenation-header/SitecoreNationHeader';
 import * as SitecoreNationForm from 'src/components/sitecorenation-form/SitecoreNationForm';
@@ -128,13 +132,17 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['Title', { ...Title }],
   ['ThemeEditor', { ...ThemeEditor }],
   ['SocialFollow', { ...SocialFollow }],
+  ['SitecoreNationTransportMap', { ...SitecoreNationTransportMap }],
   ['SitecoreNationSteps', { ...SitecoreNationSteps }],
   ['SitecoreNationServiceSearch', { ...SitecoreNationServiceSearch }],
   ['SitecoreNationServiceCard', { ...SitecoreNationServiceCard }],
+  ['SitecoreNationSectorServices', { ...SitecoreNationSectorServices }],
   ['SitecoreNationSectorCards', { ...SitecoreNationSectorCards }],
   ['SitecoreNationRequirements', { ...SitecoreNationRequirements }],
   ['SitecoreNationQuickActions', { ...SitecoreNationQuickActions }],
   ['SitecoreNationNewsCards', { ...SitecoreNationNewsCards }],
+  ['SitecoreNationMyTransport', { ...SitecoreNationMyTransport }],
+  ['SitecoreNationKeyFigures', { ...SitecoreNationKeyFigures }],
   ['SitecoreNationHero', { ...SitecoreNationHero }],
   ['SitecoreNationHeader', { ...SitecoreNationHeader }],
   ['SitecoreNationForm', { ...SitecoreNationForm }],

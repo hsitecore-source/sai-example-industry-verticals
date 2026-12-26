@@ -1,0 +1,17 @@
+---
+ID: "2d02ede5-cb0d-5f7b-8fac-2e6fb7bb507c"
+Parent: "770d0634-0784-57c0-a981-da8f589c2f17"
+Template: "770d0634-0784-57c0-a981-da8f589c2f17"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Account/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{B4D01485-3469-5D8A-AE1D-7CEC318061C4}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

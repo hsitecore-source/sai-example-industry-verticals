@@ -1,0 +1,42 @@
+---
+ID: "0b491377-267f-561b-a4e5-a9cc4de6336e"
+Parent: "8463a228-4ac5-5c70-83b6-061b0d640aee"
+Template: "6a474ed9-0e3a-52f1-a479-6b70e236adb1"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Figures/rail-lines"
+SharedFields:
+- ID: "705d887f-22c5-51e5-ade2-3e461f9266d2"
+  Hint: Value
+  Value: "3"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+- ID: "784c2bc8-6080-5671-94ed-9b0ef863573c"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: " "
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "Intercity rail lines"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: " "
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "خطوط قطارات بين المدن"

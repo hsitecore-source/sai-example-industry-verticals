@@ -1,0 +1,20 @@
+---
+ID: "6ece5367-7b66-5e2d-b9a7-36f2e943afa4"
+Parent: "3c3784aa-0b86-4533-b66a-e7be3062f105"
+Template: "49c111d0-6867-4798-a724-1f103166e6e9"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNationTransportMap"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

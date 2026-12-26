@@ -2,6 +2,7 @@ import { FormEvent, JSX, ReactNode, useEffect, useRef, useState } from 'react';
 import { Field, Form as ContentSdkForm, LinkField } from '@sitecore-content-sdk/nextjs';
 import { ComponentProps } from 'lib/component-props';
 import {
+  DEMO_APPLICATION_KEY,
   linkTarget,
   SnEmptyHint,
   useEditing,
@@ -253,6 +254,12 @@ const NativeForm = (props: SitecoreNationFormProps & { formId: string }): JSX.El
     if (!element || !target) return;
     const onEngage = (event: Event) => {
       if ((event as CustomEvent<{ name?: string }>).detail?.name !== 'SUBMITTED') return;
+      try {
+        // Only a marker, so My Transport can show the application; no form data is kept
+        window.sessionStorage.setItem(DEMO_APPLICATION_KEY, '1');
+      } catch {
+        // Storage can be blocked: the demo works without it
+      }
       // Leave time for the submission event to be sent before the page changes
       setTimeout(() => window.location.assign(target), 800);
     };

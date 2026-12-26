@@ -30,6 +30,8 @@ type Sector = {
   image: SnField<ImageField>;
   imageAlt: SnValue;
   servicesLink: SnField<LinkField>;
+  /** The sector's own page; until it exists the cards link to the section on /sectors */
+  pageRef?: SnValue;
 };
 
 export type SitecoreNationSectorCardsProps = ComponentProps & {
@@ -40,7 +42,7 @@ export type SitecoreNationSectorCardsProps = ComponentProps & {
 const useSectors = (props: SitecoreNationSectorCardsProps) =>
   (props.fields?.data?.datasource?.children?.results || []).filter((item) => item.key?.value);
 
-/** C08 Teaser (Home): one card per sector, linking to its section on the sectors page */
+/** C08 Teaser (Home): one card per sector, linking to its own page */
 export const Default = (props: SitecoreNationSectorCardsProps): JSX.Element => {
   const { styles, RenderingIdentifier: id } = props.params;
   const sectors = useSectors(props);
@@ -65,7 +67,7 @@ export const Default = (props: SitecoreNationSectorCardsProps): JSX.Element => {
                 <h3 id={`sn-sector-${sector.id}`}>{plain(sector.title)}</h3>
                 <p>{plain(sector.summary)}</p>
                 <SnAnchor
-                  href={`/sectors#${sector.key?.value}`}
+                  href={`/sectors${sector.pageRef?.value ? '/' : '#'}${sector.key?.value}`}
                   className="sn-more sn-stretch"
                   id={`sn-sector-link-${sector.id}`}
                   aria-labelledby={`sn-sector-link-${sector.id} sn-sector-${sector.id}`}
@@ -82,7 +84,7 @@ export const Default = (props: SitecoreNationSectorCardsProps): JSX.Element => {
   );
 };
 
-/** C08 Detail (/sectors): one anchored section per sector; a sector without services has no link */
+/** C08 Detail (/sectors): one anchored section per sector; with links to the sector page and its services */
 export const Detail = (props: SitecoreNationSectorCardsProps): JSX.Element => {
   const { styles, RenderingIdentifier: id } = props.params;
   const sectors = useSectors(props);
@@ -106,11 +108,22 @@ export const Detail = (props: SitecoreNationSectorCardsProps): JSX.Element => {
                 <SnImage field={sector.icon} className="sn-sector__icon" sizes="48px" />
                 <ContentSdkText tag="h2" field={sector.title?.jsonValue} editable={false} />
                 <ContentSdkRichText className="sn-rich" field={sector.body?.jsonValue} />
-                {services && (
-                  <SnAnchor href={services} className="sn-button">
-                    {t('cta.viewServicesInSector')}
-                  </SnAnchor>
-                )}
+                <div className="sn-buttons">
+                  {sector.pageRef?.value && (
+                    <SnAnchor
+                      href={`/sectors/${sector.key?.value}`}
+                      className="sn-button"
+                      aria-label={`${t('cta.exploreSector')}: ${plain(sector.title)}`}
+                    >
+                      {t('cta.exploreSector')}
+                    </SnAnchor>
+                  )}
+                  {services && (
+                    <SnAnchor href={services} className="sn-button sn-button--secondary">
+                      {t('cta.viewServicesInSector')}
+                    </SnAnchor>
+                  )}
+                </div>
               </div>
             </section>
           );

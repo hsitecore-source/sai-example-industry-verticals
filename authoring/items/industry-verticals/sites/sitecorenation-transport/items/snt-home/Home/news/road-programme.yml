@@ -29,7 +29,7 @@ Languages:
     Fields:
     - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
       Hint: Summary
-      Value: "Demo announcement about planned road maintenance."
+      Value: "Planned maintenance across the national road network starts in January."
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261222T090000Z"
@@ -47,14 +47,14 @@ Languages:
       Value: "News article"
     - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
       Hint: MetaDescription
-      Value: "Demo announcement about planned road maintenance."
+      Value: "Planned maintenance across the national road network starts in January."
 - Language: "ar-SA"
   Versions:
   - Version: 1
     Fields:
     - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
       Hint: Summary
-      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+      Value: "تبدأ في يناير أعمال الصيانة المخطط لها على شبكة الطرق الوطنية."
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20261222T090000Z"
@@ -72,4 +72,4 @@ Languages:
       Value: "برنامج صيانة الطرق"
     - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
       Hint: MetaDescription
-      Value: "إعلان تجريبي عن أعمال صيانة الطرق المخطط لها."
+      Value: "تبدأ في يناير أعمال الصيانة المخطط لها على شبكة الطرق الوطنية."

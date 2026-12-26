@@ -18,6 +18,7 @@ SharedFields:
         id
         service: field(name: "ServiceRef") { ... on LookupField { targetItem { summary: field(name: "Summary") { jsonValue } audience: field(name: "Audience") { value } sector: field(name: "SectorRef") { ... on LookupField { targetItem { key: field(name: "Key") { value } title: field(name: "Title") { value } } } } } } }
         news: field(name: "NewsRef") { ... on LookupField { targetItem { body: field(name: "Body") { jsonValue } } } }
+        sector: field(name: "SectorRef") { ... on LookupField { targetItem { body: field(name: "Body") { jsonValue } } } }
         summary: field(name: "Summary") { jsonValue }
       }
     }

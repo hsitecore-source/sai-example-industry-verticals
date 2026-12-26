@@ -1,0 +1,66 @@
+---
+ID: "52f2b7aa-173c-57c9-be94-b3b48ecb9e04"
+Parent: "bf05666a-9750-5115-9198-55858fa7814f"
+Template: "3f96a5af-c716-5fb1-8f74-4245e8e52fec"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Home/my-transport"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{74933711-71A0-4CC7-A731-329DC8568876}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:xsd=\"http://www.w3.org/2001/XMLSchema\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\" l=\"{96E5F4BA-A2CF-4A4C-A4E7-64DA88226362}\"><r uid=\"{0D7E4048-3318-505B-A713-6BEAA57F39FD}\" ds=\"{FCFAB8D5-4A7E-5343-93AD-60CE231B7E93}\" id=\"{E8137D90-E4D0-5F0F-8D1E-CCD75E9F526D}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" ph=\"headless-main\" /><r uid=\"{512F88AF-D6D1-53E5-AE63-1D282FE8807F}\" ds=\"{BD45D03F-296C-5519-8801-FCCEE075BA40}\" id=\"{2124676F-5C32-512B-87B6-98C100530CA7}\" par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" ph=\"headless-main\" /></d></r>"
+- ID: "1ff25535-f42a-5efd-980d-9beec2030358"
+  Hint: RouteKey
+  Value: "/my-transport"
+- ID: "1cb9a8a3-085d-5dac-8daa-4af99a5a8b3a"
+  Hint: HeroImage
+  Value: "<image mediaid=\"{2D77848D-9211-57E5-8E9C-A031B0969490}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "My Transport"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "My Transport"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "Permits, applications and travel alerts in one place."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "My Transport"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "Permits, applications and travel alerts in one place."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bf889d5c-10d9-5b8d-bf52-808976160844"
+      Hint: Title
+      Value: "حسابي للنقل"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "حسابي للنقل"
+    - ID: "105e6d60-66a5-567b-9f1f-9b1e3cb97a7c"
+      Hint: Summary
+      Value: "التصاريح والطلبات وتنبيهات السفر في مكان واحد."
+    - ID: "49b54ad3-ca29-5910-ac42-90415d884771"
+      Hint: MetaTitle
+      Value: "حسابي للنقل"
+    - ID: "d1bd00a8-ff3a-52ec-924a-9345df4b8330"
+      Hint: MetaDescription
+      Value: "التصاريح والطلبات وتنبيهات السفر في مكان واحد."

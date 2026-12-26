@@ -1,0 +1,42 @@
+---
+ID: "8deeb717-05ab-56a9-b48e-82dd6626b9a6"
+Parent: "8463a228-4ac5-5c70-83b6-061b0d640aee"
+Template: "6a474ed9-0e3a-52f1-a479-6b70e236adb1"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Figures/smart-junctions"
+SharedFields:
+- ID: "705d887f-22c5-51e5-ade2-3e461f9266d2"
+  Hint: Value
+  Value: "60"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "784c2bc8-6080-5671-94ed-9b0ef863573c"
+  Hint: SectorRef
+  Value: "{B3F67737-D113-57DA-9C9B-B12AD904E771}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: " "
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "Smart junctions"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "81dcd15d-f4ca-53ac-ba11-165be470faac"
+      Hint: Unit
+      Value: " "
+    - ID: "0ef983d1-73a4-555d-b75d-d17ceec92ecd"
+      Hint: Label
+      Value: "تقاطعات ذكية"

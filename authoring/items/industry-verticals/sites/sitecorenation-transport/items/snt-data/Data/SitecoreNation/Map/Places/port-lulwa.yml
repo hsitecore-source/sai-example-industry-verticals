@@ -1,0 +1,63 @@
+---
+ID: "105000f6-1128-5ffb-bb2e-da1e19991bff"
+Parent: "8c89600d-dfed-56a4-b985-9fbcea5109b9"
+Template: "0164b66d-1e19-509a-8024-217d6b04d938"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Map/Places/port-lulwa"
+SharedFields:
+- ID: "f3924a72-39a5-53e7-a1d4-bf824240f893"
+  Hint: Key
+  Value: "port-lulwa"
+- ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
+  Hint: Kind
+  Value: "port"
+- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
+  Hint: SectorRef
+  Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"
+- ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
+  Hint: X
+  Value: "70.2"
+- ID: "0f0e9190-160a-5c8c-90f8-02803e2c44dc"
+  Hint: Y
+  Value: "47.4"
+- ID: "e5df8913-791f-5a5a-9167-997137765101"
+  Hint: Image
+  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+- ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
+  Hint: Link
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{56ECF60C-6A6A-525A-A3E5-CEF3E964FE60}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "Port Lulwa"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "The largest container port, linked to the Desert Highway."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "Container ship and cranes at a seaport"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "ميناء لولوة"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "أكبر ميناء للحاويات، ويرتبط بطريق الصحراء السريع."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "سفينة حاويات ورافعات في ميناء بحري"

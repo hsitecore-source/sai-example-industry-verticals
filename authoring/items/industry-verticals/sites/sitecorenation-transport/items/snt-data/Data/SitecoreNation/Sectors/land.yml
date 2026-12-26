@@ -19,6 +19,9 @@ SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: "200"
+- ID: "6b45ded7-2920-5f54-8fe5-c2417420ca6a"
+  Hint: PageRef
+  Value: "{96CBFC39-9B55-5420-A0B9-4F1844C950CF}"
 Languages:
 - Language: "en"
   Versions:
@@ -32,10 +35,10 @@ Languages:
       Value: "Land transport"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "Licensing and permits for land transport."
+      Value: "Rail, buses and licensed transport for people and goods."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>Licensing and permits for land transport.</p>"
+      Value: "<p>Land transport covers intercity rail, city buses and the companies that move people and goods.</p><p>The ministry licenses operators, issues vehicle permits and is extending the rail network along the coast. Reduced fares are available for students, seniors and people with disabilities.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "Intercity train at a desert station"
@@ -51,10 +54,10 @@ Languages:
       Value: "النقل البري"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "التراخيص والتصاريح للنقل البري."
+      Value: "القطارات والحافلات والنقل المرخّص للأفراد والبضائع."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>التراخيص والتصاريح للنقل البري.</p>"
+      Value: "<p>يشمل النقل البري قطارات المدن وحافلاتها والشركات التي تنقل الأفراد والبضائع.</p><p>ترخّص الوزارة المشغّلين وتصدر تصاريح المركبات وتمدّد شبكة السكك الحديدية على امتداد الساحل. وتتوفر أسعار مخفّضة للطلاب وكبار السن والأشخاص ذوي الإعاقة.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "قطار بين المدن في محطة صحراوية"

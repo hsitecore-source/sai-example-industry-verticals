@@ -10,7 +10,9 @@ import {
   SnEmptyHint,
   SnField,
   SnImage,
+  SnTarget,
   SnValue,
+  usePageSector,
   useRoute,
   useT,
 } from '../non-sitecore/sitecorenationShared';
@@ -23,6 +25,7 @@ type News = {
   date: SnValue;
   image: SnField<ImageField>;
   imageAlt: SnValue;
+  sector?: SnTarget<{ key: SnValue }>;
 };
 
 export type SitecoreNationNewsCardsProps = ComponentProps & {
@@ -34,10 +37,13 @@ const Cards = (props: SitecoreNationNewsCardsProps & { latest?: boolean }): JSX.
   const { styles, RenderingIdentifier: id } = props.params;
   const t = useT();
   const { isArabic } = useRoute();
+  const sector = usePageSector();
   const news = (props.fields?.data?.datasource?.children?.results || [])
-    .filter((item) => item.slug?.value)
+    .filter(
+      (item) => item.slug?.value && (!sector || item.sector?.targetItem?.key?.value === sector)
+    )
     .sort((a, b) => (b.date?.value || '').localeCompare(a.date?.value || ''))
-    .slice(0, props.latest ? 1 : undefined);
+    .slice(0, props.latest ? 3 : undefined);
   if (!news.length) return <SnEmptyHint name="SitecoreNation News Cards" />;
   const Heading = props.latest ? 'h3' : 'h2';
 
@@ -78,7 +84,7 @@ const Cards = (props: SitecoreNationNewsCardsProps & { latest?: boolean }): JSX.
   );
 };
 
-/** C14: news index (newest first); Latest shows one story on Home */
+/** C14: news index (newest first); Latest shows three stories on Home, or the sector's own on a sector page */
 export const Default = (props: SitecoreNationNewsCardsProps): JSX.Element => <Cards {...props} />;
 export const Latest = (props: SitecoreNationNewsCardsProps): JSX.Element => (
   <Cards {...props} latest />

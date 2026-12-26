@@ -16,7 +16,7 @@ SharedFields:
     query SNSectorCards($datasource: String!, $language: String!) {
       datasource: item(path: $datasource, language: $language) {
         id
-        children { results { id key: field(name: "Key") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } body: field(name: "Body") { jsonValue } icon: field(name: "Icon") { jsonValue } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } servicesLink: field(name: "ServicesLink") { jsonValue } } }
+        children { results { id key: field(name: "Key") { value } title: field(name: "Title") { jsonValue } summary: field(name: "Summary") { jsonValue } body: field(name: "Body") { jsonValue } icon: field(name: "Icon") { jsonValue } image: field(name: "Image") { jsonValue } imageAlt: field(name: "ImageAlt") { value } servicesLink: field(name: "ServicesLink") { jsonValue } pageRef: field(name: "PageRef") { value } } }
       }
     }
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"

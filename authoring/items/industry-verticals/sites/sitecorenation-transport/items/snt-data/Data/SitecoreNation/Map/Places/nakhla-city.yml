@@ -1,0 +1,63 @@
+---
+ID: "c3792285-efe7-52b1-9293-7f8941f89627"
+Parent: "8c89600d-dfed-56a4-b985-9fbcea5109b9"
+Template: "0164b66d-1e19-509a-8024-217d6b04d938"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Map/Places/nakhla-city"
+SharedFields:
+- ID: "f3924a72-39a5-53e7-a1d4-bf824240f893"
+  Hint: Key
+  Value: "nakhla-city"
+- ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
+  Hint: Kind
+  Value: "city"
+- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
+  Hint: X
+  Value: "43.3"
+- ID: "0f0e9190-160a-5c8c-90f8-02803e2c44dc"
+  Hint: Y
+  Value: "47.1"
+- ID: "e5df8913-791f-5a5a-9167-997137765101"
+  Hint: Image
+  Value: "<image mediaid=\"{EC01C52C-EE81-5D36-BD9C-63801A7448AA}\" alt=\"\" />"
+- ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
+  Hint: Link
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{66BC1DEE-0FFD-5E18-B19A-789DB04228DD}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "Nakhla City"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "The capital, and the main station where rail, bus and road meet."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "Teal and white electric bus charging at a city station"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "مدينة النخلة"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "العاصمة، والمحطة الرئيسية التي تلتقي فيها القطارات والحافلات والطرق."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "حافلة كهربائية تُشحن في محطة بالمدينة"

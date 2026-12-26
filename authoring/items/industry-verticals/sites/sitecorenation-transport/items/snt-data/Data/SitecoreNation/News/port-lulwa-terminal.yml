@@ -1,0 +1,60 @@
+---
+ID: "51c2d674-3095-5ea3-9128-21685ad6b336"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/port-lulwa-terminal"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "port-lulwa-terminal"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261217T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{0DBF0844-6E6F-5FA3-9C0A-961CDCEAC406}\" alt=\"\" />"
+- ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
+  Hint: SectorRef
+  Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{EC9CA34C-423B-54DB-B4CF-58F0678DB492}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "Port Lulwa begins work on its third terminal"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "The new terminal will give container ships more berths and a direct rail link."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>Construction of Terminal 3 has started at Port Lulwa. The first stage covers the new quay wall and the ground works behind it.</p><p>When it opens, the terminal will give container ships more berths and a direct link to the Coastal Rail Line.</p><p>The existing terminals stay open during the works.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "Container ship and cranes at a seaport"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "ميناء لولوة يبدأ العمل في محطته الثالثة"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "ستوفر المحطة الجديدة أرصفة إضافية لسفن الحاويات وربطاً مباشراً بالسكك الحديدية."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>بدأت أعمال إنشاء المحطة الثالثة في ميناء لولوة. وتشمل المرحلة الأولى جدار الرصيف الجديد وأعمال الأرض خلفه.</p><p>ستوفر المحطة عند افتتاحها أرصفة إضافية لسفن الحاويات وربطاً مباشراً بخط السكك الحديدية الساحلي.</p><p>تبقى المحطات الحالية مفتوحة خلال الأعمال.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "سفينة حاويات ورافعات في ميناء بحري"

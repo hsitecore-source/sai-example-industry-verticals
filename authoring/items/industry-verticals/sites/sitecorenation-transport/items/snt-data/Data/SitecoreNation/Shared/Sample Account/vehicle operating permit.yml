@@ -1,0 +1,48 @@
+---
+ID: "22d5ce94-85b9-5476-8734-5cdf8240615d"
+Parent: "fcfab8d5-4a7e-5343-93ad-60ce231b7e93"
+Template: "b4d01485-3469-5d8a-ae1d-7cec318061c4"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Sample Account/vehicle operating permit"
+SharedFields:
+- ID: "0b80e7cc-5742-566c-aeeb-862a5442ce2f"
+  Hint: Kind
+  Value: "application"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "287b99ae-a505-5b1c-9781-5af5fa182e81"
+  Hint: Reference
+  Value: "SN-P-077"
+- ID: "00bca6f7-9c4d-5392-823d-51ff000a5a41"
+  Hint: Progress
+  Value: "2"
+- ID: "62b373c2-690c-53fb-8dbd-a8bf9194babe"
+  Hint: ServiceRef
+  Value: "{758FEF97-7B9B-5FA6-9720-80FFF2A8D670}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "Vehicle operating permit"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "In review"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "تصريح تشغيل مركبة"
+    - ID: "e3b92d8a-dca2-5e94-b5e6-d0eb2e028e95"
+      Hint: Status
+      Value: "قيد المراجعة"

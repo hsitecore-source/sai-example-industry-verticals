@@ -99,6 +99,13 @@ export const linkTarget = (field?: SnField<LinkField>): string => {
   return href;
 };
 
+/** Set in sessionStorage when the operator licence form is sent, read by My Transport */
+export const DEMO_APPLICATION_KEY = 'sn-demo-application';
+
+/** Sector key of the current page (/sectors/roads -> roads), or empty on any other page */
+export const usePageSector = (): string =>
+  useRoute().current.match(/^\/sectors\/([^/?#]+)/)?.[1] || '';
+
 export const useEditing = (): boolean => useSitecore().page.mode.isEditing;
 
 /** Hint shown to authors only, when a component has nothing to render yet */

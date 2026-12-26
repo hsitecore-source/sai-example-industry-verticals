@@ -778,6 +778,10 @@
   max-width: var(--sn-content);
 }
 
+.sitecorenation .sn-rich p + p {
+  margin-top: 12px;
+}
+
 .sn-facts {
   display: flex;
   flex-wrap: wrap;
@@ -1255,7 +1259,7 @@
 @media (min-width: 1024px) {
   .sn-menu,
   .sn-menu ul {
-    gap: 40px;
+    gap: 28px;
   }
 
   .sn-grid {
@@ -1279,8 +1283,645 @@
   }
 }
 
+/* ---------- Audience hero, Wide: the photo fills the band and moves slowly ---------- */
+.sn-hero--wide {
+  background: var(--sn-navy) !important;
+}
+
+.sitecorenation.sn-hero--wide :is(h1, .sn-lead) {
+  color: var(--sn-white);
+}
+
+.sn-hero--wide > .sn-container {
+  align-items: end;
+  display: flex;
+  min-height: 440px;
+}
+
+.sitecorenation.sn-hero--wide .sn-hero__text {
+  max-width: 640px;
+  padding-inline-end: 0;
+  width: auto;
+}
+
+.sn-hero--wide .sn-hero__photo {
+  inset: 0;
+  overflow: hidden;
+  position: absolute;
+  z-index: -1;
+}
+
+.sitecorenation.sn-hero--wide .sn-hero__photo img {
+  animation: sn-drift 28s ease-in-out infinite alternate;
+  aspect-ratio: auto;
+  object-position: center;
+}
+
+.sn-hero--wide .sn-hero__photo::after {
+  background: linear-gradient(to top, rgb(10 38 57 / 88%), rgb(10 38 57 / 30%) 70%, transparent);
+  content: '';
+  inset: 0;
+  position: absolute;
+}
+
+@keyframes sn-drift {
+  from {
+    transform: scale(1.02);
+  }
+
+  to {
+    transform: scale(1.12) translate3d(1.5%, -1.5%, 0);
+  }
+}
+
+/* ---------- C17 key figures ---------- */
+.sn-figures {
+  background: var(--sn-navy) !important;
+  margin-top: 48px;
+  padding-block: 48px;
+}
+
+.sn-body + .sn-figures {
+  margin-top: 0;
+}
+
+.sitecorenation.sn-figures {
+  color: var(--sn-white);
+}
+
+.sitecorenation .sn-figures__list {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.sn-figure {
+  border-inline-start: 3px solid var(--sn-teal);
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  padding-inline-start: 16px;
+}
+
+.sitecorenation .sn-figure dt {
+  color: #c9dbe2;
+}
+
+.sitecorenation .sn-figure dd {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 48px;
+}
+
+.sitecorenation .sn-figure__number {
+  display: inline-block;
+  font-size: 40px;
+  font-variant-numeric: tabular-nums;
+  position: relative;
+}
+
+/* ---------- C18 transport map ---------- */
+.sn-map {
+  --sn-roads: #b45309;
+  --sn-land: #123b56;
+  --sn-maritime: #007a76;
+
+  padding-block: 48px;
+}
+
+.sn-map__head {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  justify-content: space-between;
+}
+
+.sitecorenation .sn-map__head p {
+  color: var(--sn-muted);
+  margin-top: 8px;
+}
+
+.sn-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.sitecorenation .sn-chip {
+  background: var(--sn-white);
+  border: 1px solid var(--sn-line);
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 16px;
+  min-height: 44px;
+  padding: 8px 20px;
+}
+
+.sitecorenation .sn-chip:hover {
+  border-color: var(--sn-teal);
+}
+
+.sitecorenation .sn-chip[aria-pressed='true'] {
+  background: var(--sn-navy);
+  border-color: var(--sn-navy);
+  color: var(--sn-white);
+  font-weight: 700;
+}
+
+.sn-map__layout {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.sn-map__canvas {
+  align-self: start;
+  border: 1px solid var(--sn-line);
+  border-radius: var(--sn-radius);
+  overflow: hidden;
+  position: relative;
+}
+
+.sn-map__canvas > svg {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.sn-map__sea {
+  fill: #cfe9ec;
+}
+
+.sn-map__wave {
+  fill: none;
+  stroke: #b4dce0;
+  stroke-width: 2;
+}
+
+.sn-map__shelf {
+  fill: none;
+  stroke: #e3f4f5;
+  stroke-width: 34;
+}
+
+.sn-map__land {
+  fill: #f3ecdd;
+}
+
+.sn-map__coast {
+  fill: none;
+  stroke: #d8c9a6;
+  stroke-width: 3;
+}
+
+.sn-map__hills {
+  fill: #e2d3b1;
+}
+
+.sn-map__ridges,
+.sn-map__dunes {
+  fill: none;
+  stroke: #cdb98c;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.sn-route {
+  transition: opacity 0.2s ease;
+}
+
+.sn-route.is-dimmed {
+  opacity: 0.18;
+}
+
+.sn-route path {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sn-route__bed {
+  stroke: var(--sn-white);
+  stroke-width: 12;
+}
+
+.sn-route__line {
+  stroke-width: 6;
+}
+
+.sn-route--roads .sn-route__line {
+  stroke: var(--sn-roads);
+}
+
+.sn-route--land .sn-route__line {
+  stroke: var(--sn-land);
+  stroke-dasharray: 16 9;
+}
+
+.sn-route--maritime .sn-route__line {
+  stroke: var(--sn-maritime);
+  stroke-dasharray: 2 14;
+}
+
+.sn-route--maritime .sn-route__bed {
+  stroke: transparent;
+}
+
+.sn-route__mover {
+  fill: var(--sn-teal);
+  stroke: var(--sn-white);
+  stroke-width: 3;
+}
+
+.sitecorenation .sn-pin {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  height: 32px;
+  padding: 0;
+  position: absolute;
+  translate: -50% -50%;
+  width: 32px;
+}
+
+.sitecorenation .sn-pin:hover,
+.sitecorenation .sn-pin.is-selected {
+  z-index: 2;
+}
+
+.sitecorenation .sn-pin__mark {
+  background: var(--sn-navy);
+  border: 2px solid var(--sn-white);
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgb(18 59 86 / 35%);
+  color: var(--sn-white);
+  display: grid;
+  height: 100%;
+  place-items: center;
+  transition: scale 0.2s ease;
+  width: 100%;
+}
+
+.sitecorenation .sn-pin--project .sn-pin__mark {
+  border-radius: 9px;
+}
+
+.sitecorenation .sn-pin[data-sector='roads'] .sn-pin__mark {
+  background: #b45309;
+}
+
+.sitecorenation .sn-pin[data-sector='maritime'] .sn-pin__mark {
+  background: var(--sn-action);
+}
+
+.sitecorenation .sn-pin:hover .sn-pin__mark {
+  scale: 1.12;
+}
+
+.sitecorenation .sn-pin.is-selected .sn-pin__mark {
+  outline: 4px solid rgb(0 166 160 / 55%);
+  scale: 1.2;
+}
+
+.sn-pin__mark svg {
+  fill: none;
+  height: 60%;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  width: 60%;
+}
+
+.sitecorenation .sn-pin__label {
+  background: var(--sn-white);
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgb(18 59 86 / 25%);
+  color: var(--sn-navy);
+  display: none;
+  font-size: 14px;
+  font-weight: 700;
+  left: 50%;
+  line-height: 20px;
+  padding: 2px 8px;
+  pointer-events: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  translate: -50% 0;
+  white-space: nowrap;
+}
+
+.sn-place__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px;
+}
+
+.sitecorenation .sn-place__text > p:not(.sn-tag) {
+  color: var(--sn-muted);
+}
+
+.sitecorenation .sn-place .sn-more {
+  margin-top: auto;
+}
+
+.sitecorenation .sn-place__photo {
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.sitecorenation .sn-progress p {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sn-progress > div {
+  background: var(--sn-line);
+  border-radius: 999px;
+  height: 10px;
+  margin-top: 4px;
+  overflow: hidden;
+}
+
+.sn-progress > div > span {
+  background: var(--sn-teal);
+  block-size: 100%;
+  display: block;
+  transition: inline-size 0.6s ease;
+}
+
+.sn-map__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+  margin-top: 16px !important;
+}
+
+.sitecorenation .sn-map__list button {
+  align-items: center;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0;
+}
+
+.sn-map__list button::before {
+  background: var(--sn-land);
+  border-radius: 50%;
+  content: '';
+  height: 10px;
+  width: 10px;
+}
+
+.sn-map__list button[data-sector='roads']::before {
+  background: var(--sn-roads);
+}
+
+.sn-map__list button[data-sector='maritime']::before {
+  background: var(--sn-maritime);
+}
+
+.sitecorenation .sn-map__list button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.sitecorenation .sn-map__list button[aria-pressed='true'] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--sn-teal);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 6px;
+}
+
+/* ---------- C19 sector services ---------- */
+.sn-sector-services {
+  padding-block: 48px;
+  scroll-margin-top: 24px;
+}
+
+.sitecorenation.sn-sector-services h2 {
+  margin-bottom: 24px;
+}
+
+.sitecorenation .sn-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+/* ---------- C20 My Transport ---------- */
+.sn-account__band {
+  background: var(--sn-navy);
+  padding-block: 32px;
+}
+
+.sn-account__band > .sn-container {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.sitecorenation .sn-account__band :is(h1, p) {
+  color: var(--sn-white);
+}
+
+.sitecorenation .sn-account__band p {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-top: 8px;
+}
+
+.sitecorenation .sn-account__avatar {
+  background: var(--sn-teal);
+  border-radius: 50%;
+  color: var(--sn-navy);
+  display: grid;
+  flex: none;
+  font-size: 28px;
+  font-weight: 700;
+  height: 64px;
+  place-items: center;
+  width: 64px;
+}
+
+.sn-account__layout {
+  display: grid;
+  gap: 40px;
+  padding-block: 40px;
+}
+
+.sn-account__list {
+  display: grid;
+  gap: 16px;
+  margin-block: 16px 40px !important;
+}
+
+.sitecorenation aside .sn-account__list {
+  margin-block-end: 16px !important;
+}
+
+.sn-application,
+.sn-permit {
+  border: 1px solid var(--sn-line);
+  border-radius: var(--sn-radius);
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+}
+
+.sn-application.is-new {
+  background: var(--sn-bg);
+  border-color: var(--sn-teal);
+}
+
+.sn-permit.needs-action {
+  border-inline-start: 4px solid #b45309;
+}
+
+.sitecorenation .sn-permit.needs-action .sn-permit__status {
+  color: #92400e;
+  font-weight: 700;
+}
+
+.sn-application__head {
+  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  justify-content: space-between;
+}
+
+.sitecorenation .sn-stages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 8px;
+}
+
+.sitecorenation .sn-stages li {
+  border-top: 4px solid var(--sn-line);
+  color: var(--sn-muted);
+  font-size: 14px;
+  line-height: 20px;
+  padding-top: 20px;
+  position: relative;
+}
+
+.sn-stages li::before {
+  background: var(--sn-white);
+  border: 4px solid var(--sn-line);
+  border-radius: 50%;
+  content: '';
+  height: 20px;
+  inset-inline-start: 0;
+  position: absolute;
+  top: -12px;
+  width: 20px;
+}
+
+.sitecorenation .sn-stages .is-done {
+  border-top-color: var(--sn-action);
+}
+
+.sn-stages .is-done::before {
+  background: var(--sn-action);
+  border-color: var(--sn-action);
+}
+
+.sitecorenation .sn-stages .is-current {
+  color: var(--sn-navy);
+  font-weight: 700;
+}
+
+.sn-stages .is-current::before {
+  border-color: var(--sn-action);
+}
+
+.sitecorenation .sn-account__layout .sn-alert h3 {
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.sn-account + .sn-actions {
+  padding-block: 0 64px;
+}
+
+@media (min-width: 768px) {
+  .sitecorenation .sn-hero--wide > .sn-container,
+  .sn-hero--wide > .sn-container {
+    align-items: center;
+    min-height: 560px;
+  }
+
+  .sn-hero--wide .sn-hero__photo::after {
+    background: linear-gradient(
+      to right,
+      rgb(10 38 57 / 86%),
+      rgb(10 38 57 / 55%) 45%,
+      rgb(10 38 57 / 5%) 80%
+    );
+  }
+
+  [dir='rtl'] .sn-hero--wide .sn-hero__photo::after {
+    transform: scaleX(-1);
+  }
+
+  .sn-figures__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sitecorenation .sn-pin {
+    height: 38px;
+    width: 38px;
+  }
+
+  .sitecorenation :is(.sn-pin--city, .sn-pin:hover, .sn-pin.is-selected) .sn-pin__label {
+    display: block;
+  }
+
+  .sn-permit {
+    align-items: center;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .sn-figures__list[data-count='3'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .sn-figures__list[data-count='4'] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .sn-map__layout {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  }
+
+  .sn-account__layout {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .sitecorenation * {
+    animation: none !important;
     transition: none !important;
+  }
+
+  .sn-route__mover {
+    display: none;
   }
 }

@@ -1,0 +1,39 @@
+---
+ID: "3c45abb0-58ef-548e-a203-f4ba74a19cfa"
+Parent: "fcfab8d5-4a7e-5343-93ad-60ce231b7e93"
+Template: "b4d01485-3469-5d8a-ae1d-7cec318061c4"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Sample Account/night works alert"
+SharedFields:
+- ID: "0b80e7cc-5742-566c-aeeb-862a5442ce2f"
+  Hint: Kind
+  Value: "alert"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "Night works on the Desert Highway"
+    - ID: "c397806a-9b81-582a-b2a7-74b81dc1c569"
+      Hint: Body
+      Value: "<p>27 to 30 December, 11 pm to 5 am. Use the marked detour.</p>"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "aef9eade-cf5d-55ec-afc3-3aab83272403"
+      Hint: Title
+      Value: "أعمال ليلية على طريق الصحراء السريع"
+    - ID: "c397806a-9b81-582a-b2a7-74b81dc1c569"
+      Hint: Body
+      Value: "<p>من 27 إلى 30 ديسمبر، من 11 مساءً حتى 5 صباحاً. استخدم التحويلة الموضّحة.</p>"

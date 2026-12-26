@@ -1,0 +1,63 @@
+---
+ID: "3f3fbcf3-c446-51c7-b42d-70bde9f92478"
+Parent: "8c89600d-dfed-56a4-b985-9fbcea5109b9"
+Template: "0164b66d-1e19-509a-8024-217d6b04d938"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Map/Places/jabal-fajr"
+SharedFields:
+- ID: "f3924a72-39a5-53e7-a1d4-bf824240f893"
+  Hint: Key
+  Value: "jabal-fajr"
+- ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
+  Hint: Kind
+  Value: "station"
+- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
+  Hint: SectorRef
+  Value: "{BDA6A3C1-7282-5849-BFAC-E0888B878D6A}"
+- ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
+  Hint: X
+  Value: "20.8"
+- ID: "0f0e9190-160a-5c8c-90f8-02803e2c44dc"
+  Hint: Y
+  Value: "23.6"
+- ID: "e5df8913-791f-5a5a-9167-997137765101"
+  Hint: Image
+  Value: "<image mediaid=\"{CABF326C-68E8-5FCA-828C-40D17A51764C}\" alt=\"\" />"
+- ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
+  Hint: Link
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{96CBFC39-9B55-5420-A0B9-4F1844C950CF}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "Jabal Fajr"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "Intercity station serving the northern highlands."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "Intercity train at a desert station"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "جبل الفجر"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "محطة بين المدن تخدم المرتفعات الشمالية."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "قطار بين المدن في محطة صحراوية"

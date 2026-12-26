@@ -19,6 +19,9 @@ SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: "100"
+- ID: "6b45ded7-2920-5f54-8fe5-c2417420ca6a"
+  Hint: PageRef
+  Value: "{F9DEA5D3-1399-5FED-AA10-F47CF1F7B256}"
 Languages:
 - Language: "en"
   Versions:
@@ -32,10 +35,10 @@ Languages:
       Value: "Roads"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "Road works and infrastructure guidance."
+      Value: "National roads, bridges and tunnels, and the services that keep them safe."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>Road works and infrastructure guidance.</p>"
+      Value: "<p>The ministry plans, builds and maintains the national road network that connects cities, ports and communities.</p><p>Current priorities are safer mountain routes, smarter junctions and faster repairs. You can follow the main projects on the map and report a road problem at any time.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "Highway curving through a rocky valley"
@@ -51,10 +54,10 @@ Languages:
       Value: "الطرق"
     - ID: "cc59a5bd-1dae-541d-a228-bc6dbb6c69a1"
       Hint: Summary
-      Value: "إرشادات أعمال الطرق والبنية التحتية."
+      Value: "الطرق والجسور والأنفاق الوطنية، والخدمات التي تحافظ على سلامتها."
     - ID: "7b0514cf-2d3e-5653-8b9b-697c82a9e3b2"
       Hint: Body
-      Value: "<p>إرشادات أعمال الطرق والبنية التحتية.</p>"
+      Value: "<p>تخطط الوزارة شبكة الطرق الوطنية التي تربط المدن والموانئ والمجتمعات، وتنفذها وتصونها.</p><p>تشمل الأولويات الحالية طرقاً جبلية أكثر أماناً وتقاطعات أكثر ذكاءً وأعمال صيانة أسرع. يمكنك متابعة المشاريع الرئيسية على الخريطة والإبلاغ عن مشكلة في الطريق في أي وقت.</p>"
     - ID: "54f656a1-723f-5e3f-bd61-1c3c77bca0d8"
       Hint: ImageAlt
       Value: "طريق سريع ينعطف عبر وادٍ صخري"

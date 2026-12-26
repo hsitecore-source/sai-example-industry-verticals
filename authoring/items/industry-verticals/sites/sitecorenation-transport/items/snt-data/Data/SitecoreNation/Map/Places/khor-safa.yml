@@ -1,0 +1,63 @@
+---
+ID: "da35122f-f19c-5c82-a75f-c026fd61076d"
+Parent: "8c89600d-dfed-56a4-b985-9fbcea5109b9"
+Template: "0164b66d-1e19-509a-8024-217d6b04d938"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Map/Places/khor-safa"
+SharedFields:
+- ID: "f3924a72-39a5-53e7-a1d4-bf824240f893"
+  Hint: Key
+  Value: "khor-safa"
+- ID: "36475794-710f-5ab4-ba52-d3d61e29d39c"
+  Hint: Kind
+  Value: "port"
+- ID: "1b1c112b-40ae-52d7-9158-be1c68f411e5"
+  Hint: SectorRef
+  Value: "{A5C2AA68-335E-50AC-A67A-4AC51F144C4D}"
+- ID: "ed2f9256-2bf7-5dfb-824b-ee7c9be758e6"
+  Hint: X
+  Value: "58.6"
+- ID: "0f0e9190-160a-5c8c-90f8-02803e2c44dc"
+  Hint: Y
+  Value: "75.7"
+- ID: "e5df8913-791f-5a5a-9167-997137765101"
+  Hint: Image
+  Value: "<image mediaid=\"{263D64CB-4BD7-5847-AFFD-090C65D11DD4}\" alt=\"\" />"
+- ID: "5b4abdb8-3bc5-55ae-9b89-a482add96295"
+  Hint: Link
+  Value: "<link text=\"\" linktype=\"internal\" class=\"\" title=\"\" target=\"\" querystring=\"\" anchor=\"\" id=\"{95F8788F-942F-5860-B024-E87FD83AA299}\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "Khor Safa"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "Southern port for general cargo and fishing fleets."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "Security officer checking a van at a port gate"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "bd551d99-d9be-5137-b3af-3f8c5227ed51"
+      Hint: Title
+      Value: "خور صفا"
+    - ID: "89da138b-ed4e-5e72-af40-1b6aef211f55"
+      Hint: Summary
+      Value: "ميناء جنوبي للبضائع العامة وأساطيل الصيد."
+    - ID: "b1dbffdf-532f-597b-a360-522abe994d8f"
+      Hint: ImageAlt
+      Value: "مسؤول أمن يفحص مركبة عند بوابة ميناء"

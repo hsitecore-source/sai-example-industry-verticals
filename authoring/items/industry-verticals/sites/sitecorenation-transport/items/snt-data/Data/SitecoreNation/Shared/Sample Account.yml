@@ -1,0 +1,32 @@
+---
+ID: "fcfab8d5-4a7e-5343-93ad-60ce231b7e93"
+Parent: "ca2b33d7-dc8a-5909-a970-829fb6c29bdb"
+Template: "770d0634-0784-57c0-a981-da8f589c2f17"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/Shared/Sample Account"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "04e90203-6282-51a9-86f6-54605c25eb2d"
+      Hint: Name
+      Value: "Layla Nasser"
+    - ID: "d9ce5de7-2292-5099-84f0-36c92f98871e"
+      Hint: Notice
+      Value: "No sign-in and no real data."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "04e90203-6282-51a9-86f6-54605c25eb2d"
+      Hint: Name
+      Value: "ليلى ناصر"
+    - ID: "d9ce5de7-2292-5099-84f0-36c92f98871e"
+      Hint: Notice
+      Value: "دون تسجيل دخول ودون بيانات حقيقية."

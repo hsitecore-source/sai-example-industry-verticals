@@ -1,0 +1,13 @@
+---
+ID: "8838ed31-a6ce-50d7-8864-607b6ed5a238"
+Parent: "4afcad93-2e12-5dad-943f-c4303a667bea"
+Template: "4afcad93-2e12-5dad-943f-c4303a667bea"
+Path: "/sitecore/templates/Project/industry-verticals/Components/SitecoreNation/SitecoreNation Map Route/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

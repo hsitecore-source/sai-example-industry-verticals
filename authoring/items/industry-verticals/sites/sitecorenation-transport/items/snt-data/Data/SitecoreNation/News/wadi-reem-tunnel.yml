@@ -1,0 +1,60 @@
+---
+ID: "9e0c1f35-bb06-5b80-9cb1-ea82158f84f8"
+Parent: "566d18f6-a0bc-57e1-bed1-1edb196d53b0"
+Template: "9aadec88-ae3e-5db3-a234-d149b037748f"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Data/SitecoreNation/News/wadi-reem-tunnel"
+SharedFields:
+- ID: "4ed20cf5-480d-5a3b-a720-c3f0f4ddde72"
+  Hint: Slug
+  Value: "wadi-reem-tunnel"
+- ID: "3e34aa8e-43af-581b-b4c4-dd85241ef70c"
+  Hint: Date
+  Value: "20261213T000000Z"
+- ID: "9eafe77b-fe41-572b-80e2-baeeab078d24"
+  Hint: Image
+  Value: "<image mediaid=\"{02E2ABEB-4D08-5BE3-A828-0C365F421220}\" alt=\"\" />"
+- ID: "c6fcb555-19da-5cfb-ab77-bf4f36543762"
+  Hint: SectorRef
+  Value: "{B3F67737-D113-57DA-9C9B-B12AD904E771}"
+- ID: "39ea7aa5-06b0-5950-ae84-0f1691ee9eff"
+  Hint: ArticlePageRef
+  Value: "{22A9D81A-4526-5573-836A-A772E64B563D}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "Wadi Reem Tunnel enters final safety testing"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "Lighting, ventilation and emergency systems are being checked before opening."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>The Wadi Reem Tunnel on the Desert Highway has entered its final stage. Teams are testing lighting, ventilation and emergency systems.</p><p>The tunnel will replace a steep mountain section and make the journey to Nakhla City shorter and safer.</p><p>The opening date will be announced after the tests are complete.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "Lit entrance of a modern road tunnel in the mountains"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"
+    - ID: "4d0884f5-28c4-5e01-b852-255cca68eff2"
+      Hint: Title
+      Value: "نفق وادي الريم يدخل مرحلة اختبارات السلامة النهائية"
+    - ID: "ee78d37d-c948-55c7-9cbd-920e914f35f9"
+      Hint: Summary
+      Value: "يجري فحص أنظمة الإنارة والتهوية والطوارئ قبل الافتتاح."
+    - ID: "fbd9a528-81ec-5ac5-9037-3c20931f4916"
+      Hint: Body
+      Value: "<p>دخل نفق وادي الريم على طريق الصحراء السريع مرحلته النهائية. وتختبر الفرق أنظمة الإنارة والتهوية والطوارئ.</p><p>سيحل النفق محل مقطع جبلي شديد الانحدار، وسيجعل الرحلة إلى مدينة النخلة أقصر وأكثر أماناً.</p><p>سيُعلن موعد الافتتاح بعد اكتمال الاختبارات.</p>"
+    - ID: "2640f386-463c-5403-8d2c-e523bd4643c8"
+      Hint: ImageAlt
+      Value: "مدخل مضاء لنفق طريق حديث في الجبال"
