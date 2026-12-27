@@ -23,7 +23,7 @@ SharedFields:
         transactions: field(name: "Transactions") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } category: field(name: "Category") { value } amount: field(name: "Amount") { value } day: field(name: "Day") { value } } } } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Footer"

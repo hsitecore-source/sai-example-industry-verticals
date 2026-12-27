@@ -20,7 +20,7 @@ SharedFields:
         children { results { id question: field(name: "Question") { jsonValue } answer: field(name: "Answer") { jsonValue } topic: field(name: "Topic") { jsonValue } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Questions"

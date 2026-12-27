@@ -20,7 +20,7 @@ SharedFields:
         children { results { id label: field(name: "Label") { jsonValue } unit: field(name: "Unit") { jsonValue } values: field(name: "Values") { jsonValue } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Key Figures"

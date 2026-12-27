@@ -21,7 +21,7 @@ SharedFields:
         loans: field(name: "Loans") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } summary: field(name: "Summary") { value } rateAE: field(name: "RateAE") { value } rateEG: field(name: "RateEG") { value } rateSA: field(name: "RateSA") { value } maxMonths: field(name: "MaxMonths") { value } minAmount: field(name: "MinAmount") { value } maxAmount: field(name: "MaxAmount") { value } defaultAmount: field(name: "DefaultAmount") { value } } } } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Theme"

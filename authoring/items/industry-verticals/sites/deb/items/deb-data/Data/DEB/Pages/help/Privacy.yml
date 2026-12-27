@@ -22,9 +22,9 @@ Languages:
       Hint: Text
       Value: |
         This site starts collecting visit data only after you press Accept. It then records pages viewed, the campaign you came from, your device type and your language.
-
+        
         The data goes to SitecoreAI, which uses it to choose the version of a page. Press New visitor in the visitor panel to start again.
-
+        
         Forms go to a demonstration inbox. Please never enter real details.
     - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
       Hint: Headline
@@ -40,9 +40,9 @@ Languages:
       Hint: Text
       Value: |
         يبدأ هذا الموقع بجمع بيانات الزيارة بعد الضغط على قبول فقط. ثم يسجّل الصفحات التي شاهدتها والحملة التي جئت منها ونوع جهازك ولغتك.
-
+        
         تذهب البيانات إلى SitecoreAI ليختار النسخة المناسبة من الصفحة. اضغط زائر جديد في لوحة الزائر للبدء من جديد.
-
+        
         تذهب النماذج إلى صندوق بريد توضيحي. من فضلك لا تُدخل بيانات حقيقية.
     - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
       Hint: Headline

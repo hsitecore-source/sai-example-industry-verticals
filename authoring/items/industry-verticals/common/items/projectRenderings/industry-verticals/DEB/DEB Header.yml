@@ -22,7 +22,7 @@ SharedFields:
         offers: field(name: "Offers") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } title: field(name: "Title") { value } summary: field(name: "Summary") { value } terms: field(name: "Terms") { value } cta: field(name: "Cta") { value } address: field(name: "Address") { value } countries: field(name: "Countries") { value } start: field(name: "Start") { value } end: field(name: "End") { value } image: field(name: "Image") { jsonValue } } } } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Header"

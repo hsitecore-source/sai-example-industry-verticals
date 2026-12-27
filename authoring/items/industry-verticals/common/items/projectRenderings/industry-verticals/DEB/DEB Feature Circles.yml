@@ -20,7 +20,7 @@ SharedFields:
         children { results { id title: field(name: "Title") { jsonValue } text: field(name: "Text") { jsonValue } image: field(name: "Image") { jsonValue } link: field(name: "Link") { jsonValue } } }
       }
     }
-
+    
 - ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
   Hint: Datasource Template
   Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Feature Circles"
