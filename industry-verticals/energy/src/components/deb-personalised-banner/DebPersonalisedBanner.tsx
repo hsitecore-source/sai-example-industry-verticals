@@ -15,14 +15,46 @@ export type DebPersonalisedBannerProps = ComponentProps & {
   };
 };
 
+type Layout = 'default' | 'slim' | 'photo';
+
 /** One message at a time. Page versions and the decision table swap its datasource. */
-export const Default = (props: DebPersonalisedBannerProps): JSX.Element => {
-  const { fields, params } = props;
+const PersonalisedBanner = ({
+  fields,
+  params,
+  layout,
+}: DebPersonalisedBannerProps & { layout: Layout }): JSX.Element => {
   const { offers } = useCatalog();
   if (!fields?.Headline) return <Hint name="DEB Personalised Banner" />;
   const offer = offers.find((item) => item.key === fields.OfferKey?.value?.trim());
+  const tone = fields.Tone?.value?.trim();
+  if (layout === 'slim')
+    return (
+      <Section params={params} tone={tone} id="offer">
+        <div className="deb-slim">
+          <div>
+            <ContentSdkText tag="h2" field={fields.Headline} />
+            {offer && <p className="deb-small">{offer.terms}</p>}
+          </div>
+          <Actions primary={fields.Link} />
+        </div>
+      </Section>
+    );
+  if (layout === 'photo' && fields.Image?.value?.src)
+    return (
+      <Section params={params} tone={tone} id="offer">
+        <div className="deb-poster is-blue">
+          <Picture field={fields.Image} />
+          <div>
+            <ContentSdkText tag="h2" field={fields.Headline} />
+            <ContentSdkText tag="p" className="deb-intro" field={fields.Summary} />
+            {offer && <p className="deb-small">{offer.terms}</p>}
+            <Actions primary={fields.Link} />
+          </div>
+        </div>
+      </Section>
+    );
   return (
-    <Section params={params} tone={fields.Tone?.value?.trim()} id="offer">
+    <Section params={params} tone={tone} id="offer">
       <div className="deb-pair">
         <Picture field={fields.Image} className="deb-photo" />
         <div>
@@ -39,3 +71,15 @@ export const Default = (props: DebPersonalisedBannerProps): JSX.Element => {
     </Section>
   );
 };
+
+export const Default = (props: DebPersonalisedBannerProps): JSX.Element => (
+  <PersonalisedBanner {...props} layout="default" />
+);
+/** Headline, terms and button in one low bar, no photo */
+export const SlimBar = (props: DebPersonalisedBannerProps): JSX.Element => (
+  <PersonalisedBanner {...props} layout="slim" />
+);
+/** Wide photo with the text on its blue side */
+export const FullPhoto = (props: DebPersonalisedBannerProps): JSX.Element => (
+  <PersonalisedBanner {...props} layout="photo" />
+);
