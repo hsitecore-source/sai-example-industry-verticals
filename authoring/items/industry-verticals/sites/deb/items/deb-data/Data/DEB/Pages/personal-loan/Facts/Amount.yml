@@ -33,7 +33,7 @@ Languages:
     Fields:
     - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
       Hint: AE
-      Value: "AED 20,000 to 500,000"
+      Value: "من AED 20,000 إلى 500,000"
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: "20270101T080000Z"
@@ -42,7 +42,7 @@ Languages:
       Value: "المبلغ"
     - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
       Hint: EG
-      Value: "EGP 100,000 to 2,500,000"
+      Value: "من EGP 100,000 إلى 2,500,000"
     - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
       Hint: SA
-      Value: "SAR 20,000 to 500,000"
+      Value: "من SAR 20,000 إلى 500,000"

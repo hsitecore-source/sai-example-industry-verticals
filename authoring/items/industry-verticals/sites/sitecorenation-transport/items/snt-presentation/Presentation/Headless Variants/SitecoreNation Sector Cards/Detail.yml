@@ -2,7 +2,11 @@
 ID: "2729b349-eced-4ca4-8e28-3b756de822f7"
 Parent: "3c066221-cd99-4639-b7c7-ca4572154af2"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNationSectorCards/Detail"
+Path: "/sitecore/content/industry-verticals/sitecorenation-transport/Presentation/Headless Variants/SitecoreNation Sector Cards/Detail"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: 200
 Languages:
 - Language: "en"
   Versions:
