@@ -1,21 +1,21 @@
 ---
-ID: "cdbf613d-40d4-53af-993c-c84edeef5957"
-Parent: "9dd16d08-e7c5-58dc-a7c5-292fced8a328"
+ID: "3a4d078c-c104-5a51-82a3-a63cb9169907"
+Parent: "b5512f14-4ee5-57fa-ac2c-497084855cc8"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebStoryPanel/Overlay"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Feature Circles/Rows"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 200
+  Value: 300
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{8D0CE9CF-B1EC-56B4-9245-B4D0D8396BAD}\" />"
+  Value: "<image mediaid=\"{048DA0DD-2868-5291-BE16-3EC421EDE760}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Overlay, needs a photo"
+    Value: "Rows"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "نص فوق الصورة"
+    Value: "صفوف"
   Versions:
   - Version: 1
     Fields:

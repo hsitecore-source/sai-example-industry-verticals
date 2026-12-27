@@ -1,21 +1,21 @@
 ---
-ID: "848ddb7b-3a31-51ba-9a0c-8954a66c0841"
-Parent: "b5512f14-4ee5-57fa-ac2c-497084855cc8"
+ID: "3d3809a7-a8a9-566b-964f-4dc7eb93f7df"
+Parent: "81202e57-2a3c-595c-8369-9cf0a1773245"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebFeatureCircles/Default"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Steps/Dial"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 100
+  Value: 300
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{6EEDE90D-AD01-50C5-A934-3D6E4F676E3F}\" />"
+  Value: "<image mediaid=\"{1261DA7A-6A6E-5B29-AA2B-816617F5657E}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Circles"
+    Value: "Dial"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "دوائر"
+    Value: "القرص"
   Versions:
   - Version: 1
     Fields:

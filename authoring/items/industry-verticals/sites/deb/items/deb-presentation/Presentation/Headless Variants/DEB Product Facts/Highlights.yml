@@ -1,21 +1,21 @@
 ---
-ID: "272d8368-311f-5ffb-a158-ef2ea591b132"
-Parent: "d86c2c66-299e-5846-9cd7-cc4377f68186"
+ID: "4943c218-4df6-5248-8675-31119fdba8c9"
+Parent: "fe184db3-91ba-55af-aa7a-6bddd34fb58e"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebPageHero/FullPhoto"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Product Facts/Highlights"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 200
+  Value: 300
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{7F13BD2A-130D-544C-838E-254A9D65FC5A}\" />"
+  Value: "<image mediaid=\"{A267ADB9-ABD8-5900-A921-4B2387C874E6}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Full photo"
+    Value: "Highlights"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "صورة كاملة"
+    Value: "أبرز الأرقام"
   Versions:
   - Version: 1
     Fields:

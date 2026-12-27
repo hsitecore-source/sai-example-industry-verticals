@@ -1,21 +1,21 @@
 ---
-ID: "1f2e3f99-4539-55d1-81c9-db50683b6aaf"
-Parent: "9dd16d08-e7c5-58dc-a7c5-292fced8a328"
+ID: "9902df26-210d-5cb2-a772-54a6a0a967c6"
+Parent: "fe184db3-91ba-55af-aa7a-6bddd34fb58e"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebStoryPanel/Statement"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Product Facts/Default"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 300
+  Value: 100
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{C1D96428-AEC1-51FE-A97C-BCA7C50A30AB}\" />"
+  Value: "<image mediaid=\"{129229D8-6C80-5D1A-BDA9-4910831142F1}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Statement, no photo"
+    Value: "Table"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "عنوان كبير بلا صورة"
+    Value: "جدول"
   Versions:
   - Version: 1
     Fields:

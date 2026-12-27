@@ -1,21 +1,21 @@
 ---
-ID: "a4580d32-0310-5521-847b-08e51f73c9b0"
-Parent: "81202e57-2a3c-595c-8369-9cf0a1773245"
+ID: "ebd0c1fe-7bbb-52a4-bfc1-87af3642c24a"
+Parent: "b5512f14-4ee5-57fa-ac2c-497084855cc8"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebSteps/Timeline"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Feature Circles/Cards"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 200
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{0C36EA99-87A0-52E3-95B2-15499BC760D6}\" />"
+  Value: "<image mediaid=\"{2D3D858A-CBEC-56E4-A1C7-E4DD93AB1978}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Timeline"
+    Value: "Cards"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "خط زمني"
+    Value: "بطاقات"
   Versions:
   - Version: 1
     Fields:

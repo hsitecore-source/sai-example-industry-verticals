@@ -1,21 +1,21 @@
 ---
-ID: "9645ffee-11e9-5285-bbea-dab3a9a7cdd1"
-Parent: "d86c2c66-299e-5846-9cd7-cc4377f68186"
+ID: "a4580d32-0310-5521-847b-08e51f73c9b0"
+Parent: "81202e57-2a3c-595c-8369-9cf0a1773245"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebPageHero/Centred"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Steps/Timeline"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 300
+  Value: 200
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{5FE7CEA3-8542-5C43-8393-11D99AC86CB9}\" />"
+  Value: "<image mediaid=\"{0C36EA99-87A0-52E3-95B2-15499BC760D6}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Centred, no photo"
+    Value: "Timeline"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "في الوسط بلا صورة"
+    Value: "خط زمني"
   Versions:
   - Version: 1
     Fields:

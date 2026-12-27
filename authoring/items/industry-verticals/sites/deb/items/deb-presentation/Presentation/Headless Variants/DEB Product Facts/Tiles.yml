@@ -1,21 +1,21 @@
 ---
-ID: "e2dcb14d-5aa5-5fb0-aa2e-4f557fb93485"
-Parent: "d86c2c66-299e-5846-9cd7-cc4377f68186"
+ID: "7174c1ef-0fc4-52eb-90cb-e19fc3a7cc2c"
+Parent: "fe184db3-91ba-55af-aa7a-6bddd34fb58e"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebPageHero/Default"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Product Facts/Tiles"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 100
+  Value: 200
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{58034393-9F9B-51FB-B1DF-8C1537F6D8ED}\" />"
+  Value: "<image mediaid=\"{EC1AFE0D-7586-5822-94AC-3B28B720F0DB}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Photo beside text"
+    Value: "Tiles"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "صورة بجانب النص"
+    Value: "مربعات"
   Versions:
   - Version: 1
     Fields:

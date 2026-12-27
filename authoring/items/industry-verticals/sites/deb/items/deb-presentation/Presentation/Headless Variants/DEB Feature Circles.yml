@@ -1,8 +1,8 @@
 ---
-ID: "fe184db3-91ba-55af-aa7a-6bddd34fb58e"
+ID: "b5512f14-4ee5-57fa-ac2c-497084855cc8"
 Parent: "ac6a549c-7ebe-5611-af8c-36fb86ce49cd"
 Template: "49c111d0-6867-4798-a724-1f103166e6e9"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebProductFacts"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Feature Circles"
 SharedFields:
 - ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
   Hint: __Icon

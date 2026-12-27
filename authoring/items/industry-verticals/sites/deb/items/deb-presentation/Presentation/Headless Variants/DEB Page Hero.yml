@@ -1,8 +1,8 @@
 ---
-ID: "81202e57-2a3c-595c-8369-9cf0a1773245"
+ID: "d86c2c66-299e-5846-9cd7-cc4377f68186"
 Parent: "ac6a549c-7ebe-5611-af8c-36fb86ce49cd"
 Template: "49c111d0-6867-4798-a724-1f103166e6e9"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebSteps"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Page Hero"
 SharedFields:
 - ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
   Hint: __Icon

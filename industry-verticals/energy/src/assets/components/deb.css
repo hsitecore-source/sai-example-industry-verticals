@@ -1019,7 +1019,8 @@ header:has(.deb-header) {
 .deb-poster::before {
   content: '';
   position: absolute;
-  inset: 0;
+  /* 1px wider on each side, or a thin line of photo can show at some widths */
+  inset: 0 -1px;
   background: linear-gradient(
     to right,
     var(--deb-blue) 0,
@@ -1134,6 +1135,11 @@ header:has(.deb-header) {
 }
 .deb-alternate li:not(:has(img)) p {
   margin-top: 0;
+}
+
+:is(.deb-tiles, .deb-alternate) .deb-link {
+  display: flex;
+  width: fit-content;
 }
 
 /* Product Facts: Tiles and Highlights */
@@ -1370,7 +1376,7 @@ header:has(.deb-header) {
 }
 .deb-poster::before {
   z-index: 1;
-  inset-inline-start: 32%;
+  inset-inline-start: calc(32% - 1px);
 }
 .deb-poster > div {
   position: relative;

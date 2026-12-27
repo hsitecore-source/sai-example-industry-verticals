@@ -2,7 +2,7 @@
 ID: "445fe025-c0ec-5837-9f7b-94eab5dff28f"
 Parent: "ac6a549c-7ebe-5611-af8c-36fb86ce49cd"
 Template: "49c111d0-6867-4798-a724-1f103166e6e9"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebPersonalisedBanner"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Personalised Banner"
 SharedFields:
 - ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
   Hint: __Icon

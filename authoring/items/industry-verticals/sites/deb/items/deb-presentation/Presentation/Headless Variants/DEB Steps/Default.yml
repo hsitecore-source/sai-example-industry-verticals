@@ -1,21 +1,21 @@
 ---
-ID: "9902df26-210d-5cb2-a772-54a6a0a967c6"
-Parent: "fe184db3-91ba-55af-aa7a-6bddd34fb58e"
+ID: "688605ea-1ce0-5ec5-b3ca-48fc689da895"
+Parent: "81202e57-2a3c-595c-8369-9cf0a1773245"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebProductFacts/Default"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Steps/Default"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
   Value: 100
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{129229D8-6C80-5D1A-BDA9-4910831142F1}\" />"
+  Value: "<image mediaid=\"{B78238C9-F379-5278-BC55-D1EE6EA83E43}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Table"
+    Value: "Steps in a row"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "جدول"
+    Value: "خطوات متجاورة"
   Versions:
   - Version: 1
     Fields:

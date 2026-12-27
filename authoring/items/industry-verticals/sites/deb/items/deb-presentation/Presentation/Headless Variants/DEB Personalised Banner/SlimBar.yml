@@ -1,21 +1,21 @@
 ---
-ID: "62519dc7-b59c-5cda-8e57-9229da5f8a4b"
+ID: "f3d3fe28-f41f-5f3f-b843-eee9d706ffb3"
 Parent: "445fe025-c0ec-5837-9f7b-94eab5dff28f"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebPersonalisedBanner/Default"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Personalised Banner/SlimBar"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 100
+  Value: 200
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{801D47DD-777C-50EC-AF16-5A6270BC627B}\" />"
+  Value: "<image mediaid=\"{4ED3783D-F60A-5352-82D7-59B4779474BF}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Photo beside text"
+    Value: "Slim bar"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "صورة بجانب النص"
+    Value: "شريط رفيع"
   Versions:
   - Version: 1
     Fields:

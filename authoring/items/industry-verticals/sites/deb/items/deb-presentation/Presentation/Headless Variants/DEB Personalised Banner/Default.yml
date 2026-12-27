@@ -1,21 +1,21 @@
 ---
-ID: "3d3809a7-a8a9-566b-964f-4dc7eb93f7df"
-Parent: "81202e57-2a3c-595c-8369-9cf0a1773245"
+ID: "62519dc7-b59c-5cda-8e57-9229da5f8a4b"
+Parent: "445fe025-c0ec-5837-9f7b-94eab5dff28f"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebSteps/Dial"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Personalised Banner/Default"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 300
+  Value: 100
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{1261DA7A-6A6E-5B29-AA2B-816617F5657E}\" />"
+  Value: "<image mediaid=\"{801D47DD-777C-50EC-AF16-5A6270BC627B}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Dial"
+    Value: "Photo beside text"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "القرص"
+    Value: "صورة بجانب النص"
   Versions:
   - Version: 1
     Fields:

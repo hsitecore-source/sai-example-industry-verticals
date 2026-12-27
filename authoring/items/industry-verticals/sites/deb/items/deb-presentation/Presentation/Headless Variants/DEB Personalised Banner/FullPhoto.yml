@@ -1,21 +1,21 @@
 ---
-ID: "603fa2b1-c468-5500-bbbb-8dc0b754765e"
-Parent: "9dd16d08-e7c5-58dc-a7c5-292fced8a328"
+ID: "39c70a8f-0718-5454-83d0-c06bbf66bcbe"
+Parent: "445fe025-c0ec-5837-9f7b-94eab5dff28f"
 Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
-Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DebStoryPanel/Default"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/DEB Personalised Banner/FullPhoto"
 SharedFields:
 - ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
   Hint: __Sortorder
-  Value: 100
+  Value: 300
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
-  Value: "<image mediaid=\"{1E5FFE64-91B1-5B5D-AAEB-6746192CCBC2}\" />"
+  Value: "<image mediaid=\"{FCA2B5D4-9144-5D5F-AB9D-03FC7F2C8B53}\" />"
 Languages:
 - Language: "en"
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "Photo beside text"
+    Value: "Full photo"
   Versions:
   - Version: 1
     Fields:
@@ -26,7 +26,7 @@ Languages:
   Fields:
   - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
     Hint: __Display name
-    Value: "صورة بجانب النص"
+    Value: "صورة كاملة"
   Versions:
   - Version: 1
     Fields:
