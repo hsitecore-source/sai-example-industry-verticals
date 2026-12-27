@@ -1,0 +1,69 @@
+---
+ID: "cff84019-a1b6-5b32-899b-4af13a312b42"
+Parent: "4a628bc5-b9a9-5306-9ed6-c9a2830d5256"
+Template: "a25bf234-a9e8-5486-9e9e-3d2cb82a5b19"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Cards/Cashback card"
+SharedFields:
+- ID: "08acecd5-6415-586d-a977-f0f02665eaae"
+  Hint: FeeSA
+  Value: "0"
+- ID: "36807d00-df88-5a4e-8e2e-296a4c947435"
+  Hint: Cashback
+  Value: "5"
+- ID: "3db7fa35-1343-5838-a996-1715590aab4e"
+  Hint: FeeAE
+  Value: "0"
+- ID: "68486a0a-68f5-5936-adea-0af4b7d1958e"
+  Hint: Image
+  Value: "<image mediaid=\"{386C2D1D-82C0-5FD7-9DC5-DAA9F3140052}\" alt=\"\" />"
+- ID: "9075f13e-51ac-51f9-b3ed-509e686d497c"
+  Hint: Points
+  Value: "0"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "ca999dd6-000f-5046-8dab-a3607ba27528"
+  Hint: Key
+  Value: "cashback-card"
+- ID: "d57fded2-d5a6-5644-8b74-602ef21b385b"
+  Hint: Tone
+  Value: "lilac"
+- ID: "d88a3bc4-e324-53b6-bf0c-00752ba9929c"
+  Hint: FeeEG
+  Value: "0"
+- ID: "f083de13-ae6e-5228-b38f-d4b2245022c3"
+  Hint: Lounge
+  Value: "0"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4207c914-44ae-5633-a4b1-ab7418668547"
+      Hint: Name
+      Value: "Cashback card"
+    - ID: "4820d567-6b00-5d0d-a916-296e3485065f"
+      Hint: BestFor
+      Value: "Everyday shopping"
+    - ID: "6ada4ed0-49c2-5c45-9302-8698c6f78ffc"
+      Hint: Benefit
+      Value: "5% back on shopping, up to a monthly limit."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4207c914-44ae-5633-a4b1-ab7418668547"
+      Hint: Name
+      Value: "بطاقة الاسترداد النقدي"
+    - ID: "4820d567-6b00-5d0d-a916-296e3485065f"
+      Hint: BestFor
+      Value: "مشتريات كل يوم"
+    - ID: "6ada4ed0-49c2-5c45-9302-8698c6f78ffc"
+      Hint: Benefit
+      Value: "استرداد 5% من مشترياتك حتى حد شهري."

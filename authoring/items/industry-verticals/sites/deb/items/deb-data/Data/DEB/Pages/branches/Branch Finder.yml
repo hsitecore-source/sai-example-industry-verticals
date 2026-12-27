@@ -1,0 +1,36 @@
+---
+ID: "fe7e6b99-917a-59b2-b7b5-9006e68ce81f"
+Parent: "08a42b19-fda6-5612-a183-722751ab03b1"
+Template: "e1a3d217-93fe-52b3-8450-fe06201a7dc2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/branches/Branch Finder"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "Choose what you need. Addresses are invented."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "Find a branch"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "اختر ما تحتاجه. العناوين تخيّلية."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "ابحث عن فرع"

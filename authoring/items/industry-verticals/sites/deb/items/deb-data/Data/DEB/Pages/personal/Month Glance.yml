@@ -1,0 +1,42 @@
+---
+ID: "a27a2001-af72-587b-aac7-7c0cafa8c9e0"
+Parent: "27aaab1c-ffdf-58ce-a8ed-81d326caa799"
+Template: "e1a3d217-93fe-52b3-8450-fe06201a7dc2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal/Month Glance"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "A sample month of an invented customer."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "Know where the money went"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"Open the sample dashboard\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "شهر توضيحي لعميل تخيّلي."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "اعرف أين ذهبت أموالك"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"افتح اللوحة التوضيحية\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"

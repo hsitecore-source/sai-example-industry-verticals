@@ -1,0 +1,45 @@
+---
+ID: "6f3f11df-2d7f-5f78-acab-b6c3f14d8281"
+Parent: "eea98900-5dbd-5c92-9d97-f3b8f0e31ed1"
+Template: "dedf6925-2555-5cca-838c-cd97299fc693"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/loan-application/Form"
+SharedFields:
+- ID: "621913ec-15e9-553e-9a29-08f35ead3a3e"
+  Hint: Kind
+  Value: "loan"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8508f285-0582-57e7-be2e-2ee5a3814ffb"
+      Hint: Title
+      Value: "Start your loan application"
+    - ID: "c7e46223-4f41-5db8-975f-44764bb4b287"
+      Hint: Text
+      Value: "Your plan from the loan page is a good starting point."
+    - ID: "f7925245-916e-5eca-a474-2a9ee3469f5b"
+      Hint: SuccessLink
+      Value: "<link text=\"Application received\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B00004BA-E87F-5AF0-BF35-910F4FFF79CF}\" url=\"/apply/application-received\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8508f285-0582-57e7-be2e-2ee5a3814ffb"
+      Hint: Title
+      Value: "ابدأ طلب القرض"
+    - ID: "c7e46223-4f41-5db8-975f-44764bb4b287"
+      Hint: Text
+      Value: "خطتك من صفحة القروض بداية جيدة."
+    - ID: "f7925245-916e-5eca-a474-2a9ee3469f5b"
+      Hint: SuccessLink
+      Value: "<link text=\"تم استلام الطلب\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B00004BA-E87F-5AF0-BF35-910F4FFF79CF}\" url=\"/apply/application-received\" />"

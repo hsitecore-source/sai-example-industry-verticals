@@ -1,0 +1,17 @@
+---
+ID: "8b287e2f-71b6-5bae-8eb5-56642839c3a2"
+Parent: "6b94858c-b760-5d5b-a9e0-37c5444316b5"
+Template: "6b94858c-b760-5d5b-a9e0-37c5444316b5"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Key Figures/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{96AAADF2-3F57-534F-AC2E-705DB9E62A2B}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

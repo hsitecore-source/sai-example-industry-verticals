@@ -1,0 +1,36 @@
+---
+ID: "79dd6f92-2c8c-5286-ac22-47874a65b9ca"
+Parent: "87ead1f9-9f52-567f-b70d-8c8dccbbac16"
+Template: "e6b253b5-e9a6-501b-8ba9-3ac404a50ae1"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal-loan/Steps/Send the form"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "With made-up details only."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "Send the form"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "ببيانات غير حقيقية فقط."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "أرسل النموذج"

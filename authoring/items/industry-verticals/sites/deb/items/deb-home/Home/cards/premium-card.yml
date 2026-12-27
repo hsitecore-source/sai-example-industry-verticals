@@ -1,0 +1,60 @@
+---
+ID: "95563ab0-65a5-59e7-a125-a9ba05d5f42a"
+Parent: "ae0df0d8-a205-54ac-978e-76bb21361027"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/cards/premium-card"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{35B49C4D-F988-56A0-977A-1D18D704FD6B}\" p:before=\"*\" s:ds=\"{323427A9-F3DE-58AC-AFDE-F9A3FE47B8C1}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{8AF5F161-904E-5947-A244-21C6C414DB56}\" p:after=\"r[@uid='{35B49C4D-F988-56A0-977A-1D18D704FD6B}']\" s:ds=\"{C1B9B1DC-E42A-52BF-8EEF-ECBA703654B6}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{F6744122-EC73-50CC-87F1-F6156F0CFB9B}\" p:after=\"r[@uid='{8AF5F161-904E-5947-A244-21C6C414DB56}']\" s:ds=\"{30A896A4-082F-535D-B5FA-8F6E0684EDB1}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{E7EE83B7-9D46-5E48-A291-69C3C47CE7D2}\" p:after=\"r[@uid='{F6744122-EC73-50CC-87F1-F6156F0CFB9B}']\" s:ds=\"{74895573-6259-5F48-9069-6D8CC25C5A78}\" s:id=\"{1AFDBEE0-CC4E-57C7-AD7C-27F10C2386D8}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{C6F29407-E001-5815-8A96-71DD664241F2}\" p:after=\"r[@uid='{E7EE83B7-9D46-5E48-A291-69C3C47CE7D2}']\" s:ds=\"{57D128F0-2D60-53D3-A253-16E69A5F62F4}\" s:id=\"{7F6B74BD-A784-50EE-B8F0-B032863780BA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{90BEF0B3-BFE9-53EA-9E1E-74AAA7463AFE}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Premium card | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Premium card"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Premium card | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Triple points on flights, 2% back on shopping and 12 lounge visits a year. Example figures."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{90BEF0B3-BFE9-53EA-9E1E-74AAA7463AFE}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "البطاقة المميزة | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "البطاقة المميزة"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "البطاقة المميزة | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "ثلاثة أضعاف النقاط على الرحلات واسترداد 2% و12 زيارة سنويًا للصالات. أرقام توضيحية."

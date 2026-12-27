@@ -1,0 +1,41 @@
+{
+  "$schema": "../.sitecore/schemas/ModuleFile.schema.json",
+  "namespace": "Project.DEB-Content",
+  "references": [
+    "Project.IndustryVerticals"
+  ],
+  "items": {
+    "includes": [
+      {
+        "name": "deb-media",
+        "path": "/sitecore/media library/Project/industry-verticals/deb/DEB",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "deb-dict",
+        "path": "/sitecore/content/industry-verticals/deb/Dictionary",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "deb-data",
+        "path": "/sitecore/content/industry-verticals/deb/Data",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "deb-home",
+        "path": "/sitecore/content/industry-verticals/deb/Home",
+        "scope": "ItemAndDescendants",
+        "allowedPushOperations": "CreateOnly"
+      },
+      {
+        "name": "deb-presentation",
+        "path": "/sitecore/content/industry-verticals/deb/Presentation",
+        "scope": "DescendantsOnly",
+        "allowedPushOperations": "CreateOnly"
+      }
+    ]
+  }
+}

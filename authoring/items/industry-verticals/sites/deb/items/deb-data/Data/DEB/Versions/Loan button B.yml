@@ -1,0 +1,38 @@
+---
+ID: "1b4dfbe7-1240-5929-9e75-a7efe28b5cdf"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "e1a3d217-93fe-52b3-8450-fe06201a7dc2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Loan button B"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "Example rates for the country you choose."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "Plan your loan"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"See your full plan\" linktype=\"internal\" anchor=\"plan\" querystring=\"\" target=\"\" id=\"{7E815284-07E9-57E6-9A03-12E1F3B1D013}\" url=\"/loans\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "نسب توضيحية للدولة التي تختارها."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "خطط لقرضك"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"شاهد خطتك كاملة\" linktype=\"internal\" anchor=\"plan\" querystring=\"\" target=\"\" id=\"{7E815284-07E9-57E6-9A03-12E1F3B1D013}\" url=\"/loans\" />"

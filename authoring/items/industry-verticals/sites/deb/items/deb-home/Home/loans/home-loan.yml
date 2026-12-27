@@ -1,0 +1,60 @@
+---
+ID: "150cd9cf-c57d-572a-926c-3c924fe91443"
+Parent: "7e815284-07e9-57e6-9a03-12e1f3b1d013"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/loans/home-loan"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1200"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{EC51D7B5-0AA2-5C01-A018-7D94D2D1E56B}\" p:before=\"*\" s:ds=\"{970216B3-9D67-5BD3-B3D2-42FA25039F0C}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{C208A727-7987-519C-A8CF-3EE6B3F9273B}\" p:after=\"r[@uid='{EC51D7B5-0AA2-5C01-A018-7D94D2D1E56B}']\" s:ds=\"{D5E7FAC0-5E51-55D4-BE14-010BC074AEAE}\" s:id=\"{29DB90C9-0289-5EE1-A6C6-48EB9DEB7125}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=planner&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{1D80F440-47DD-569D-BB88-BB0A4AF5BF4E}\" p:after=\"r[@uid='{C208A727-7987-519C-A8CF-3EE6B3F9273B}']\" s:ds=\"{8866051C-2233-566D-947C-230B55ECEBD3}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{0CD2D4DC-26F6-5BCA-9890-4FBD7343746C}\" p:after=\"r[@uid='{1D80F440-47DD-569D-BB88-BB0A4AF5BF4E}']\" s:ds=\"{E07B5514-753B-5998-AA11-91853124E645}\" s:id=\"{CD7F7EBF-5D76-558C-B68E-17B0495E2048}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{B22DBCBB-3B01-5D60-BD3E-52F1D3AD5A02}\" p:after=\"r[@uid='{0CD2D4DC-26F6-5BCA-9890-4FBD7343746C}']\" s:ds=\"{7B061C36-BD90-5A7C-B025-D0E138DB8614}\" s:id=\"{2687D67F-D763-52EE-927A-37B642843826}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=offer&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{95FD17BD-6DFA-5A7A-90D5-07669BC390B6}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Home loan | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Home loan"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Home loan | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Twenty years sounds long. On one dial, you can see every one of them. Example rates."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{95FD17BD-6DFA-5A7A-90D5-07669BC390B6}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "قرض المنزل | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "قرض المنزل"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "قرض المنزل | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "عشرون سنة تبدو طويلة. على قرص واحد تراها كلها. نسب توضيحية."

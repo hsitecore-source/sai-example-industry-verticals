@@ -1,0 +1,48 @@
+---
+ID: "a21cf0ef-9100-5933-ade0-361ef2c66e37"
+Parent: "fb7684b1-7b66-5c2f-9521-e09a9dafc26e"
+Template: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/travel-card/Facts/Points on flights"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "2 for every AED 10"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "Points on flights"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "2 for every EGP 50"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "2 for every SAR 10"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "2 لكل 10 AED"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "النقاط على الرحلات"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "2 لكل 50 EGP"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "2 لكل 10 SAR"

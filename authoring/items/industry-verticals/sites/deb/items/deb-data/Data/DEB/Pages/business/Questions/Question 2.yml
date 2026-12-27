@@ -1,0 +1,39 @@
+---
+ID: "9da6664a-0d95-5cc6-b393-44b90a9041be"
+Parent: "5e4f6582-c8b3-5c63-8aab-401236993e6e"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/business/Questions/Question 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "f097bc5a-b8a8-565b-b6ab-4ed6d01585b8"
+  Hint: Topic
+  Value: "account"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "In this example, companies with up to 50 people in the UAE, Egypt and KSA."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "Which businesses is it for?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "في هذا المثال، الشركات حتى 50 موظفًا في الإمارات ومصر والسعودية."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "لأي الشركات؟"

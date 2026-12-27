@@ -1,0 +1,13 @@
+---
+ID: "374c3a33-dcb2-514d-899b-072e6dd0ae63"
+Parent: "d41507f3-8161-5819-9933-f799056f60b9"
+Template: "d41507f3-8161-5819-9933-f799056f60b9"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB News/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

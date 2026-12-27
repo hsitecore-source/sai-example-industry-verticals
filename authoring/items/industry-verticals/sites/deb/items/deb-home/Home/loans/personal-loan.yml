@@ -1,0 +1,60 @@
+---
+ID: "7f6c6636-bcf9-5bdd-ac1b-cf9bfb8c76bd"
+Parent: "7e815284-07e9-57e6-9a03-12e1f3b1d013"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/loans/personal-loan"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1100"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{794480B5-1406-57DB-B396-F3844F79B6DC}\" p:before=\"*\" s:ds=\"{498CA58C-BFD2-52A1-8805-71B44784DC3D}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{404AC0D7-A4A7-5615-A683-266FA33255C4}\" p:after=\"r[@uid='{794480B5-1406-57DB-B396-F3844F79B6DC}']\" s:ds=\"{9A2D1DF4-E53C-592A-BB90-44AD441F32EA}\" s:id=\"{29DB90C9-0289-5EE1-A6C6-48EB9DEB7125}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=planner&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{EDBD74E6-684C-5555-B2DA-E96CADC49BC1}\" p:after=\"r[@uid='{404AC0D7-A4A7-5615-A683-266FA33255C4}']\" s:ds=\"{CDB15349-D6E1-5FD6-B2E7-EFAD482CB0F1}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{B3064735-A2FF-5A4E-91F2-5872D97F7B2D}\" p:after=\"r[@uid='{EDBD74E6-684C-5555-B2DA-E96CADC49BC1}']\" s:ds=\"{87EAD1F9-9F52-567F-B70D-8C8DCCBBAC16}\" s:id=\"{CD7F7EBF-5D76-558C-B68E-17B0495E2048}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{09311244-5A86-566B-B7FD-31E2A01A23F2}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Personal loan | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Personal loan"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Personal loan | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "A wheel, a kiln, a room of your own. Borrow for the start and see the end from day one. Example rates."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{09311244-5A86-566B-B7FD-31E2A01A23F2}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "القرض الشخصي | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "القرض الشخصي"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "القرض الشخصي | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "عجلة وفرن وغرفة لك وحدك. اقترض للبداية واعرف النهاية من اليوم الأول. نسب توضيحية."

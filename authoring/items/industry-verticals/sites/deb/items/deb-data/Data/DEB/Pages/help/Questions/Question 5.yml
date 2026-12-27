@@ -1,0 +1,39 @@
+---
+ID: "f40faba2-db12-5254-869c-462b3b790567"
+Parent: "6857bdc0-94b0-5ae1-863f-df790d0ec5af"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/help/Questions/Question 5"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+- ID: "f097bc5a-b8a8-565b-b6ab-4ed6d01585b8"
+  Hint: Topic
+  Value: "loans"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "In this example, two working days."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "How long does a loan answer take?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "في هذا المثال، يومَي عمل."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "كم يستغرق الرد على طلب القرض؟"

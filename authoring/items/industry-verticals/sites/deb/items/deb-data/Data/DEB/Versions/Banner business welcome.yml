@@ -1,0 +1,48 @@
+---
+ID: "c803db52-5d1b-5d66-92df-c067a97a3a0c"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Banner business welcome"
+SharedFields:
+- ID: "4d689e01-d6c3-5bff-90f0-2bab99a0caa2"
+  Hint: Image
+  Value: "<image mediaid=\"{34A50B80-CC75-5565-A3C9-440C0D101C66}\" alt=\"\" />"
+- ID: "6aa3dd4f-18c1-5a77-89dc-34187963ebb6"
+  Hint: Tone
+  Value: "white"
+- ID: "823a9f45-80e4-5f95-9041-d44b7af78543"
+  Hint: OfferKey
+  Value: "business-welcome"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "Pay suppliers and staff without counting transfers."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"Ask for a callback\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "Six months of free transfers"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "ادفع للموردين والموظفين دون أن تعدّ التحويلات."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"اطلب مكالمة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "تحويلات مجانية لستة أشهر"

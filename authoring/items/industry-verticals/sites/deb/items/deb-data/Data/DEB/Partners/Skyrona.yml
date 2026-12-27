@@ -1,0 +1,48 @@
+---
+ID: "26596047-52c3-5a1f-869b-2c0b0eeeecd3"
+Parent: "f5920252-f901-5f9d-975a-c6c3021002d5"
+Template: "09b4ffea-1623-563b-bb6c-9525378e6ed9"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Partners/Skyrona"
+SharedFields:
+- ID: "66a8910a-b09b-5678-8121-cc7dbcba465b"
+  Hint: Card
+  Value: "travel-card"
+- ID: "6d01271f-2b3f-5a80-8b4a-ed39f84afd88"
+  Hint: Symbol
+  Value: "<image mediaid=\"{38F251CF-3553-5938-AF9E-088D7D040D2F}\" alt=\"\" />"
+- ID: "7acdc17d-5584-568e-90c9-f453d4aee628"
+  Hint: Key
+  Value: "skyrona"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "e7c5546d-6385-579e-8f54-267fbebf99bd"
+  Hint: Name
+  Value: "Skyrona"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4d6e0c8b-a4bb-5075-a154-59cd4f0fed06"
+      Hint: Type
+      Value: "Airline"
+    - ID: "57e0268a-7f92-5a3f-8d54-94000c390672"
+      Hint: Benefit
+      Value: "Double points on every flight"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4d6e0c8b-a4bb-5075-a154-59cd4f0fed06"
+      Hint: Type
+      Value: "طيران"
+    - ID: "57e0268a-7f92-5a3f-8d54-94000c390672"
+      Hint: Benefit
+      Value: "نقاط مضاعفة على كل رحلة"

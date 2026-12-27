@@ -1,0 +1,30 @@
+---
+ID: "ac044b9f-97e3-5042-b9df-f614160dd48e"
+Parent: "748068aa-214f-5182-a589-f131956b4876"
+Template: "9e1827b4-1eee-560e-a3c0-a8a5bce22e36"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/car-loan/Steps"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "How it goes"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "كيف تسير الأمور"

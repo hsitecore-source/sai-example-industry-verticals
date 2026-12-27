@@ -1,0 +1,17 @@
+---
+ID: "494503be-83d2-5b53-a8f2-fcf9be68ee76"
+Parent: "230e6663-5ed1-5a33-8b16-007cec6581c4"
+Template: "d2a6884c-04d5-4089-a64e-d27ca9d68d4c"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Placeholder Settings/Partial Design/DEB Visitor Panel"
+SharedFields:
+- ID: "7256bdab-1fd2-49dd-b205-cb4873d2917c"
+  Hint: Placeholder Key
+  Value: "sxa-deb-visitor-panel"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261226T080000Z"

@@ -1,0 +1,12 @@
+---
+ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+Parent: "75618f30-9550-5996-b3d6-66568d2d522f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Questions/Data/Title"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

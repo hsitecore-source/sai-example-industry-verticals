@@ -1,0 +1,13 @@
+---
+ID: "230e6663-5ed1-5a33-8b16-007cec6581c4"
+Parent: "bcc346d5-8cd2-570e-bb1b-c942524c5c33"
+Template: "52288e39-7830-4694-b62d-32a54c6ef7ba"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Placeholder Settings/Partial Design"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130446Z"

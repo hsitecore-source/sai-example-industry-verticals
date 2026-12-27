@@ -1,0 +1,45 @@
+---
+ID: "64f252d7-1bd0-5fab-af4d-9f9734c87af3"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Banner continue application"
+SharedFields:
+- ID: "4d689e01-d6c3-5bff-90f0-2bab99a0caa2"
+  Hint: Image
+  Value: "<image mediaid=\"{5D229EEA-A322-562D-B4F7-36A5E4B23461}\" alt=\"\" />"
+- ID: "6aa3dd4f-18c1-5a77-89dc-34187963ebb6"
+  Hint: Tone
+  Value: "white"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "You started an application with us. Pick it up where you stopped, with made-up details."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"Choose an application\" linktype=\"internal\" anchor=\"apply\" querystring=\"\" target=\"\" id=\"{C88782C7-11EC-5900-A925-0C9590A50DC4}\" url=\"/help\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "Your application is waiting"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "بدأت طلبًا معنا. أكمله من حيث توقفت، ببيانات غير حقيقية."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"اختر طلبًا\" linktype=\"internal\" anchor=\"apply\" querystring=\"\" target=\"\" id=\"{C88782C7-11EC-5900-A925-0C9590A50DC4}\" url=\"/help\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "طلبك في انتظارك"

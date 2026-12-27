@@ -1,0 +1,36 @@
+---
+ID: "29a83c91-8c59-5b95-a976-68e67b182c1f"
+Parent: "e81dbb18-0446-56ce-9815-076cb7b154c5"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/e-services/Features/Set a goal"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Set a goal"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "Name it, price it and watch the ring fill."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "حدد هدفًا"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "سمّه وحدد تكلفته وشاهد الحلقة تمتلئ."

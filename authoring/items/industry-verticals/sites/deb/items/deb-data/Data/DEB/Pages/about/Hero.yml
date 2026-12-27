@@ -1,0 +1,39 @@
+---
+ID: "1ddf141b-688c-533e-a513-c4a7681d25d3"
+Parent: "68b4dc47-7356-5d70-949b-351b92d6ff91"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/about/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{E768E41B-BAA4-588A-8D2E-0873FAEF8DC5}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "We argue about circles"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "DEB is an invented bank with one real idea: show people the picture before asking for a signature."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "نختلف كثيرًا على الدوائر"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "DEB بنك تخيّلي بفكرة حقيقية واحدة: اعرض الصورة قبل أن تطلب التوقيع."

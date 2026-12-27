@@ -1,0 +1,12 @@
+---
+ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+Parent: "e476d57e-04f4-53ac-9b81-637c34b9a6ea"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Personalised Banner/Data/Headline"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

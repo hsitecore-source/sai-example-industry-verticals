@@ -1,0 +1,36 @@
+---
+ID: "e6ccf6c8-660a-5c25-885c-bff1b5f67555"
+Parent: "f0660034-99bc-5d04-9acb-5a69ccd2f01a"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/about/Features/Picture first"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Picture first"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "Every product shows its cost or its growth before the form."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "الصورة أولًا"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "يعرض كل منتج تكلفته أو نموه قبل النموذج."

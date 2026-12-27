@@ -1,0 +1,39 @@
+---
+ID: "84e54129-5cf6-5c69-9afe-4f7324bbb4bd"
+Parent: "cd887ac6-8a36-5de1-abf2-a2c8941d2be0"
+Template: "725b3c08-d5f1-5160-9add-9798dffe8907"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Footer"
+SharedFields:
+- ID: "27ec8f79-ac23-502b-8ad5-0b591a977e45"
+  Hint: Logo
+  Value: "<image mediaid=\"{5FA9841F-37C6-5028-B7AC-7208015E5241}\" alt=\"\" />"
+- ID: "d29e159c-23a2-59ae-be12-5b38a3761e26"
+  Hint: Branches
+  Value: "{916A0A7E-1310-5CEB-859F-35AADA8414BF}"
+- ID: "e3213b16-8b8e-5769-9b96-0fe9c594611e"
+  Hint: Transactions
+  Value: "{4FD7EA90-AAA0-5E82-B4F9-8EB2C1B0DD48}"
+- ID: "e92845e5-a4bc-5c51-8a93-29c7fde092b2"
+  Hint: Partners
+  Value: "{F5920252-F901-5F9D-975A-C6C3021002D5}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8ba3ca68-f4ec-50f1-a3aa-4d3d494ce03a"
+      Hint: Notice
+      Value: "Digital Experience Bank is invented for demonstrations. It is not a bank and holds no licence. All products, rates, fees, offers, partners and people are examples."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8ba3ca68-f4ec-50f1-a3aa-4d3d494ce03a"
+      Hint: Notice
+      Value: "بنك التجربة الرقمية فكرة تخيّلية للعروض التوضيحية. ليس بنكًا ولا يحمل أي ترخيص. كل المنتجات والنسب والرسوم والعروض والشركاء والأشخاص أمثلة فقط."

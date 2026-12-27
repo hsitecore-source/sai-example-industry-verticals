@@ -1,0 +1,66 @@
+---
+ID: "3b7c8367-b0a4-500c-a89c-a4c3e48703a1"
+Parent: "a0b96c36-7f46-572b-9a39-25f8a0e3acaf"
+Template: "33e7cb96-0008-5b5a-abc2-264cc404f4c4"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Offers/Savings boost"
+SharedFields:
+- ID: "0b8818ac-9f9a-57f9-bb9e-4c6c9e9fc46d"
+  Hint: Image
+  Value: "<image mediaid=\"{F818D5BE-2569-55FA-A00F-A2D6249EEC28}\" alt=\"\" />"
+- ID: "5b57ccf7-fac4-5908-b5c8-ac8aa6937cef"
+  Hint: Countries
+  Value: "ae,eg,sa"
+- ID: "604aa87d-2944-59ee-b344-206e8b86015b"
+  Hint: Start
+  Value: "2027-01-01"
+- ID: "7dcc856b-e13b-5ff2-86d3-1afa4c3e18bb"
+  Hint: End
+  Value: "2027-06-30"
+- ID: "8e9137e5-2fc9-5ff6-9909-ac6cdd902dbf"
+  Hint: Address
+  Value: "/personal/savings"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "d930c6b4-a5e4-5aad-9182-8ae61adae674"
+  Hint: Key
+  Value: "savings-boost"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "025f2b5a-38c4-5140-ba40-38afb70b22da"
+      Hint: Summary
+      Value: "Save every month and your rate goes up."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5575ef54-dd7d-560c-90c5-5ff00dce381e"
+      Hint: Title
+      Value: "An extra 0.5% for six months"
+    - ID: "8fb0027e-cc72-597d-af7f-7e26bd250e15"
+      Hint: Cta
+      Value: "Start saving"
+    - ID: "da0c749d-2c5c-5bd0-b3cc-ed464cee4ba6"
+      Hint: Terms
+      Value: "One transfer or more every month. The rate is yearly. Example offer, 1 January to 30 June 2027."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "025f2b5a-38c4-5140-ba40-38afb70b22da"
+      Hint: Summary
+      Value: "ادّخر كل شهر وتزيد نسبة العائد."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5575ef54-dd7d-560c-90c5-5ff00dce381e"
+      Hint: Title
+      Value: "0.5% إضافية لمدة ستة أشهر"
+    - ID: "8fb0027e-cc72-597d-af7f-7e26bd250e15"
+      Hint: Cta
+      Value: "ابدأ التوفير"
+    - ID: "da0c749d-2c5c-5bd0-b3cc-ed464cee4ba6"
+      Hint: Terms
+      Value: "بتحويل واحد على الأقل كل شهر. النسبة سنوية. عرض توضيحي من 1 يناير إلى 30 يونيو 2027."

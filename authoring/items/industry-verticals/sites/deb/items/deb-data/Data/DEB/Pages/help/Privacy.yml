@@ -1,0 +1,49 @@
+---
+ID: "b29e491b-4099-53e1-bb23-6d617b00afad"
+Parent: "95c65a36-b1ef-5175-a73f-c8af34689366"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/help/Privacy"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "fd5cbad9-62a7-5aaa-9f68-93e7653f31b2"
+  Hint: Tone
+  Value: "white"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        This site starts collecting visit data only after you press Accept. It then records pages viewed, the campaign you came from, your device type and your language.
+
+        The data goes to SitecoreAI, which uses it to choose the version of a page. Press New visitor in the visitor panel to start again.
+
+        Forms go to a demonstration inbox. Please never enter real details.
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "Privacy and cookies"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        يبدأ هذا الموقع بجمع بيانات الزيارة بعد الضغط على قبول فقط. ثم يسجّل الصفحات التي شاهدتها والحملة التي جئت منها ونوع جهازك ولغتك.
+
+        تذهب البيانات إلى SitecoreAI ليختار النسخة المناسبة من الصفحة. اضغط زائر جديد في لوحة الزائر للبدء من جديد.
+
+        تذهب النماذج إلى صندوق بريد توضيحي. من فضلك لا تُدخل بيانات حقيقية.
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "الخصوصية وملفات الارتباط"

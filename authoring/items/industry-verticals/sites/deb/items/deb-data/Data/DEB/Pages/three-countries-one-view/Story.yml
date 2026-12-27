@@ -1,0 +1,49 @@
+---
+ID: "a7172992-4155-5576-ab0b-cf8af38428f7"
+Parent: "c3f1506e-7c16-548b-983d-e7c85ff97abd"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/three-countries-one-view/Story"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "fd5cbad9-62a7-5aaa-9f68-93e7653f31b2"
+  Hint: Tone
+  Value: "white"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        Our customer Mariam lives in Dubai. Her cousin lives in Cairo, and her brother in Riyadh. All three save for the same family trip.
+
+        Until now, each of them saw a different page. From this week, they see the same dial with their own currency and their own example rate.
+
+        Mariam, her cousin and her brother are invented. The question was real enough: "Can we look at the same thing?"
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "A cousin in Cairo asked a simple question"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        عميلتنا مريم تعيش في دبي، وابنة عمها في القاهرة، وأخوها في الرياض. الثلاثة يدّخرون للرحلة العائلية نفسها.
+
+        حتى الآن كان كل منهم يرى صفحة مختلفة. ابتداءً من هذا الأسبوع يرون القرص نفسه، كل بعملته ونسبته التوضيحية.
+
+        مريم وابنة عمها وأخوها شخصيات تخيّلية. لكن السؤال حقيقي: "هل يمكن أن ننظر إلى الشيء نفسه؟"
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "ابنة عم في القاهرة سألت سؤالًا بسيطًا"

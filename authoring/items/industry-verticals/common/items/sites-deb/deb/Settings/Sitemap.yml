@@ -1,0 +1,17 @@
+---
+ID: "22ae9661-e928-507c-aedb-1c70cd99edae"
+Parent: "d8b2d059-9d40-5057-8229-36235093fc6e"
+Template: "c71d8566-35c8-49b7-a84d-9d176e9cbd05"
+Path: "/sitecore/content/industry-verticals/deb/Settings/Sitemap"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{39E85A50-1AC7-4A65-A7F5-C726259BEC26}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130440Z"

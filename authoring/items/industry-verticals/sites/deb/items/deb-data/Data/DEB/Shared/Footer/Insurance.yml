@@ -1,0 +1,39 @@
+---
+ID: "49a3aec5-3bff-5e66-80ff-ae8282ec00a3"
+Parent: "84e54129-5cf6-5c69-9afe-4f7324bbb4bd"
+Template: "fffc97aa-2a97-5fc2-912c-0cd61694a0bd"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Footer/Insurance"
+SharedFields:
+- ID: "8ec658c8-2541-50cc-87dc-84da98bb6505"
+  Hint: Key
+  Value: "insurance"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "02e30e75-d5c7-5cf4-bc75-f081277ff6b4"
+      Hint: Group
+      Value: "The bank"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"Insurance\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{3327BD8B-888F-540C-B111-E3F576960AA0}\" url=\"/insurance\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "02e30e75-d5c7-5cf4-bc75-f081277ff6b4"
+      Hint: Group
+      Value: "البنك"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"التأمين\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{3327BD8B-888F-540C-B111-E3F576960AA0}\" url=\"/insurance\" />"

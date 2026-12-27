@@ -1,0 +1,24 @@
+---
+ID: "748068aa-214f-5182-a589-f131956b4876"
+Parent: "1f25e9f5-e5d8-56fb-b6fb-5a6ae68ce699"
+Template: "993e83c3-a28f-530c-af7f-8bc67ca197ef"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/car-loan"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

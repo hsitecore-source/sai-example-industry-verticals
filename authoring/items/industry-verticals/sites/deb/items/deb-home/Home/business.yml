@@ -1,0 +1,60 @@
+---
+ID: "1294c21d-712c-5bc9-b4fa-8a7af37d8d95"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/business"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{C497ABE9-6971-56BE-B2DE-76C6CD9B7647}\" p:before=\"*\" s:ds=\"{2DB0773A-5DA5-5671-ACA2-7D192201C131}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{CDC241A1-7956-5AA3-B299-30E553809A6D}\" p:after=\"r[@uid='{C497ABE9-6971-56BE-B2DE-76C6CD9B7647}']\" s:ds=\"{50743944-F42C-501F-8BEB-67D0B166114B}\" s:id=\"{C63FC75D-7B9A-5266-891F-495A115A4575}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=dial&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{3C28C6D6-46F1-5F56-96E6-FEFB4513E22C}\" p:after=\"r[@uid='{CDC241A1-7956-5AA3-B299-30E553809A6D}']\" s:ds=\"{7BEA2E19-9BC1-5FE9-8A3A-6D66CF6B6745}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{95988534-2176-5D4B-80AB-3AB24EB6974E}\" p:after=\"r[@uid='{3C28C6D6-46F1-5F56-96E6-FEFB4513E22C}']\" s:ds=\"{F46733E7-4DF3-5899-A825-1719463E2034}\" s:id=\"{2687D67F-D763-52EE-927A-37B642843826}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=offer&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{7F231126-FD67-551D-B68B-CCEF95710E03}\" p:after=\"r[@uid='{95988534-2176-5D4B-80AB-3AB24EB6974E}']\" s:ds=\"{5E4F6582-C8B3-5C63-8AAB-401236993E6E}\" s:id=\"{D3F8D836-793C-59A4-B37C-1C96126EF41B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{34A50B80-CC75-5565-A3C9-440C0D101C66}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Business banking | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Business"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Business banking | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Accounts, transfers and advice for small businesses. Fictional bank, example figures."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{34A50B80-CC75-5565-A3C9-440C0D101C66}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "خدمات الشركات | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الشركات"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "خدمات الشركات | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "حسابات وتحويلات ومشورة للشركات الصغيرة. بنك تخيّلي وأرقام توضيحية."

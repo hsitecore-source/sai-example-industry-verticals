@@ -56,7 +56,9 @@
     }
   },
   "deployItems": {
-    "modules": ["Project.IndustryVerticals"]
+    "modules": [
+      "Project.IndustryVerticals"
+    ]
   },
   "postActions": {
     "actions": {
@@ -75,7 +77,8 @@
           "Project.Mazda-KSA-Content",
           "Project.Aston-Martin-KSA-Content",
           "Project.SitecoreNation-Transport-Content",
-          "Project.Avercore-Content"
+          "Project.Avercore-Content",
+          "Project.DEB-Content"
         ]
       },
       "warmUpCm": {

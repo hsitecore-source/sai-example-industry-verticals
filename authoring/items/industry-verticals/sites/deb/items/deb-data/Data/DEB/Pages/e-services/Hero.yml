@@ -1,0 +1,45 @@
+---
+ID: "d080d14a-8f2e-5082-8c16-dc7a9d99c949"
+Parent: "2b56b26d-a3f2-5c29-8893-330fe763d307"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/e-services/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{08B2FCBA-6DB4-55C1-8AD8-4027F884AA40}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "The bank, beside the coffee"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"Open the sample dashboard\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "What you spent, what is coming and what you saved. Try it with our invented customer."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "البنك بجانب القهوة"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"افتح اللوحة التوضيحية\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "ما أنفقته وما سيأتي وما ادّخرته. جرّبه مع عميلنا التخيّلي."

@@ -1,0 +1,13 @@
+---
+ID: "0c2e3065-b5d6-5fed-972d-9c7ff69ec936"
+Parent: "dedf6925-2555-5cca-838c-cd97299fc693"
+Template: "dedf6925-2555-5cca-838c-cd97299fc693"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Application Form/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

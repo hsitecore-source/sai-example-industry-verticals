@@ -1,0 +1,42 @@
+---
+ID: "5c9300a0-3428-58a5-9f6e-688d22c39db2"
+Parent: "748068aa-214f-5182-a589-f131956b4876"
+Template: "e1a3d217-93fe-52b3-8450-fe06201a7dc2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/car-loan/Loan Planner"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "Example rates for the country you choose."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "Your plan, month by month"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"Start your application\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "نسب توضيحية للدولة التي تختارها."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "خطتك شهرًا بشهر"
+    - ID: "e10deda3-d9a5-52d2-b416-4dff607dda84"
+      Hint: Link
+      Value: "<link text=\"ابدأ طلبك\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"

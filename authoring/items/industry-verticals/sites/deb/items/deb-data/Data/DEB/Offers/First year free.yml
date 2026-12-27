@@ -1,0 +1,66 @@
+---
+ID: "69b4f3ec-1316-5b41-9d43-74be9f613c2a"
+Parent: "a0b96c36-7f46-572b-9a39-25f8a0e3acaf"
+Template: "33e7cb96-0008-5b5a-abc2-264cc404f4c4"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Offers/First year free"
+SharedFields:
+- ID: "0b8818ac-9f9a-57f9-bb9e-4c6c9e9fc46d"
+  Hint: Image
+  Value: "<image mediaid=\"{5215800A-3DC6-5DF9-981E-F6727BC09E7F}\" alt=\"\" />"
+- ID: "5b57ccf7-fac4-5908-b5c8-ac8aa6937cef"
+  Hint: Countries
+  Value: "ae,eg,sa"
+- ID: "604aa87d-2944-59ee-b344-206e8b86015b"
+  Hint: Start
+  Value: "2027-01-01"
+- ID: "7dcc856b-e13b-5ff2-86d3-1afa4c3e18bb"
+  Hint: End
+  Value: "2027-06-30"
+- ID: "8e9137e5-2fc9-5ff6-9909-ac6cdd902dbf"
+  Hint: Address
+  Value: "/apply/open-account"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "d930c6b4-a5e4-5aad-9182-8ae61adae674"
+  Hint: Key
+  Value: "first-year"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "025f2b5a-38c4-5140-ba40-38afb70b22da"
+      Hint: Summary
+      Value: "Open a current account and pay no monthly fee for 12 months."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5575ef54-dd7d-560c-90c5-5ff00dce381e"
+      Hint: Title
+      Value: "No monthly fee for your first year"
+    - ID: "8fb0027e-cc72-597d-af7f-7e26bd250e15"
+      Hint: Cta
+      Value: "Open an account"
+    - ID: "da0c749d-2c5c-5bd0-b3cc-ed464cee4ba6"
+      Hint: Terms
+      Value: "New current accounts only. Example offer, 1 January to 30 June 2027."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "025f2b5a-38c4-5140-ba40-38afb70b22da"
+      Hint: Summary
+      Value: "افتح حسابًا جاريًا ولا تدفع رسومًا شهرية لمدة 12 شهرًا."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5575ef54-dd7d-560c-90c5-5ff00dce381e"
+      Hint: Title
+      Value: "بلا رسوم شهرية في سنتك الأولى"
+    - ID: "8fb0027e-cc72-597d-af7f-7e26bd250e15"
+      Hint: Cta
+      Value: "افتح حسابًا"
+    - ID: "da0c749d-2c5c-5bd0-b3cc-ed464cee4ba6"
+      Hint: Terms
+      Value: "للحسابات الجارية الجديدة فقط. عرض توضيحي من 1 يناير إلى 30 يونيو 2027."

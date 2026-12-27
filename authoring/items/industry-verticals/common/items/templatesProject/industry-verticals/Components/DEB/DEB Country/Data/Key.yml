@@ -1,0 +1,26 @@
+---
+ID: "5f4642f0-bade-524c-8039-ed8ce867482e"
+Parent: "bf7cc0ba-f0c2-5c88-9f44-e11c7825d857"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Country/Data/Key"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9541e67d-ce8c-4225-803d-33f7f29f09ef"
+      Hint: __Short description
+      Value: "ae, eg or sa"

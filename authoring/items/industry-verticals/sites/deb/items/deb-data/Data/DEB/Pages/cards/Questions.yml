@@ -1,0 +1,30 @@
+---
+ID: "3291aed7-b7fa-56cd-8f85-eda9cf0345c2"
+Parent: "c4bfecb6-8080-509d-8c1a-db7b71826dc2"
+Template: "4e65a918-b7ae-572c-a974-824b542dd91a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/cards/Questions"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "Questions about cards"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "أسئلة عن البطاقات"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

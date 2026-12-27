@@ -1,0 +1,60 @@
+---
+ID: "c88782c7-11ec-5900-a925-0c9590a50dc4"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/help"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "2200"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{FD7F3E79-32FE-58FC-8C1F-798A90A52D57}\" p:before=\"*\" s:ds=\"{3AA19844-9C9C-587D-9082-2DBCB7210399}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{3022012F-7588-5670-95A8-E6524853BE01}\" p:after=\"r[@uid='{FD7F3E79-32FE-58FC-8C1F-798A90A52D57}']\" s:ds=\"{6857BDC0-94B0-5AE1-863F-DF790D0EC5AF}\" s:id=\"{D3F8D836-793C-59A4-B37C-1C96126EF41B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{9B46B1D6-5EE6-5CC4-A781-96B22E36BC0B}\" p:after=\"r[@uid='{3022012F-7588-5670-95A8-E6524853BE01}']\" s:ds=\"{3C59AF71-2476-5E65-8F64-7E4F4F3163E4}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=apply&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{8514F3C6-2883-5CCD-9A13-48EBF50F1A03}\" p:after=\"r[@uid='{9B46B1D6-5EE6-5CC4-A781-96B22E36BC0B}']\" s:ds=\"{B29E491B-4099-53E1-BB23-6D617B00AFAD}\" s:id=\"{D8886C54-D697-5B72-BE11-F74A82B0F04E}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=privacy&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{5D229EEA-A322-562D-B4F7-36A5E4B23461}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Help | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Help"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Help | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Answers about accounts, cards, loans, privacy and this demonstration."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{5D229EEA-A322-562D-B4F7-36A5E4B23461}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "المساعدة | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "المساعدة"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "المساعدة | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "إجابات عن الحسابات والبطاقات والقروض والخصوصية وهذا العرض."

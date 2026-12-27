@@ -1,0 +1,39 @@
+---
+ID: "6478e8d6-24c8-5a7e-8e9d-85f4159940d7"
+Parent: "237e3be3-fe9b-5e71-b6cb-9604787f5584"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/business-account/Story"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "fd5cbad9-62a7-5aaa-9f68-93e7653f31b2"
+  Hint: Tone
+  Value: "lilac"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: "Choose who can look, who can prepare a payment and who can approve it."
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "One view for the owner, another for the accountant"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: "اختر من يطّلع ومن يجهّز الدفعة ومن يوافق عليها."
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "صورة لصاحب العمل وأخرى للمحاسب"

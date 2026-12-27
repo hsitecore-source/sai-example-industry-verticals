@@ -1,0 +1,17 @@
+---
+ID: "f0d32aaf-a4cd-5b84-bf86-dbc9dd2f2f99"
+Parent: "a9d4e0a3-0448-5f65-8df3-bb3b8bf2846a"
+Template: "a9d4e0a3-0448-5f65-8df3-bb3b8bf2846a"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Feature Circles/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{A08BB1E0-ED42-5449-BD0B-EDB75BE78E6F}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

@@ -1,0 +1,22 @@
+---
+ID: "a03f318f-dd4c-5a49-b3ce-e2c57930cc4e"
+Parent: "94003133-6a64-54bb-b559-8d537041ab61"
+Template: "e8e8c94f-4248-43c3-a79f-99fbb49d78e6"
+Path: "/sitecore/content/industry-verticals/deb/Media"
+SharedFields:
+- ID: "de8257d9-43aa-4eff-a2f4-2e9fbbd20e79"
+  Hint: AdditionalChildren
+  Value: |
+    {D0496DF6-AD8B-5BE7-9AA1-FEC7633FDE13}
+    {D6CFA4C3-B639-4C22-BFD9-24F71C3F50D7}
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{A7F39EA2-9018-4622-891D-CB65627E5AF2}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130436Z"

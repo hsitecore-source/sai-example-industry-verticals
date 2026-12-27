@@ -1,0 +1,51 @@
+---
+ID: "381e7f82-dedd-53f6-b8bd-2f66d9c75004"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Dial home buyer"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "home-loan"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{D8089B99-C5B8-5CD0-9E00-C8FDD31E42EE}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"See the home loan\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{150CD9CF-C57D-572A-926C-3C924FE91443}\" url=\"/loans/home-loan\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Twenty years on one dial. See what you still owe at any point before you sign."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "From viewing to keys"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Start your application\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"اكتشف قرض المنزل\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{150CD9CF-C57D-572A-926C-3C924FE91443}\" url=\"/loans/home-loan\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "عشرون سنة على قرص واحد. اعرف المتبقي عليك في أي وقت قبل أن توقّع."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "من المعاينة إلى المفتاح"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"ابدأ طلبك\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"

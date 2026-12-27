@@ -1,0 +1,45 @@
+---
+ID: "5e52ec0a-bc1a-5dd7-8c58-85427913c258"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Card start B"
+SharedFields:
+- ID: "2a79145a-5525-58af-9ec7-c316ec3b1dbb"
+  Hint: CardKey
+  Value: "travel-card"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{FE9F554B-661F-57DD-B725-0D947724DDB5}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "Put the cards side by side"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"Compare all cards\" linktype=\"internal\" anchor=\"compare\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "Fees, points and money back, in one table."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "ضع البطاقات جنبًا إلى جنب"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"قارن كل البطاقات\" linktype=\"internal\" anchor=\"compare\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "الرسوم والنقاط والاسترداد في جدول واحد."

@@ -1,0 +1,36 @@
+---
+ID: "6c19a4a8-f9f5-5711-b994-905d5397b973"
+Parent: "60cf7c15-e36f-5668-b2fc-d08f5093ceef"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/insurance/Features/Home"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Home"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "Water, fire and the things you own."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "المنزل"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "المياه والحريق ومقتنياتك."

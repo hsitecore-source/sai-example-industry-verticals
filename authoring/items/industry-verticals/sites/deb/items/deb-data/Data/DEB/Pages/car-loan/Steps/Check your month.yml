@@ -1,0 +1,36 @@
+---
+ID: "6e747296-0157-5171-9efc-08db41a142ee"
+Parent: "ac044b9f-97e3-5042-b9df-f614160dd48e"
+Template: "e6b253b5-e9a6-501b-8ba9-3ac404a50ae1"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/car-loan/Steps/Check your month"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "Leave room for fuel and insurance."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "Check your month"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "اترك مساحة للوقود والتأمين."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "راجع شهرك"

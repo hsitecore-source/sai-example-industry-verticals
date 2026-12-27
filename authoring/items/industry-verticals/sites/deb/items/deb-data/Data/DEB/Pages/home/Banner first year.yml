@@ -1,0 +1,51 @@
+---
+ID: "f834e625-f8ed-539b-9fe7-a32961d52fb7"
+Parent: "e8154e4b-04eb-5ed2-872b-583f771e801a"
+Template: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/home/Banner first year"
+SharedFields:
+- ID: "4d689e01-d6c3-5bff-90f0-2bab99a0caa2"
+  Hint: Image
+  Value: "<image mediaid=\"{5215800A-3DC6-5DF9-981E-F6727BC09E7F}\" alt=\"\" />"
+- ID: "6aa3dd4f-18c1-5a77-89dc-34187963ebb6"
+  Hint: Tone
+  Value: "white"
+- ID: "823a9f45-80e4-5f95-9041-d44b7af78543"
+  Hint: OfferKey
+  Value: "first-year"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "Open a current account and keep the fee for 12 months."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"Open an account\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "No monthly fee for your first year"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "افتح حسابًا جاريًا واحتفظ بالرسوم لمدة 12 شهرًا."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"افتح حسابًا\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "بلا رسوم شهرية في سنتك الأولى"

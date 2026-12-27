@@ -83,6 +83,32 @@ import * as GridData from 'src/components/grid-conditions/gridData';
 import * as GridConditions from 'src/components/grid-conditions/GridConditions';
 import * as Footer from 'src/components/footer/Footer';
 import * as Features from 'src/components/features/Features';
+import * as DebTheme from 'src/components/deb-theme/DebTheme';
+import * as DebStoryPanel from 'src/components/deb-story-panel/DebStoryPanel';
+import * as DebSteps from 'src/components/deb-steps/DebSteps';
+import * as DebSampleDashboard from 'src/components/deb-sample-dashboard/DebSampleDashboard';
+import * as DebQuestions from 'src/components/deb-questions/DebQuestions';
+import * as DebProductFacts from 'src/components/deb-product-facts/DebProductFacts';
+import * as DebPersonalisedBanner from 'src/components/deb-personalised-banner/DebPersonalisedBanner';
+import * as DebPartnerStrip from 'src/components/deb-partner-strip/DebPartnerStrip';
+import * as DebPageHero from 'src/components/deb-page-hero/DebPageHero';
+import * as DebOfferCards from 'src/components/deb-offer-cards/DebOfferCards';
+import * as DebNewsCards from 'src/components/deb-news-cards/DebNewsCards';
+import * as DebMonthGlance from 'src/components/deb-month-glance/DebMonthGlance';
+import * as DebLoanPlanner from 'src/components/deb-loan-planner/DebLoanPlanner';
+import * as DebKeyFigures from 'src/components/deb-key-figures/DebKeyFigures';
+import * as DebHeader from 'src/components/deb-header/DebHeader';
+import * as DebFooter from 'src/components/deb-footer/DebFooter';
+import * as DebFeatureCircles from 'src/components/deb-feature-circles/DebFeatureCircles';
+import * as DebEligibilityCheck from 'src/components/deb-eligibility-check/DebEligibilityCheck';
+import * as DebDialHero from 'src/components/deb-dial-hero/DebDialHero';
+import * as DebConsentBanner from 'src/components/deb-consent-banner/DebConsentBanner';
+import * as DebCardRange from 'src/components/deb-card-range/DebCardRange';
+import * as DebCardFinder from 'src/components/deb-card-finder/DebCardFinder';
+import * as DebCardCompare from 'src/components/deb-card-compare/DebCardCompare';
+import * as DebCalltoAction from 'src/components/deb-call-to-action/DebCalltoAction';
+import * as DebBranchFinder from 'src/components/deb-branch-finder/DebBranchFinder';
+import * as DebApplicationForm from 'src/components/deb-application-form/DebApplicationForm';
 import * as ContentBlock from 'src/components/content-block/ContentBlock';
 import * as Container from 'src/components/container/Container';
 import * as ColumnSplitter from 'src/components/column-splitter/ColumnSplitter';
@@ -207,6 +233,32 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['GridConditions', { ...GridConditions }],
   ['Footer', { ...Footer }],
   ['Features', { ...Features, componentType: 'client' }],
+  ['DebTheme', { ...DebTheme }],
+  ['DebStoryPanel', { ...DebStoryPanel }],
+  ['DebSteps', { ...DebSteps }],
+  ['DebSampleDashboard', { ...DebSampleDashboard }],
+  ['DebQuestions', { ...DebQuestions }],
+  ['DebProductFacts', { ...DebProductFacts }],
+  ['DebPersonalisedBanner', { ...DebPersonalisedBanner }],
+  ['DebPartnerStrip', { ...DebPartnerStrip }],
+  ['DebPageHero', { ...DebPageHero }],
+  ['DebOfferCards', { ...DebOfferCards }],
+  ['DebNewsCards', { ...DebNewsCards }],
+  ['DebMonthGlance', { ...DebMonthGlance }],
+  ['DebLoanPlanner', { ...DebLoanPlanner }],
+  ['DebKeyFigures', { ...DebKeyFigures }],
+  ['DebHeader', { ...DebHeader }],
+  ['DebFooter', { ...DebFooter }],
+  ['DebFeatureCircles', { ...DebFeatureCircles }],
+  ['DebEligibilityCheck', { ...DebEligibilityCheck }],
+  ['DebDialHero', { ...DebDialHero }],
+  ['DebConsentBanner', { ...DebConsentBanner }],
+  ['DebCardRange', { ...DebCardRange }],
+  ['DebCardFinder', { ...DebCardFinder }],
+  ['DebCardCompare', { ...DebCardCompare }],
+  ['DebCalltoAction', { ...DebCalltoAction }],
+  ['DebBranchFinder', { ...DebBranchFinder }],
+  ['DebApplicationForm', { ...DebApplicationForm }],
   ['ContentBlock', { ...ContentBlock }],
   ['Container', { ...Container }],
   ['ColumnSplitter', { ...ColumnSplitter }],

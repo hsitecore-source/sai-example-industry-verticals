@@ -1,0 +1,36 @@
+---
+ID: "6a2cbc0c-3d77-5315-b312-deafe1f38bb4"
+Parent: "21bfb03a-ea47-548a-9f48-91065e6ff809"
+Template: "e6b253b5-e9a6-501b-8ba9-3ac404a50ae1"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/application-received/Steps/Meet you"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "In a branch or online, as you prefer."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "Meet you"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "في الفرع أو عبر الإنترنت كما تفضّل."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "مقابلتك"

@@ -1,0 +1,30 @@
+---
+ID: "21bfb03a-ea47-548a-9f48-91065e6ff809"
+Parent: "34ecde53-ccc1-5489-b625-3333b8de1609"
+Template: "9e1827b4-1eee-560e-a3c0-a8a5bce22e36"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/application-received/Steps"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "What a real bank would do next"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "ما كان البنك الحقيقي سيفعله"

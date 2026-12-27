@@ -1,0 +1,51 @@
+---
+ID: "d698e006-9d75-57aa-9374-a3a8b607441f"
+Parent: "748068aa-214f-5182-a589-f131956b4876"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/car-loan/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{AD8FBA46-C489-5E3D-8733-6AB81FA51570}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "Take the long way home"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"Start your application\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"
+    - ID: "c2ab664f-084f-559c-856d-1a191d9b614a"
+      Hint: SecondaryLink
+      Value: "<link text=\"See the numbers\" linktype=\"internal\" anchor=\"planner\" querystring=\"\" target=\"\" id=\"{94E009A5-8DAB-5177-80EC-0F573031D0A5}\" url=\"/loans/car-loan\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "For the car that makes the detour worth it."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "خذ الطريق الأطول إلى البيت"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"ابدأ طلبك\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{14B6F96D-1D61-5CC4-B203-7A544E879C2B}\" url=\"/apply/loan-application\" />"
+    - ID: "c2ab664f-084f-559c-856d-1a191d9b614a"
+      Hint: SecondaryLink
+      Value: "<link text=\"شاهد الأرقام\" linktype=\"internal\" anchor=\"planner\" querystring=\"\" target=\"\" id=\"{94E009A5-8DAB-5177-80EC-0F573031D0A5}\" url=\"/loans/car-loan\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "للسيارة التي تجعل الطريق الأطول يستحق."

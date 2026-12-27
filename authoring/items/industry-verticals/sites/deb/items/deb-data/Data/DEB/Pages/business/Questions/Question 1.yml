@@ -1,0 +1,39 @@
+---
+ID: "25c277b2-1f1e-55fd-b41b-5fb1abdc76a1"
+Parent: "5e4f6582-c8b3-5c63-8aab-401236993e6e"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/business/Questions/Question 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "f097bc5a-b8a8-565b-b6ab-4ed6d01585b8"
+  Hint: Topic
+  Value: "demo"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "Nobody. This is a demonstration, and no call is made. A real bank would call within one working day."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "Who calls me back?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "لا أحد. هذا عرض توضيحي ولن يتصل بك أحد. البنك الحقيقي يتصل خلال يوم عمل."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "من سيتصل بي؟"

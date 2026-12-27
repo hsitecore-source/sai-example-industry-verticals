@@ -1,0 +1,43 @@
+---
+ID: "0d7d2f1c-7675-5ec7-bb9f-e7454a673184"
+Parent: "f9c8c712-269d-5868-b917-018f5c1a03ce"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/deb/DEB/partner-wajbino"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/0D7D2F1C76755EC7BB9FE7454A673184.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "cf8d76f3-7bcf-5f58-8f8d-969fd1cbe124"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IldhamJpbm8sIGludmVudGVkIGZvb2QgZGVsaXZlcnkiPjxjaXJjbGUgY3g9IjgwIiBjeT0iODAiIHI9Ijc2IiBmaWxsPSIjMEUxMTY2Ii8+PHBhdGggZD0iTTQwIDk4IEE0MCA0MCAwIDAgMSAxMjAgOTggWiIgZmlsbD0iI0ZGQzJBMyIvPjxjaXJjbGUgY3g9IjgwIiBjeT0iNTEiIHI9IjciIGZpbGw9IiNGRkMyQTMiLz48cGF0aCBkPSJNMzIgMTEyIEgxMjgiIHN0cm9rZT0iI0I5QkVGRiIgc3Ryb2tlLXdpZHRoPSI5IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4=
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 353
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: "image/svg+xml"
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: "svg"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Wajbino, food delivery partner"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Wajbino، شريك توصيل الطعام"

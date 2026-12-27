@@ -1,0 +1,36 @@
+---
+ID: "f2ac15e8-0528-514e-9eaa-bd793ebf499e"
+Parent: "f0660034-99bc-5d04-9acb-5a69ccd2f01a"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/about/Features/Terms in sight"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Terms in sight"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "The terms sit next to the offer, in the same size."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "الشروط أمامك"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "الشروط بجانب العرض وبالحجم نفسه."

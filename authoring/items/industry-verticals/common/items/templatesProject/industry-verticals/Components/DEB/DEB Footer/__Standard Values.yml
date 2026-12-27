@@ -1,0 +1,17 @@
+---
+ID: "a70adde1-6702-5747-a23a-120f1db6c13a"
+Parent: "725b3c08-d5f1-5160-9add-9798dffe8907"
+Template: "725b3c08-d5f1-5160-9add-9798dffe8907"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Footer/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{FFFC97AA-2A97-5FC2-912C-0CD61694A0BD}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

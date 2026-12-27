@@ -1,0 +1,39 @@
+---
+ID: "75ffef4e-e4ce-50b3-a193-d157cc11c253"
+Parent: "e7299bfb-3f67-506d-94de-66a29bc5d53b"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/offers/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "c06d0a40-679e-585a-93a7-ee2c5c24e090"
+  Hint: Compact
+  Value: "1"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "Good things, with the terms beside them"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "Offers change with the country you choose at the top."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "عروض جيدة وشروطها بجانبها"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "تتغير العروض حسب الدولة التي تختارها في الأعلى."

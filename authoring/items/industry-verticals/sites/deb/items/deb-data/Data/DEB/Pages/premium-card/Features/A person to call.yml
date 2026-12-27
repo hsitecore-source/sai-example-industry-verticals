@@ -1,0 +1,36 @@
+---
+ID: "987b30e6-b9b1-51b7-8859-ccc99a505f57"
+Parent: "c1b9b1dc-e42a-52bf-8eef-ecba703654b6"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/premium-card/Features/A person to call"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "A person to call"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "One adviser for you and your family."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "شخص تتصل به"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "مستشار واحد لك ولعائلتك."

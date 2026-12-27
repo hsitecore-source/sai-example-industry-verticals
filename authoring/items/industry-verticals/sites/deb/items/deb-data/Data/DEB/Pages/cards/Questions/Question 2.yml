@@ -1,0 +1,39 @@
+---
+ID: "d8fd255c-bc31-5ffe-a606-2e5b52fd889a"
+Parent: "3291aed7-b7fa-56cd-8f85-eda9cf0345c2"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/cards/Questions/Question 2"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "f097bc5a-b8a8-565b-b6ab-4ed6d01585b8"
+  Hint: Topic
+  Value: "cards"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "In this example, 10,000 points pay for a short return flight with Skyrona."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "What are points worth?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "في هذا المثال، تكفي 10,000 نقطة لرحلة قصيرة ذهابًا وإيابًا مع Skyrona."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "ما قيمة النقاط؟"

@@ -1,0 +1,48 @@
+---
+ID: "a7f905ef-c772-58a4-8c95-aed58fd12d15"
+Parent: "fb7684b1-7b66-5c2f-9521-e09a9dafc26e"
+Template: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/travel-card/Facts/Yearly fee"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "AED 300"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "Yearly fee"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "EGP 1,200"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "SAR 300"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "AED 300"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "الرسوم السنوية"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "EGP 1,200"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "SAR 300"

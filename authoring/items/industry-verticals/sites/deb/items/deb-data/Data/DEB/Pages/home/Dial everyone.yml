@@ -1,0 +1,54 @@
+---
+ID: "3fd5f473-e887-5dea-952b-52cbb5aca103"
+Parent: "e8154e4b-04eb-5ed2-872b-583f771e801a"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/home/Dial everyone"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "savings,loan"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{95E70B97-BD8E-51A1-A502-75646D08C95F}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"Compare cards\" linktype=\"internal\" anchor=\"compare\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Five years on one dial. Each line is a month. Choose what you want to do and turn the dial."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "See your money clearly"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Open an account\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"قارن البطاقات\" linktype=\"internal\" anchor=\"compare\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "خمس سنوات على قرص واحد. كل خط يمثل شهرًا. اختر ما تريد ثم حرّك القرص."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "أموالك بوضوح"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"افتح حسابًا\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"

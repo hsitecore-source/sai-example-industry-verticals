@@ -1,0 +1,42 @@
+---
+ID: "c7950918-4c24-598d-bb09-9cd7190ee1d8"
+Parent: "3c59af71-2476-5e65-8f64-7e4f4f3163e4"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/help/Apply/Card"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"Apply for a card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Card"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "Travel or cashback."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"اطلب بطاقة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "بطاقة"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "سفر أو استرداد نقدي."

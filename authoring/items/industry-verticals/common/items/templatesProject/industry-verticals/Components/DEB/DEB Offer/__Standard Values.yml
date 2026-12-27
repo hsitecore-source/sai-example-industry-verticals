@@ -1,0 +1,13 @@
+---
+ID: "32ce24b4-8b9b-5cfb-a10e-be9024887058"
+Parent: "33e7cb96-0008-5b5a-abc2-264cc404f4c4"
+Template: "33e7cb96-0008-5b5a-abc2-264cc404f4c4"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Offer/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

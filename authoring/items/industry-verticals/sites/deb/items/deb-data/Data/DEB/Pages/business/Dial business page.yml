@@ -1,0 +1,48 @@
+---
+ID: "50743944-f42c-501f-8beb-67d0b166114b"
+Parent: "3ecf3d3c-e4f7-5339-8bd0-d9b6bb33e983"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/business/Dial business page"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "cashflow"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{D7507C10-6D4C-5C8E-BE2C-5328769EAD05}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Sixty days of money in and money out. The gaps show before they hurt."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "Sixty days ahead"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Ask for a callback\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "ستون يومًا من الإيرادات والمصروفات. تظهر الفجوات قبل أن تؤثر عليك."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "ستون يومًا إلى الأمام"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"اطلب مكالمة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"

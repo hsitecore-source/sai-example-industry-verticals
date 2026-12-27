@@ -1,0 +1,39 @@
+---
+ID: "495ec955-360f-5840-a1c3-97f32aedef81"
+Parent: "74147059-1e04-5670-a0bf-442fc3a21a7d"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/loans/Questions/Question 1"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "f097bc5a-b8a8-565b-b6ab-4ed6d01585b8"
+  Hint: Topic
+  Value: "loans"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "Equal monthly payments, with interest on what you still owe."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "How do you calculate the payment?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03c5b0d2-d467-5456-b47f-242f261f4c12"
+      Hint: Answer
+      Value: "أقساط شهرية متساوية، مع فائدة على المبلغ المتبقي."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "f181e586-2e5e-5fb5-8142-044893aeb35b"
+      Hint: Question
+      Value: "كيف تحسبون القسط؟"

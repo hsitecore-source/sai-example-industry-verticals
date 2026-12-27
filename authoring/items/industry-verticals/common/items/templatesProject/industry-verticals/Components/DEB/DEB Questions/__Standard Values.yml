@@ -1,0 +1,17 @@
+---
+ID: "3b9165a7-1e33-5745-b3ea-5af303bb0884"
+Parent: "4e65a918-b7ae-572c-a974-824b542dd91a"
+Template: "4e65a918-b7ae-572c-a974-824b542dd91a"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Questions/__Standard Values"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{4E95A360-2188-5D03-8104-990799C738C2}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

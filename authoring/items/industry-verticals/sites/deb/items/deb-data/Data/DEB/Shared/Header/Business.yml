@@ -1,0 +1,33 @@
+---
+ID: "6e7c33bf-6bb3-5710-bd45-0521cd127d9b"
+Parent: "1490472a-b118-5a08-aed8-facc24900d65"
+Template: "fffc97aa-2a97-5fc2-912c-0cd61694a0bd"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Header/Business"
+SharedFields:
+- ID: "8ec658c8-2541-50cc-87dc-84da98bb6505"
+  Hint: Key
+  Value: "business"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"Business\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{1294C21D-712C-5BC9-B4FA-8A7AF37D8D95}\" url=\"/business\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"الشركات\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{1294C21D-712C-5BC9-B4FA-8A7AF37D8D95}\" url=\"/business\" />"

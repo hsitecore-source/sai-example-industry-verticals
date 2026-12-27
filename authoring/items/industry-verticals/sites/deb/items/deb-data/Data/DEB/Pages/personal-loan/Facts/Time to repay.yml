@@ -1,0 +1,48 @@
+---
+ID: "7413f8f3-9d4e-59ee-a3b1-dbb563b3f398"
+Parent: "cdb15349-d6e1-5fd6-b2e7-efad482cb0f1"
+Template: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal-loan/Facts/Time to repay"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "12 to 60 months"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "Time to repay"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "12 to 60 months"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "12 to 60 months"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "12 إلى 60 شهرًا"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "مدة السداد"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "12 إلى 60 شهرًا"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "12 إلى 60 شهرًا"

@@ -1,0 +1,51 @@
+---
+ID: "092c5888-f766-5e48-b40b-b580146b83c3"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Dial traveller"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "points"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{8E6BBB4A-437E-5E73-A5D0-B40A38EDE180}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"See the travel card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B3F3E4AA-81BC-5CAA-8F42-B596C70FFE3B}\" url=\"/cards/travel-card\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Move the slider to your monthly spending and watch the points add up."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "Every trip counts"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Apply for a card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"اكتشف بطاقة السفر\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B3F3E4AA-81BC-5CAA-8F42-B596C70FFE3B}\" url=\"/cards/travel-card\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "حرّك المؤشر إلى إنفاقك الشهري وشاهد النقاط تتجمع."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "كل رحلة لها قيمة"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"اطلب بطاقة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"

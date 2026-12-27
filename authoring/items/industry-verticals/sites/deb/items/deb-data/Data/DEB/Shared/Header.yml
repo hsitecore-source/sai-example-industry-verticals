@@ -1,0 +1,36 @@
+---
+ID: "1490472a-b118-5a08-aed8-facc24900d65"
+Parent: "cd887ac6-8a36-5de1-abf2-a2c8941d2be0"
+Template: "92211849-aa75-5d42-8aad-1945e4662186"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Header"
+SharedFields:
+- ID: "0a2479e6-d184-5e8a-9318-522476423a33"
+  Hint: Countries
+  Value: "{B829DC75-75BD-55F0-849F-713170744050}"
+- ID: "31635747-e117-5187-a33e-3ac403bdf442"
+  Hint: Offers
+  Value: "{A0B96C36-7F46-572B-9A39-25F8A0E3ACAF}"
+- ID: "718f2718-72ba-513e-8b2e-4849b38c9a89"
+  Hint: Logo
+  Value: "<image mediaid=\"{5FA9841F-37C6-5028-B7AC-7208015E5241}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "e28bf1fe-5f3b-50d8-bef6-6ce53a9198d3"
+      Hint: Cta
+      Value: "<link text=\"Sample dashboard\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "e28bf1fe-5f3b-50d8-bef6-6ce53a9198d3"
+      Hint: Cta
+      Value: "<link text=\"اللوحة التوضيحية\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"

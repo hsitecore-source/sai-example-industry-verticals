@@ -1,0 +1,48 @@
+---
+ID: "73a0813c-7ddc-5346-ba17-6e609ae7caba"
+Parent: "27aaab1c-ffdf-58ce-a8ed-81d326caa799"
+Template: "30a6670e-f869-5de1-b2b3-015fbda01687"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal/Call to Action"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "Three questions are enough to suggest a card."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3d2525c9-2489-58c1-a5f8-725e64b9d32c"
+      Hint: SecondaryLink
+      Value: "<link text=\"Find a branch\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{4C51D8AB-DB3C-55E6-9C71-315C6841854D}\" url=\"/branches\" />"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"Answer three questions\" linktype=\"internal\" anchor=\"finder\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "Not sure where to start?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "ثلاثة أسئلة تكفي لاقتراح بطاقة."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3d2525c9-2489-58c1-a5f8-725e64b9d32c"
+      Hint: SecondaryLink
+      Value: "<link text=\"ابحث عن فرع\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{4C51D8AB-DB3C-55E6-9C71-315C6841854D}\" url=\"/branches\" />"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"أجب عن ثلاثة أسئلة\" linktype=\"internal\" anchor=\"finder\" querystring=\"\" target=\"\" id=\"{AE0DF0D8-A205-54AC-978E-76BB21361027}\" url=\"/cards\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "لا تعرف من أين تبدأ؟"

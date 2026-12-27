@@ -1,0 +1,39 @@
+---
+ID: "25787ce2-8a04-5131-95ad-9267481881f3"
+Parent: "84e54129-5cf6-5c69-9afe-4f7324bbb4bd"
+Template: "fffc97aa-2a97-5fc2-912c-0cd61694a0bd"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Footer/Sample Android app"
+SharedFields:
+- ID: "8ec658c8-2541-50cc-87dc-84da98bb6505"
+  Hint: Key
+  Value: "e-services#dashboard"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "02e30e75-d5c7-5cf4-bc75-f081277ff6b4"
+      Hint: Group
+      Value: "Sample app"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"Sample Android app\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "02e30e75-d5c7-5cf4-bc75-f081277ff6b4"
+      Hint: Group
+      Value: "التطبيق التوضيحي"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9376aca6-f0f0-5150-ba48-1930ecf76954"
+      Hint: Link
+      Value: "<link text=\"تطبيق Android توضيحي\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"

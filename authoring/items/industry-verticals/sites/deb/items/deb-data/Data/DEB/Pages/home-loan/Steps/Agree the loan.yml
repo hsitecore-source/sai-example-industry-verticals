@@ -1,0 +1,36 @@
+---
+ID: "8ea2b374-2fb4-500f-8093-411632109840"
+Parent: "e07b5514-753b-5998-aa11-91853124e645"
+Template: "e6b253b5-e9a6-501b-8ba9-3ac404a50ae1"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/home-loan/Steps/Agree the loan"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "An adviser would check your documents in a branch."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "Agree the loan"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "يراجع المستشار مستنداتك في الفرع."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "اتفق على القرض"

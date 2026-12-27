@@ -1,0 +1,30 @@
+---
+ID: "da787fed-175a-5c84-b2ec-803c3767c24b"
+Parent: "c6692745-370d-5130-8429-12928d4d5dad"
+Template: "9e1827b4-1eee-560e-a3c0-a8a5bce22e36"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/savings/Steps"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "A habit in three steps"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "عادة في ثلاث خطوات"

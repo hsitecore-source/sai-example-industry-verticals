@@ -1,0 +1,57 @@
+---
+ID: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Parent: "94003133-6a64-54bb-b559-8d537041ab61"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{1D5837B7-ECE6-54FB-AE00-FDD499AE56F4}\" p:before=\"*\" s:ds=\"{3FD5F473-E887-5DEA-952B-52CBB5ACA103}\" s:id=\"{C63FC75D-7B9A-5266-891F-495A115A4575}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=dial&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{2F98E1F6-B558-5356-BB49-A82D548A3B94}\" p:after=\"r[@uid='{1D5837B7-ECE6-54FB-AE00-FDD499AE56F4}']\" s:ds=\"{917C4013-3C41-5102-B6D3-138279728B85}\" s:id=\"{7F6B74BD-A784-50EE-B8F0-B032863780BA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{18C9EF4E-C22C-5723-8DCD-A12997F978FC}\" p:after=\"r[@uid='{2F98E1F6-B558-5356-BB49-A82D548A3B94}']\" s:ds=\"{D6E45FA1-8EDE-52B5-9930-94B58DFDA17C}\" s:id=\"{97F6A8EA-8EB1-5574-949A-452E8643F85A}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{46FA451A-C841-51B7-BCF3-17AED1A97E8F}\" p:after=\"r[@uid='{18C9EF4E-C22C-5723-8DCD-A12997F978FC}']\" s:ds=\"{F834E625-F8ED-539B-9FE7-A32961D52FB7}\" s:id=\"{2687D67F-D763-52EE-927A-37B642843826}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=offer&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{59139EE2-1BD7-5E36-BFA1-38ED284AF523}\" p:after=\"r[@uid='{46FA451A-C841-51B7-BCF3-17AED1A97E8F}']\" s:ds=\"{A186DB97-9504-54BE-A92D-90622630D1E3}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{6BCEA4E7-B90F-5E9E-B807-0BCE4CA501A4}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "DEB | See your money clearly"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Home"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "DEB | See your money clearly"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "A fictional bank for demonstrations. See savings, loans and cards as pictures before you decide."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{6BCEA4E7-B90F-5E9E-B807-0BCE4CA501A4}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "DEB | أموالك بوضوح"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الرئيسية"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "DEB | أموالك بوضوح"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "بنك تخيّلي للعروض التوضيحية. شاهد التوفير والقروض والبطاقات كصور قبل أن تقرر."

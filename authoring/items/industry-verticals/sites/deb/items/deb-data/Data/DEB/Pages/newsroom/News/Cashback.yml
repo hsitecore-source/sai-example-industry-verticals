@@ -1,0 +1,45 @@
+---
+ID: "5f157b31-3e83-5059-a5c9-eee8a682b401"
+Parent: "7aab32f2-1c3d-5637-8ddb-8ec3edd4394e"
+Template: "d41507f3-8161-5819-9933-f799056f60b9"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/newsroom/News/Cashback"
+SharedFields:
+- ID: "412fcbad-622d-52c7-8a41-9fde6bc19793"
+  Hint: Date
+  Value: "2027-01-04"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2aeb3a63-da05-5eaa-b578-dcf6bf2a94b4"
+      Hint: Summary
+      Value: "It used to take a quarter. Customers asked, so it changed."
+    - ID: "8cf8cef4-0e9d-5d81-b752-309ae4bfbe11"
+      Hint: Title
+      Value: "Cashback now arrives every month"
+    - ID: "8d625f11-14f8-5597-9ba3-a4044ff508ec"
+      Hint: Link
+      Value: "<link text=\"See the cashback card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{F63755F9-0B3D-59AB-9BD7-EF59DC400E97}\" url=\"/cards/cashback-card\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2aeb3a63-da05-5eaa-b578-dcf6bf2a94b4"
+      Hint: Summary
+      Value: "كان يستغرق ثلاثة أشهر. طلب العملاء التغيير فتغيّر."
+    - ID: "8cf8cef4-0e9d-5d81-b752-309ae4bfbe11"
+      Hint: Title
+      Value: "الاسترداد يصل الآن كل شهر"
+    - ID: "8d625f11-14f8-5597-9ba3-a4044ff508ec"
+      Hint: Link
+      Value: "<link text=\"اكتشف بطاقة الاسترداد النقدي\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{F63755F9-0B3D-59AB-9BD7-EF59DC400E97}\" url=\"/cards/cashback-card\" />"

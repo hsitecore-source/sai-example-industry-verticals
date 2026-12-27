@@ -1,0 +1,42 @@
+---
+ID: "59e00436-6eb9-5704-a046-7fefdeb38614"
+Parent: "702732ca-b360-5981-9959-1f680f8d8eb6"
+Template: "30a6670e-f869-5de1-b2b3-015fbda01687"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/insurance/Call to Action"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "One short form, made-up details only."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"Get a quote\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B9D8D934-0C4E-5072-B93C-A07079AE262D}\" url=\"/apply/insurance-quote\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "Get an example quote"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "نموذج قصير ببيانات غير حقيقية فقط."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"اطلب عرض سعر\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B9D8D934-0C4E-5072-B93C-A07079AE262D}\" url=\"/apply/insurance-quote\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "اطلب عرض سعر توضيحيًا"

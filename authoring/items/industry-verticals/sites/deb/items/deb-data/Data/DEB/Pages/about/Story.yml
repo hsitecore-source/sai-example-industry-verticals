@@ -1,0 +1,45 @@
+---
+ID: "ad92ebfa-fa6a-5b56-9312-714433845e29"
+Parent: "68b4dc47-7356-5d70-949b-351b92d6ff91"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/about/Story"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "fd5cbad9-62a7-5aaa-9f68-93e7653f31b2"
+  Hint: Tone
+  Value: "lilac"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        DEB stands for Digital Experience Bank. It was made for demonstrations of SitecoreAI. It is not a bank, holds no licence and takes no money.
+
+        The products, rates, fees, offers, partners, branches and people are examples. The photos were made with AI, and nobody in them is a customer.
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "This bank does not exist"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: |
+        DEB اختصار لعبارة Digital Experience Bank، أي بنك التجربة الرقمية. صُمم لعروض SitecoreAI التوضيحية. ليس بنكًا ولا يحمل ترخيصًا ولا يستقبل أموالًا.
+
+        المنتجات والنسب والرسوم والعروض والشركاء والفروع والأشخاص أمثلة. الصور مصنوعة بالذكاء الاصطناعي، وليس فيها أي عميل.
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "هذا البنك غير موجود"

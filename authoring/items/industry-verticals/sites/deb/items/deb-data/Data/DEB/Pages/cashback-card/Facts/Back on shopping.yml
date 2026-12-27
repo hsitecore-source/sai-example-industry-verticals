@@ -1,0 +1,48 @@
+---
+ID: "57bfa0d6-8d17-5532-b321-1aae3c000eb1"
+Parent: "8caeeb75-935c-530c-a7e2-4173f7cbfdef"
+Template: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/cashback-card/Facts/Back on shopping"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "5%"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "Back on shopping"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "5%"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "5%"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0ab3fa9f-b2ed-5301-b78d-9ca2798c2a14"
+      Hint: AE
+      Value: "5%"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49b93138-cd86-567d-9ae8-ffd0cc70dc54"
+      Hint: Label
+      Value: "الاسترداد من التسوق"
+    - ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+      Hint: EG
+      Value: "5%"
+    - ID: "8f55b075-a7e8-5dce-a8ca-2cde1f97b66b"
+      Hint: SA
+      Value: "5%"

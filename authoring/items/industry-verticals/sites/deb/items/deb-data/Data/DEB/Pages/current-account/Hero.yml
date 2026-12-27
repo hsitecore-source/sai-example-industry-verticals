@@ -1,0 +1,51 @@
+---
+ID: "97d5f23c-d3e8-5b01-ab62-b3f92155fc55"
+Parent: "609600d6-9e31-5283-88d1-fc68aef0dbaa"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/current-account/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{42961D52-6CE1-5923-9297-EDE3F77C66C5}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "Pay, laugh, move on"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"Open an account\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+    - ID: "c2ab664f-084f-559c-856d-1a191d9b614a"
+      Hint: SecondaryLink
+      Value: "<link text=\"See the fees\" linktype=\"internal\" anchor=\"facts\" querystring=\"\" target=\"\" id=\"{6EBF4215-B4FC-5B2D-8FD8-A67A621B8BB1}\" url=\"/personal/current-account\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "An everyday account that stays out of the way until you want to look."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "ادفع واضحك وأكمل يومك"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"افتح حسابًا\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+    - ID: "c2ab664f-084f-559c-856d-1a191d9b614a"
+      Hint: SecondaryLink
+      Value: "<link text=\"اعرف الرسوم\" linktype=\"internal\" anchor=\"facts\" querystring=\"\" target=\"\" id=\"{6EBF4215-B4FC-5B2D-8FD8-A67A621B8BB1}\" url=\"/personal/current-account\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "حساب ليومك لا يشغلك إلا عندما تريد أن تطّلع عليه."

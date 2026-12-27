@@ -1,0 +1,13 @@
+---
+ID: "16413b59-6e33-596e-9b6f-b367f5e61681"
+Parent: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Dial Hero/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

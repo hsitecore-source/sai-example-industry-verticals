@@ -1,0 +1,30 @@
+---
+ID: "9cf87b55-4c15-528c-b8a7-41f12c7ca41f"
+Parent: "27aaab1c-ffdf-58ce-a8ed-81d326caa799"
+Template: "9e1827b4-1eee-560e-a3c0-a8a5bce22e36"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal/Steps"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "400"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "Open an account in three steps"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "739f8f6f-1db4-5854-ad74-c6047e716998"
+      Hint: Title
+      Value: "افتح حسابك في ثلاث خطوات"

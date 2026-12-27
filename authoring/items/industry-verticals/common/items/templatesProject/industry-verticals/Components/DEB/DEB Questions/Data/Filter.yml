@@ -1,0 +1,26 @@
+---
+ID: "31b00bdd-4deb-58cd-8c4c-7688f8f3569d"
+Parent: "75618f30-9550-5996-b3d6-66568d2d522f"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Questions/Data/Filter"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Checkbox"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "be351a73-fcb0-4213-93fa-c302d8ab4f51"
+  Hint: Shared
+  Value: 1
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "9541e67d-ce8c-4225-803d-33f7f29f09ef"
+      Hint: __Short description
+      Value: "Shows the search box"

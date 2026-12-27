@@ -1,0 +1,48 @@
+---
+ID: "2a4082b2-e3aa-5013-a0fe-6229c3853c9c"
+Parent: "c6692745-370d-5130-8429-12928d4d5dad"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/savings/Dial savings page"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "savings"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{3B984E37-836C-5B66-B0C7-F141E549D7EA}\" alt=\"\" />"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Small amounts, every month, for five years. The peach part is what your savings earn."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "Turn five years"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Open an account\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "مبالغ صغيرة كل شهر لخمس سنوات. الجزء الخوخي هو ما تكسبه مدخراتك."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "خمس سنوات بين يديك"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"افتح حسابًا\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{117C301A-7033-59AF-BA80-6D0CB81DB456}\" url=\"/apply/open-account\" />"

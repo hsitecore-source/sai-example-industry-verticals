@@ -1,0 +1,36 @@
+---
+ID: "5780965d-99ac-5efb-b499-5c6985c14608"
+Parent: "44a3385d-5952-546d-a71b-6d84a98b3590"
+Template: "e1a3d217-93fe-52b3-8450-fe06201a7dc2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/partnerships/Partner Strip"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "Any likeness to real companies is unintended."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "Our invented partners"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "8e15b5f7-3800-5393-8349-f07b2be7be70"
+      Hint: Intro
+      Value: "أي تشابه مع شركات حقيقية غير مقصود."
+    - ID: "a60c3354-6a15-53e2-9e78-e67f7185bda5"
+      Hint: Title
+      Value: "شركاؤنا التخيّليون"

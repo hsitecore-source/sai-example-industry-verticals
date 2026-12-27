@@ -1,0 +1,60 @@
+---
+ID: "6ebf4215-b4fc-5b2d-8fd8-a67a621b8bb1"
+Parent: "d701649c-4666-579b-a495-1677eb57ed44"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/personal/current-account"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{86561F10-664C-5179-8B5A-406D09D03262}\" p:before=\"*\" s:ds=\"{97D5F23C-D3E8-5B01-AB62-B3F92155FC55}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{D0903AF9-577E-5B88-9586-AD2B8D1FF25A}\" p:after=\"r[@uid='{86561F10-664C-5179-8B5A-406D09D03262}']\" s:ds=\"{31543C0C-A022-5323-A546-4129A5EAE11E}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{575FD482-74AD-58A1-B501-E0D189D3EDDA}\" p:after=\"r[@uid='{D0903AF9-577E-5B88-9586-AD2B8D1FF25A}']\" s:ds=\"{D691A528-42C8-5BA9-9DA9-B211FF67AEF8}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{FF67F973-94B1-5D93-9D2D-77A2A9CF2D36}\" p:after=\"r[@uid='{575FD482-74AD-58A1-B501-E0D189D3EDDA}']\" s:ds=\"{F834E625-F8ED-539B-9FE7-A32961D52FB7}\" s:id=\"{2687D67F-D763-52EE-927A-37B642843826}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=offer&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{8375C7A0-60FE-5CF0-805B-EE6B44F7189B}\" p:after=\"r[@uid='{FF67F973-94B1-5D93-9D2D-77A2A9CF2D36}']\" s:ds=\"{585210A9-D7F1-5BB1-8865-E4098BA0142F}\" s:id=\"{D3F8D836-793C-59A4-B37C-1C96126EF41B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{42961D52-6CE1-5923-9297-EDE3F77C66C5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Current account | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Current account"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Current account | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "An everyday account with a clear view of money in and money out. Example fees."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{42961D52-6CE1-5923-9297-EDE3F77C66C5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "الحساب الجاري | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الحساب الجاري"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "الحساب الجاري | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "حساب ليومك مع صورة واضحة للإيرادات والمصروفات. رسوم توضيحية."

@@ -1,0 +1,12 @@
+---
+ID: "8cf8cef4-0e9d-5d81-b752-309ae4bfbe11"
+Parent: "0479b4bf-c4ce-5d64-9335-ed36bd1a7022"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB News/Data/Title"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"

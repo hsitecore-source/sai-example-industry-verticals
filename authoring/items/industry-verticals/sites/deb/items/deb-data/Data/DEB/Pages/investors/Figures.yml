@@ -1,0 +1,36 @@
+---
+ID: "6863c402-8bb6-5acd-8271-3578bc7f36f3"
+Parent: "bee5b413-c9b7-5599-a387-9229506f2c5a"
+Template: "6b94858c-b760-5d5b-a9e0-37c5444316b5"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/investors/Figures"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "30f68fa8-6d5b-5e55-a55c-14b4b34a4c68"
+      Hint: Title
+      Value: "Example results, 2022 to 2026"
+    - ID: "6c7b285d-95e9-5c2b-a757-37b17ad5eb4c"
+      Hint: Note
+      Value: "Invented figures for demonstration. DEB has no shares and no shareholders."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "30f68fa8-6d5b-5e55-a55c-14b4b34a4c68"
+      Hint: Title
+      Value: "نتائج توضيحية، 2022 إلى 2026"
+    - ID: "6c7b285d-95e9-5c2b-a757-37b17ad5eb4c"
+      Hint: Note
+      Value: "أرقام تخيّلية للعرض. ليس لدى DEB أسهم ولا مساهمون."

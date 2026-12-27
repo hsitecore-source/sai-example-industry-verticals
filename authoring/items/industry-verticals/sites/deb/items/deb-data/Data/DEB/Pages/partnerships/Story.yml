@@ -1,0 +1,45 @@
+---
+ID: "1d23b678-7a51-50e0-a850-12965f55a93e"
+Parent: "44a3385d-5952-546d-a71b-6d84a98b3590"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/partnerships/Story"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "fd5cbad9-62a7-5aaa-9f68-93e7653f31b2"
+  Hint: Tone
+  Value: "lilac"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "32eeecb3-a8f8-5b3e-9f1c-6631fae6d71e"
+      Hint: Link
+      Value: "<link text=\"Apply for a card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: "The benefit has to fit on one line, work without a code and show up on the same statement."
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "How a partnership earns its place"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "32eeecb3-a8f8-5b3e-9f1c-6631fae6d71e"
+      Hint: Link
+      Value: "<link text=\"اطلب بطاقة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{9B6638AF-F9FF-5741-8D74-13B4D1C38801}\" url=\"/apply/card-application\" />"
+    - ID: "4516a4dc-b708-52ca-ba70-295600d1fb5d"
+      Hint: Text
+      Value: "يجب أن تُكتب الميزة في سطر واحد، وتعمل بلا رمز، وتظهر في كشف الحساب نفسه."
+    - ID: "d0ca9607-d318-53ae-8496-bfa8d05f95a1"
+      Hint: Headline
+      Value: "متى تستحق الشراكة مكانها"

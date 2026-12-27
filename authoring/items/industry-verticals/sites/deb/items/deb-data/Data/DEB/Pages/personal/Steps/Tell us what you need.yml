@@ -1,0 +1,36 @@
+---
+ID: "5e5b74cf-725b-56f0-bb14-84f081105d2a"
+Parent: "9cf87b55-4c15-528c-b8a7-41f12c7ca41f"
+Template: "e6b253b5-e9a6-501b-8ba9-3ac404a50ae1"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal/Steps/Tell us what you need"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "Choose the account and the country."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "Tell us what you need"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "2b11748c-f9a0-5215-bba5-f742519be046"
+      Hint: Text
+      Value: "اختر الحساب والدولة."
+    - ID: "bd739a6d-07b3-58ac-865e-9d878bd1257b"
+      Hint: Title
+      Value: "أخبرنا بما تحتاج"

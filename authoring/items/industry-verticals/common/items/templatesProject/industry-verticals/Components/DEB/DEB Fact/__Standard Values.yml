@@ -1,0 +1,13 @@
+---
+ID: "ac44b54b-933d-5d24-833f-43a3b891b309"
+Parent: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Template: "a385b257-e3d8-58ab-8cee-afc27a7f5e4a"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Fact/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

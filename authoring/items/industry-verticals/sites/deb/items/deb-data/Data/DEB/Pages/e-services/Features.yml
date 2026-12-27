@@ -1,0 +1,33 @@
+---
+ID: "e81dbb18-0446-56ce-9815-076cb7b154c5"
+Parent: "2b56b26d-a3f2-5c29-8893-330fe763d307"
+Template: "a9d4e0a3-0448-5f65-8df3-bb3b8bf2846a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/e-services/Features"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+- ID: "fa811f0d-e706-5c18-99a2-091039a2731a"
+  Hint: Tone
+  Value: "white"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "What you can do online"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "ما يمكنك فعله عبر الإنترنت"

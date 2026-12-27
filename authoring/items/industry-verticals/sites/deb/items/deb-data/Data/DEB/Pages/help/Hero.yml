@@ -1,0 +1,45 @@
+---
+ID: "3aa19844-9c9c-587d-9082-2dbcb7210399"
+Parent: "95c65a36-b1ef-5175-a73f-c8af34689366"
+Template: "e4c10a3b-2651-5b48-aa6c-3810f1beef47"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/help/Hero"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "fa8e1ce3-5730-55fa-9b0f-4e204f85c7de"
+  Hint: Image
+  Value: "<image mediaid=\"{5D229EEA-A322-562D-B4F7-36A5E4B23461}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "Sit down, we have time"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"Find a branch\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{4C51D8AB-DB3C-55E6-9C71-315C6841854D}\" url=\"/branches\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "Type a word, or find the person who can explain it."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "3191a77d-025b-5e31-8dea-ce4ac0aa6b05"
+      Hint: Headline
+      Value: "تفضل بالجلوس، فلدينا وقت"
+    - ID: "c209d0ff-2d00-54a0-8052-ba46a6f8c31a"
+      Hint: PrimaryLink
+      Value: "<link text=\"ابحث عن فرع\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{4C51D8AB-DB3C-55E6-9C71-315C6841854D}\" url=\"/branches\" />"
+    - ID: "f9f2cc31-1f80-50df-b835-0bb27f6aafc0"
+      Hint: Summary
+      Value: "اكتب كلمة، أو قابل من يشرح لك."

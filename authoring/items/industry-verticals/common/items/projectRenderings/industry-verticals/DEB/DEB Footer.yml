@@ -1,0 +1,49 @@
+---
+ID: "5bf62649-1e86-5fb8-9699-046184bb182c"
+Parent: "2c926ee9-745c-575b-a959-31c9c1421e21"
+Template: "04646a89-996f-4ee7-878a-ffdbf1f0ef0d"
+Path: "/sitecore/layout/Renderings/Project/industry-verticals/DEB/DEB Footer"
+SharedFields:
+- ID: "037fe404-dd19-4bf7-8e30-4dadf68b27b0"
+  Hint: componentName
+  Value: "DebFooter"
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/window.png"
+- ID: "17bb046a-a32a-41b3-8315-81217947611b"
+  Hint: ComponentQuery
+  Value: |
+    query DEBFooter($datasource: String!, $language: String!) {
+      datasource: item(path: $datasource, language: $language) {
+        id
+        logo: field(name: "Logo") { jsonValue } notice: field(name: "Notice") { jsonValue }
+        children { results { id link: field(name: "Link") { jsonValue } group: field(name: "Group") { jsonValue } key: field(name: "Key") { jsonValue } } }
+        branches: field(name: "Branches") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } city: field(name: "City") { value } address: field(name: "Address") { value } hours: field(name: "Hours") { value } services: field(name: "Services") { value } country: field(name: "Country") { value } } } } } }
+        partners: field(name: "Partners") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } type: field(name: "Type") { value } benefit: field(name: "Benefit") { value } card: field(name: "Card") { value } symbol: field(name: "Symbol") { jsonValue } } } } } }
+        transactions: field(name: "Transactions") { ... on LookupField { targetItem { children { results { key: field(name: "Key") { value } name: field(name: "Name") { value } category: field(name: "Category") { value } amount: field(name: "Amount") { value } day: field(name: "Day") { value } } } } } }
+      }
+    }
+
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Footer"
+- ID: "7d8ae35f-9ed1-43b5-96a2-0a5f040d4e4e"
+  Hint: Open Properties after Add
+  Value: "0"
+- ID: "a77e8568-1ab3-44f1-a664-b7c37ec7810d"
+  Hint: Parameters Template
+  Value: "{C4ED2903-EF83-4E44-BDC0-0559C8BA66B7}"
+- ID: "b5b27af1-25ef-405c-87ce-369b3a004016"
+  Hint: Datasource Location
+  Value: "query:$site/*[@@name='Data']/*[@@templatename='DEB Content Folder']"
+- ID: "e829c217-5e94-4306-9c48-2634b094fdc2"
+  Hint: OtherProperties
+  Value: "IsRenderingsWithDynamicPlaceholders=true"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

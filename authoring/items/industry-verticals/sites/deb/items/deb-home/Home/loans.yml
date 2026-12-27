@@ -1,0 +1,60 @@
+---
+ID: "7e815284-07e9-57e6-9a03-12e1f3b1d013"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/loans"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "1000"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{5CE1584A-94F6-5FB2-902C-E1CFBB71FF2E}\" p:before=\"*\" s:ds=\"{F9559135-F9C0-5C0D-BA4D-9D7A8C6EE23C}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{BE408404-1848-5A3A-8144-8AC9BDFF2968}\" p:after=\"r[@uid='{5CE1584A-94F6-5FB2-902C-E1CFBB71FF2E}']\" s:ds=\"{C94DA18E-651A-511C-A7B6-488BB8E6DAA5}\" s:id=\"{29DB90C9-0289-5EE1-A6C6-48EB9DEB7125}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=planner&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{47868DBE-A1B3-51AD-8F10-6B0CAC24DDCC}\" p:after=\"r[@uid='{BE408404-1848-5A3A-8144-8AC9BDFF2968}']\" s:ds=\"{FDE62989-532B-5E7C-BC62-D405C3E9C395}\" s:id=\"{F7510439-0F8A-58F3-8C19-3C4337AF9969}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=check&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{BCB1FB67-1C83-53DA-945F-FCA4F63A822B}\" p:after=\"r[@uid='{47868DBE-A1B3-51AD-8F10-6B0CAC24DDCC}']\" s:ds=\"{123A02E9-1400-5462-8B3E-12E56B247F5E}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{46BD9C83-563D-5028-8011-AB1CED9C6C96}\" p:after=\"r[@uid='{BCB1FB67-1C83-53DA-945F-FCA4F63A822B}']\" s:ds=\"{74147059-1E04-5670-A0BF-442FC3A21A7D}\" s:id=\"{D3F8D836-793C-59A4-B37C-1C96126EF41B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{6BCEA4E7-B90F-5E9E-B807-0BCE4CA501A4}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Loans: see the full cost | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Loans"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Loans: see the full cost | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Set the amount and the months, and see the monthly payment and full cost. Example rates."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{6BCEA4E7-B90F-5E9E-B807-0BCE4CA501A4}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "القروض: اعرف التكلفة الكاملة | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "القروض"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "القروض: اعرف التكلفة الكاملة | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "حدد المبلغ والمدة واعرف القسط والتكلفة الكاملة. نسب توضيحية."

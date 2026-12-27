@@ -1,0 +1,51 @@
+---
+ID: "73446daf-54ce-5f6e-bba2-b0906b2d93f1"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "fc46c6cf-1929-52a2-9752-8bc1f0da7212"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Dial business"
+SharedFields:
+- ID: "1452f270-32a6-5318-8bec-a1279c893958"
+  Hint: Modes
+  Value: "cashflow"
+- ID: "3f274640-9c9b-50c5-b81e-fb015839e0e2"
+  Hint: Image
+  Value: "<image mediaid=\"{D7507C10-6D4C-5C8E-BE2C-5328769EAD05}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"See business banking\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{1294C21D-712C-5BC9-B4FA-8A7AF37D8D95}\" url=\"/business\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "Sixty days of money in and money out. The gaps show before they hurt."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "Run the business, see the cash"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"Ask for a callback\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "49f265e8-c2c9-5587-b5b0-14edbfb3d5f2"
+      Hint: SecondaryLink
+      Value: "<link text=\"اكتشف خدمات الشركات\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{1294C21D-712C-5BC9-B4FA-8A7AF37D8D95}\" url=\"/business\" />"
+    - ID: "5c9446c4-60cc-5ac4-a39f-fde7e98cc658"
+      Hint: Summary
+      Value: "ستون يومًا من الإيرادات والمصروفات. تظهر الفجوات قبل أن تؤثر عليك."
+    - ID: "d0dff4c2-b94b-593a-8b33-b25c2d51c4ba"
+      Hint: Headline
+      Value: "أدر عملك وراقب السيولة"
+    - ID: "e831e7d2-addc-505f-8458-8d7899fcea9c"
+      Hint: PrimaryLink
+      Value: "<link text=\"اطلب مكالمة\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{2A08FE3F-CF9A-56F5-856E-28E0DC104187}\" url=\"/apply/business-callback\" />"

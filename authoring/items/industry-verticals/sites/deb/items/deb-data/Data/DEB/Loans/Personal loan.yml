@@ -1,0 +1,60 @@
+---
+ID: "7271f52b-5f68-5579-8372-3add01002296"
+Parent: "c78c7cd0-e957-5c27-bca7-9109d441396a"
+Template: "2f484b03-8baf-5541-afce-64c592ac4714"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Loans/Personal loan"
+SharedFields:
+- ID: "4a6f5aaa-d5be-5c01-92b9-c7ffbcf0276a"
+  Hint: RateEG
+  Value: "22"
+- ID: "515a4a1c-9035-5377-936b-2da680e7b5d1"
+  Hint: MaxMonths
+  Value: "60"
+- ID: "5873cdd0-4d2b-5ee3-806d-e7bde52fdd16"
+  Hint: MinAmount
+  Value: "20000"
+- ID: "6af285c0-ad6e-5ed8-8aca-878620e165a8"
+  Hint: DefaultAmount
+  Value: "100000"
+- ID: "817c6a3e-7529-56f7-8981-a2875a349d90"
+  Hint: RateAE
+  Value: "5.9"
+- ID: "b59ae3b6-9c3c-5c45-b566-8e90f7ed08ef"
+  Hint: Key
+  Value: "personal-loan"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "ee8b9ab0-dbfc-557e-ad1a-87fd2da6d4aa"
+  Hint: RateSA
+  Value: "5.5"
+- ID: "ee9504b0-dd79-518c-94c0-47b21f5d1c5b"
+  Hint: MaxAmount
+  Value: "500000"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "b0981471-9127-5e82-a8d6-3b6f3f5cc88a"
+      Hint: Summary
+      Value: "For a plan of your own, repaid over up to 5 years."
+    - ID: "ee8b47a1-d410-5bf3-97f4-bb4b2e950fb8"
+      Hint: Name
+      Value: "Personal loan"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "b0981471-9127-5e82-a8d6-3b6f3f5cc88a"
+      Hint: Summary
+      Value: "لخططك الخاصة، بسداد يصل إلى 5 سنوات."
+    - ID: "ee8b47a1-d410-5bf3-97f4-bb4b2e950fb8"
+      Hint: Name
+      Value: "القرض الشخصي"

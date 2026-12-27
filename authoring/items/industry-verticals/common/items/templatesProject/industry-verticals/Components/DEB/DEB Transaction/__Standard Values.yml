@@ -1,0 +1,13 @@
+---
+ID: "91babdb7-6af7-5d1a-9ff1-5292a54e797c"
+Parent: "9dab31d6-855f-5600-9164-c203b5961116"
+Template: "9dab31d6-855f-5600-9164-c203b5961116"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Transaction/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

@@ -1,0 +1,33 @@
+---
+ID: "6857bdc0-94b0-5ae1-863f-df790d0ec5af"
+Parent: "95c65a36-b1ef-5175-a73f-c8af34689366"
+Template: "4e65a918-b7ae-572c-a974-824b542dd91a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/help/Questions"
+SharedFields:
+- ID: "31b00bdd-4deb-58cd-8c4c-7688f8f3569d"
+  Hint: Filter
+  Value: "1"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "Questions and answers"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "الأسئلة والأجوبة"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

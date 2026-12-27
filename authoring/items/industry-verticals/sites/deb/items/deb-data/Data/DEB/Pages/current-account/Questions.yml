@@ -1,0 +1,30 @@
+---
+ID: "585210a9-d7f1-5bb1-8865-e4098ba0142f"
+Parent: "609600d6-9e31-5283-88d1-fc68aef0dbaa"
+Template: "4e65a918-b7ae-572c-a974-824b542dd91a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/current-account/Questions"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "Questions about the account"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "15602b50-fd53-5e33-ac9d-c393e1d9da72"
+      Hint: Title
+      Value: "أسئلة عن الحساب"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

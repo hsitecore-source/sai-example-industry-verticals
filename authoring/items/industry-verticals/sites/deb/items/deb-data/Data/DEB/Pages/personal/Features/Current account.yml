@@ -1,0 +1,45 @@
+---
+ID: "d253ebae-32c1-53a1-9fa0-0d6d13b62aea"
+Parent: "5ef2583f-e5ae-5a4b-aeba-30979df2ee42"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/personal/Features/Current account"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "e2186026-9b8e-51f9-8115-8b772dd4f6c3"
+  Hint: Image
+  Value: "<image mediaid=\"{42961D52-6CE1-5923-9297-EDE3F77C66C5}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"See the account\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{6EBF4215-B4FC-5B2D-8FD8-A67A621B8BB1}\" url=\"/personal/current-account\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Current account"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "Your salary in, your bills out, and a clear view of both."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"اكتشف الحساب\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{6EBF4215-B4FC-5B2D-8FD8-A67A621B8BB1}\" url=\"/personal/current-account\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "الحساب الجاري"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "راتبك يدخل وفواتيرك تُدفع، والصورة واضحة أمامك."

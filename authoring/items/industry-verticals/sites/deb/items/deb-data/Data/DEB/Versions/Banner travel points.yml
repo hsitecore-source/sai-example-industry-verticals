@@ -1,0 +1,48 @@
+---
+ID: "dc88e40f-9caa-5f81-bd35-05045c969bbc"
+Parent: "b9db9cc9-c22d-500c-953f-f5eb4b93ac54"
+Template: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Versions/Banner travel points"
+SharedFields:
+- ID: "4d689e01-d6c3-5bff-90f0-2bab99a0caa2"
+  Hint: Image
+  Value: "<image mediaid=\"{90BEF0B3-BFE9-53EA-9E1E-74AAA7463AFE}\" alt=\"\" />"
+- ID: "6aa3dd4f-18c1-5a77-89dc-34187963ebb6"
+  Hint: Tone
+  Value: "white"
+- ID: "823a9f45-80e4-5f95-9041-d44b7af78543"
+  Hint: OfferKey
+  Value: "travel-points"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "Book with Skyrona, our airline partner, and pay with the travel card."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"See the travel card\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B3F3E4AA-81BC-5CAA-8F42-B596C70FFE3B}\" url=\"/cards/travel-card\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "Double points on your next three trips"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "64476ba6-7e1b-558e-9a92-f4b73a6a7dd8"
+      Hint: Summary
+      Value: "احجز مع Skyrona، شريكنا في الطيران، وادفع ببطاقة السفر."
+    - ID: "74d0cc6e-ca91-51e7-a0e5-7de71441ca5d"
+      Hint: Link
+      Value: "<link text=\"اكتشف بطاقة السفر\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{B3F3E4AA-81BC-5CAA-8F42-B596C70FFE3B}\" url=\"/cards/travel-card\" />"
+    - ID: "bcb24267-8a67-597c-a8d1-aab1416a4eca"
+      Hint: Headline
+      Value: "نقاط مضاعفة على رحلاتك الثلاث القادمة"

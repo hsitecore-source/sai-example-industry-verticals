@@ -1,0 +1,60 @@
+---
+ID: "0f49d4b8-b96c-5158-9758-836182ad443a"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/about"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "2300"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{0E7CC58F-4383-585A-A799-BB6E1C364C57}\" p:before=\"*\" s:ds=\"{1DDF141B-688C-533E-A513-C4A7681D25D3}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{B028EF1F-908C-51CD-BD60-ED37286704F0}\" p:after=\"r[@uid='{0E7CC58F-4383-585A-A799-BB6E1C364C57}']\" s:ds=\"{AD92EBFA-FA6A-5B56-9312-714433845E29}\" s:id=\"{D8886C54-D697-5B72-BE11-F74A82B0F04E}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{1D71D540-E5B9-5D6B-8D6B-ECC8ACB81021}\" p:after=\"r[@uid='{B028EF1F-908C-51CD-BD60-ED37286704F0}']\" s:ds=\"{F0660034-99BC-5D04-9ACB-5A69CCD2F01A}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{12E24524-9CED-5165-A2E1-2DC30499648F}\" p:after=\"r[@uid='{1D71D540-E5B9-5D6B-8D6B-ECC8ACB81021}']\" s:ds=\"{77A3D566-119F-5C45-8157-EE9CBF46A4BB}\" s:id=\"{AA3519DD-DA71-5279-8677-E0FCA5E48327}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{E768E41B-BAA4-588A-8D2E-0873FAEF8DC5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "About DEB, a fictional bank"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "About"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "About DEB, a fictional bank"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "DEB, Digital Experience Bank, is invented to show what SitecoreAI can do."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{E768E41B-BAA4-588A-8D2E-0873FAEF8DC5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "عن DEB، بنك تخيّلي"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "عن DEB"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "عن DEB، بنك تخيّلي"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "DEB، بنك التجربة الرقمية، فكرة تخيّلية لعرض ما يمكن أن يفعله SitecoreAI."

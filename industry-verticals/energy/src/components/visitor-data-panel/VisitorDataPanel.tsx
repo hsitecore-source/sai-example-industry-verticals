@@ -71,9 +71,9 @@ const takeSnapshot = (): Snapshot => ({
   // Bars fixed to the bottom of the window (cookie banner, compare tray): the button moves above them
   lift: Math.max(
     0,
-    ...[...document.querySelectorAll<HTMLElement>('.sn-consent, .av-consent, .av-tray')].map(
-      (bar) => bar.offsetHeight
-    )
+    ...[
+      ...document.querySelectorAll<HTMLElement>('.sn-consent, .av-consent, .deb-consent, .av-tray'),
+    ].map((bar) => bar.offsetHeight)
   ),
 });
 

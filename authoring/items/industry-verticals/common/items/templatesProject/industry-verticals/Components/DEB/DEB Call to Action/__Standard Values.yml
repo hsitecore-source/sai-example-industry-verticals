@@ -1,0 +1,13 @@
+---
+ID: "2a27a787-29ee-54e1-aaf4-554087147957"
+Parent: "30a6670e-f869-5de1-b2b3-015fbda01687"
+Template: "30a6670e-f869-5de1-b2b3-015fbda01687"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Call to Action/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

@@ -1,0 +1,30 @@
+---
+ID: "7aab32f2-1c3d-5637-8ddb-8ec3edd4394e"
+Parent: "31820f0b-7cb9-523c-a223-00405737469a"
+Template: "be25eca9-551d-560c-bfbc-b4f9387a63c3"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/newsroom/News"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "daddabb8-919b-5e22-8207-7d62624f69e4"
+      Hint: Title
+      Value: "Latest"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "daddabb8-919b-5e22-8207-7d62624f69e4"
+      Hint: Title
+      Value: "الأحدث"

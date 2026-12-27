@@ -1,0 +1,45 @@
+---
+ID: "185213b6-7f0c-56f3-94fe-791a7c0bc919"
+Parent: "123a02e9-1400-5462-8b3e-12e56b247f5e"
+Template: "a08bb1e0-ed42-5449-bd0b-edb75be78e6f"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/loans/Features/Home loan"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "e2186026-9b8e-51f9-8115-8b772dd4f6c3"
+  Hint: Image
+  Value: "<image mediaid=\"{95FD17BD-6DFA-5A7A-90D5-07669BC390B6}\" alt=\"\" />"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"See the home loan\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{150CD9CF-C57D-572A-926C-3C924FE91443}\" url=\"/loans/home-loan\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "Home loan"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "For a home to live in, up to 20 years."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25e36430-6d8b-59ff-b48a-362cab5b6eeb"
+      Hint: Link
+      Value: "<link text=\"اكتشف قرض المنزل\" linktype=\"internal\" anchor=\"\" querystring=\"\" target=\"\" id=\"{150CD9CF-C57D-572A-926C-3C924FE91443}\" url=\"/loans/home-loan\" />"
+    - ID: "3652e67f-7968-528c-be48-c87e264e151f"
+      Hint: Title
+      Value: "قرض المنزل"
+    - ID: "36a14100-e646-57a0-b503-f07ee39e95d4"
+      Hint: Text
+      Value: "لمنزل تسكنه، حتى 20 سنة."

@@ -1,0 +1,57 @@
+---
+ID: "6072fe24-8ea0-5df6-a8a5-56717b738a27"
+Parent: "916a0a7e-1310-5ceb-859f-35aada8414bf"
+Template: "0e320095-6c74-5622-b2e6-6494780572f3"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Branches/Pearl Corner"
+SharedFields:
+- ID: "35cfa2d2-32dc-5279-a1d1-af2613d9e7c7"
+  Hint: Country
+  Value: "ae"
+- ID: "3f649511-6f34-5581-bfd2-94bc4251c8b6"
+  Hint: Key
+  Value: "pearl-corner"
+- ID: "8ffc8823-ee38-5e4c-8d3d-4e41c0573b7e"
+  Hint: Services
+  Value: "account,cash"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d1e8681-b30c-53f0-bf22-2b1bddad314a"
+      Hint: Hours
+      Value: "Monday to Friday, 09:00 to 17:00"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "39e32c72-fc8d-590d-8c35-d36488164fca"
+      Hint: City
+      Value: "Sharjah"
+    - ID: "501e2e21-f44d-5ba4-a637-f855b6ae4618"
+      Hint: Name
+      Value: "Pearl Corner"
+    - ID: "bfc7ce45-06f7-5a72-b442-1d7daaa1fc1a"
+      Hint: Address
+      Value: "27 Pearl Street"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d1e8681-b30c-53f0-bf22-2b1bddad314a"
+      Hint: Hours
+      Value: "من الاثنين إلى الجمعة، 09:00 إلى 17:00"
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "39e32c72-fc8d-590d-8c35-d36488164fca"
+      Hint: City
+      Value: "الشارقة"
+    - ID: "501e2e21-f44d-5ba4-a637-f855b6ae4618"
+      Hint: Name
+      Value: "ركن اللؤلؤ"
+    - ID: "bfc7ce45-06f7-5a72-b442-1d7daaa1fc1a"
+      Hint: Address
+      Value: "27 شارع اللؤلؤ"

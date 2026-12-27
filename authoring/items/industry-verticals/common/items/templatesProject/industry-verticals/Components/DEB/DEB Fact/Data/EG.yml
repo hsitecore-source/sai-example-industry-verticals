@@ -1,0 +1,12 @@
+---
+ID: "8188529a-a434-59cf-acf1-3f4f8312ca8e"
+Parent: "2a2b190a-a251-5c14-8ba4-9293f819bec3"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Fact/Data/EG"
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Single-Line Text"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"

@@ -1,0 +1,43 @@
+---
+ID: "9d04041f-78a1-51a2-a06d-44c9b11d81f1"
+Parent: "f9c8c712-269d-5868-b917-018f5c1a03ce"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/deb/DEB/partner-darbino"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/9D04041F78A151A2A06D44C9B11D81F1.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "ed8ee75c-dd75-57e3-8336-3fe5aa1d6901"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRhcmJpbm8sIGludmVudGVkIHJpZGUgY29tcGFueSI+PGNpcmNsZSBjeD0iODAiIGN5PSI4MCIgcj0iNzYiIGZpbGw9IiNGRkMyQTMiLz48cGF0aCBkPSJNNTAgMTEyIEg5MiBBMTggMTggMCAwIDAgOTIgNzYgSDY4IEExOCAxOCAwIDAgMSA2OCA0MCBIMTA0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwRTExNjYiIHN0cm9rZS13aWR0aD0iMTEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjQ2IiBjeT0iMTEyIiByPSIxNCIgZmlsbD0iIzFBMjNDOSIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjQwIiByPSIxNCIgZmlsbD0iIzFBMjNDOSIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjQwIiByPSI1IiBmaWxsPSIjZmZmIi8+PC9zdmc+
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 450
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: "image/svg+xml"
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: "svg"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Darbino, ride partner"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "Darbino، شريك المشاوير"

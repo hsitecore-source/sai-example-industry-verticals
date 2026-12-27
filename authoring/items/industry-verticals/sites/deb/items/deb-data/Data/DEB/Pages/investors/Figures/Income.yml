@@ -1,0 +1,39 @@
+---
+ID: "3a9b2123-f4c4-5eb3-ab05-b27005125c29"
+Parent: "6863c402-8bb6-5acd-8271-3578bc7f36f3"
+Template: "96aaadf2-3f57-534f-ac2e-705db9e62a2b"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/investors/Figures/Income"
+SharedFields:
+- ID: "9b108cdd-0665-56d0-abbb-51413b4b6c7b"
+  Hint: Values
+  Value: "210,290,380,460,590"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4a5e51d6-e126-5e29-be9b-671e316aacc8"
+      Hint: Label
+      Value: "Income"
+    - ID: "5f503788-7044-5653-9e5a-7ad43e8be8c7"
+      Hint: Unit
+      Value: "AED million"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4a5e51d6-e126-5e29-be9b-671e316aacc8"
+      Hint: Label
+      Value: "الدخل"
+    - ID: "5f503788-7044-5653-9e5a-7ad43e8be8c7"
+      Hint: Unit
+      Value: "مليون درهم"

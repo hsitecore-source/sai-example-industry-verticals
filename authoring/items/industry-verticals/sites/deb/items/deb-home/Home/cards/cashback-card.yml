@@ -1,0 +1,60 @@
+---
+ID: "f63755f9-0b3d-59ab-9bd7-ef59dc400e97"
+Parent: "ae0df0d8-a205-54ac-978e-76bb21361027"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/cards/cashback-card"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "800"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{1204B479-104B-5C65-A180-141C8EF59188}\" p:before=\"*\" s:ds=\"{85043F65-9E35-5AAA-BF58-D0A81FA71C23}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{603B32BC-78DB-5B72-AAD9-785AD8FBCC02}\" p:after=\"r[@uid='{1204B479-104B-5C65-A180-141C8EF59188}']\" s:ds=\"{94A3577F-DA33-5B84-A8F3-092DA8BEA8BE}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{5259B5CD-007D-552B-86A0-F74174E66CC3}\" p:after=\"r[@uid='{603B32BC-78DB-5B72-AAD9-785AD8FBCC02}']\" s:ds=\"{8CAEEB75-935C-530C-A7E2-4173F7CBFDEF}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{440D5CAE-236A-5A00-9DCA-7A8C821E3126}\" p:after=\"r[@uid='{5259B5CD-007D-552B-86A0-F74174E66CC3}']\" s:ds=\"{26D308A9-A114-547D-BFDF-4A1AA0B9544E}\" s:id=\"{1AFDBEE0-CC4E-57C7-AD7C-27F10C2386D8}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{45EDB562-316D-5CA0-8C36-57C7875828AA}\" p:after=\"r[@uid='{440D5CAE-236A-5A00-9DCA-7A8C821E3126}']\" s:ds=\"{9556EBC9-A50D-523E-BE82-EEAFBD0E9366}\" s:id=\"{7F6B74BD-A784-50EE-B8F0-B032863780BA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{FE9F554B-661F-57DD-B725-0D947724DDB5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Cashback card | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Cashback card"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Cashback card | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "5% back on shopping, up to a monthly limit. Example figures."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{FE9F554B-661F-57DD-B725-0D947724DDB5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "بطاقة الاسترداد النقدي | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "بطاقة الاسترداد النقدي"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "بطاقة الاسترداد النقدي | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "استرداد 5% من مشترياتك حتى حد شهري. أرقام توضيحية."

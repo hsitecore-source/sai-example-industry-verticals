@@ -1,0 +1,33 @@
+---
+ID: "a186db97-9504-54be-a92d-90622630d1e3"
+Parent: "e8154e4b-04eb-5ed2-872b-583f771e801a"
+Template: "a9d4e0a3-0448-5f65-8df3-bb3b8bf2846a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/home/Features"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "500"
+- ID: "fa811f0d-e706-5c18-99a2-091039a2731a"
+  Hint: Tone
+  Value: "white"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "One bank, three countries"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "بنك واحد في ثلاث دول"

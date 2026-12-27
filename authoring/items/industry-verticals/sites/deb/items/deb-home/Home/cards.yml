@@ -1,0 +1,60 @@
+---
+ID: "ae0df0d8-a205-54ac-978e-76bb21361027"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/cards"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "600"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{F9F4E25C-8C74-5CCD-8027-2B43951BD16C}\" p:before=\"*\" s:ds=\"{54DDBDF4-6FE8-5BE4-BE3D-43D3E784A77F}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{637A8276-9760-5B56-97B2-1991835B813A}\" p:after=\"r[@uid='{F9F4E25C-8C74-5CCD-8027-2B43951BD16C}']\" s:ds=\"{2B11C006-F063-5771-BD52-B6B07DF1BDDF}\" s:id=\"{45608124-BC56-5789-B9C6-509295BD93A4}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=finder&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{04C42A5F-6B8D-59D3-9F95-701D1ECD6E60}\" p:after=\"r[@uid='{637A8276-9760-5B56-97B2-1991835B813A}']\" s:ds=\"{47720B90-7053-5F22-93F9-ED7C024E9C9D}\" s:id=\"{E870B7E2-A45E-5A97-BF82-21FB4335F4BE}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=compare&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{94963C57-FCD9-54F1-AFDC-17FA1F7C469C}\" p:after=\"r[@uid='{04C42A5F-6B8D-59D3-9F95-701D1ECD6E60}']\" s:ds=\"{20EE6EBD-B0A9-5365-88E6-F0F7C3678FA7}\" s:id=\"{7F6B74BD-A784-50EE-B8F0-B032863780BA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{C2876D01-DC7A-59E2-AE0D-642B39DA9050}\" p:after=\"r[@uid='{94963C57-FCD9-54F1-AFDC-17FA1F7C469C}']\" s:ds=\"{3291AED7-B7FA-56CD-8F85-EDA9CF0345C2}\" s:id=\"{D3F8D836-793C-59A4-B37C-1C96126EF41B}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{FE9F554B-661F-57DD-B725-0D947724DDB5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Cards: find and compare | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Cards"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Cards: find and compare | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Answer three questions or compare cards side by side. Fictional bank, example fees."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{FE9F554B-661F-57DD-B725-0D947724DDB5}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "البطاقات: ابحث وقارن | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "البطاقات"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "البطاقات: ابحث وقارن | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "أجب عن ثلاثة أسئلة أو قارن البطاقات. بنك تخيّلي ورسوم توضيحية."

@@ -1,0 +1,48 @@
+---
+ID: "c3179231-9d4b-5491-81c9-bb62a731a66f"
+Parent: "b829dc75-75bd-55f0-849f-713170744050"
+Template: "17aa9b0e-f7bb-53e9-9624-815972f670cb"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Countries/KSA"
+SharedFields:
+- ID: "42d4af15-8cb7-546c-b748-8f790df13e8a"
+  Hint: Currency
+  Value: "SAR"
+- ID: "594e6186-5895-5f63-9a8d-8c133d522ac9"
+  Hint: Scale
+  Value: "1"
+- ID: "5d81c522-0697-59a6-8a04-828a8a4f30ae"
+  Hint: SavingsRate
+  Value: "4.2"
+- ID: "5f4642f0-bade-524c-8039-ed8ce867482e"
+  Hint: Key
+  Value: "sa"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "59af8fa9-9492-55ba-9e25-89ae53a41417"
+      Hint: Name
+      Value: "KSA"
+    - ID: "5f949956-bfda-5503-916f-9e8655f70f33"
+      Hint: BranchCity
+      Value: "Riyadh"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "59af8fa9-9492-55ba-9e25-89ae53a41417"
+      Hint: Name
+      Value: "السعودية"
+    - ID: "5f949956-bfda-5503-916f-9e8655f70f33"
+      Hint: BranchCity
+      Value: "الرياض"

@@ -1,0 +1,13 @@
+---
+ID: "12c885b4-a998-5f2c-b0d8-141fea7ab207"
+Parent: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Template: "1d59e90c-ff32-5e80-932b-33fb344a2437"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Personalised Banner/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

@@ -1,0 +1,43 @@
+---
+ID: "5fa9841f-37c6-5028-b7ac-7208015e5241"
+Parent: "f9c8c712-269d-5868-b917-018f5c1a03ce"
+Template: "f1828a2c-7e5d-4bbd-98ca-320474871548"
+Path: "/sitecore/media library/Project/industry-verticals/deb/DEB/deb-logo-on-dark"
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "-/media/5FA9841F37C65028B7AC7208015E5241.ashx?h=16&thn=1&w=16"
+- ID: "40e50ed9-ba07-4702-992e-a912738d32dc"
+  Hint: Blob
+  BlobID: "3d1ede9c-e7a0-5431-a235-27902a2b164d"
+  Value: PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IkRFQiBEaWdpdGFsIEV4cGVyaWVuY2UgQmFuayI+PHBhdGggZD0iTSA4Mi43NjE1IDQ2LjEwMDIgQSAzMiAzMiAwIDEgMSA3MC4yNTgxIDI0LjQ0MzciIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI5LjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9Ijc4LjcxMjgiIGN5PSIzNC4wMDAwIiByPSI1Ljk3ODAwMDAwMDAwMDAwMSIgZmlsbD0iI0ZGQzJBMyIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMC4zIiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTSAxMDggMjYgSCAxMjYgQyAxNDQgMjYgMTU0IDM1LjcgMTU0IDUwIEMgMTU0IDY0LjMgMTQ0IDc0IDEyNiA3NCBIIDEwOCBaIi8+PHBhdGggZD0iTSAyMTEgMjYgSCAxNzUgViA3NCBIIDIxMSBNIDE3NSA1MCBIIDIwNSIvPjxwYXRoIGQ9Ik0gMjMxIDc0IFYgMjYgSCAyNDkgQyAyNjQgMjYgMjcxIDMxLjcgMjcxIDM4IEMgMjcxIDQ1IDI2NCA1MCAyNDkgNTAgQyAyNjUgNTAgMjc0IDU1IDI3NCA2MiBDIDI3NCA2OSAyNjUgNzQgMjQ5IDc0IEggMjMxIFogTSAyMzEgNTAgSCAyNDkiLz48L2c+PC9zdmc+
+- ID: "6954b7c7-2487-423f-8600-436cb3b6dc0e"
+  Hint: Size
+  Value: 708
+- ID: "6f47a0a5-9c94-4b48-abeb-42d38def6054"
+  Hint: Mime Type
+  Value: "image/svg+xml"
+- ID: "c06867fe-9a43-4c7d-b739-48780492d06f"
+  Hint: Extension
+  Value: "svg"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "DEB, Digital Experience Bank"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "65885c44-8fcd-4a7f-94f1-ee63703fe193"
+      Hint: Alt
+      Value: "DEB، بنك التجربة الرقمية"

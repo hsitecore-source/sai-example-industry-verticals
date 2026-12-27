@@ -1,0 +1,24 @@
+---
+ID: "f678b234-0dc4-5102-98a0-3d51d4c395b9"
+Parent: "52404f09-bde0-5f92-965e-92e64e68c73a"
+Template: "1105b8f8-1e00-426b-bf1f-c840742d827b"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Page Designs/DEB"
+SharedFields:
+- ID: "0966b999-0d0e-4278-acc9-9da69d461fe6"
+  Hint: PartialDesigns
+  Value: "{6DA9A0F9-6EE8-570F-93DD-6BB9F03D1BE6}|{FE759230-3246-5DF2-9734-199D638D60CD}|{46927021-D912-55A2-A74F-E5B2B3D1DFC0}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T131237Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T131238Z"

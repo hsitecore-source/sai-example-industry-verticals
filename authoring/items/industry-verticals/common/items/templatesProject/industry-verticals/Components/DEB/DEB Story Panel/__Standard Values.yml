@@ -1,0 +1,13 @@
+---
+ID: "41132085-a507-56ea-9c30-ecc3f3ef3021"
+Parent: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Template: "b2c0a087-1c56-5aca-9946-e0f89d083214"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Story Panel/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

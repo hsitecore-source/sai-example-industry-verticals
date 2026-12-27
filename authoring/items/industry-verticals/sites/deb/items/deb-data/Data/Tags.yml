@@ -1,0 +1,13 @@
+---
+ID: "46c4c9c6-70e8-5f3d-abee-8b745515f501"
+Parent: "fa199119-3807-5f80-8365-a3decffeef43"
+Template: "25a6b824-672f-4c15-9b98-0b231c80f81c"
+Path: "/sitecore/content/industry-verticals/deb/Data/Tags"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130523Z"

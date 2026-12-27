@@ -1,0 +1,48 @@
+---
+ID: "37b86c4f-a597-573d-aaeb-64ebc5b28970"
+Parent: "f5920252-f901-5f9d-975a-c6c3021002d5"
+Template: "09b4ffea-1623-563b-bb6c-9525378e6ed9"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Partners/Darbino"
+SharedFields:
+- ID: "66a8910a-b09b-5678-8121-cc7dbcba465b"
+  Hint: Card
+  Value: "travel-card"
+- ID: "6d01271f-2b3f-5a80-8b4a-ed39f84afd88"
+  Hint: Symbol
+  Value: "<image mediaid=\"{9D04041F-78A1-51A2-A06D-44C9B11D81F1}\" alt=\"\" />"
+- ID: "7acdc17d-5584-568e-90c9-f453d4aee628"
+  Hint: Key
+  Value: "darbino"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "e7c5546d-6385-579e-8f54-267fbebf99bd"
+  Hint: Name
+  Value: "Darbino"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4d6e0c8b-a4bb-5075-a154-59cd4f0fed06"
+      Hint: Type
+      Value: "Rides"
+    - ID: "57e0268a-7f92-5a3f-8d54-94000c390672"
+      Hint: Benefit
+      Value: "15% off airport rides"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "4d6e0c8b-a4bb-5075-a154-59cd4f0fed06"
+      Hint: Type
+      Value: "مشاوير"
+    - ID: "57e0268a-7f92-5a3f-8d54-94000c390672"
+      Hint: Benefit
+      Value: "خصم 15% على مشاوير المطار"

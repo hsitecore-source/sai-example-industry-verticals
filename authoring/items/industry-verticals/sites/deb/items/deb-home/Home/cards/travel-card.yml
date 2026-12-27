@@ -1,0 +1,60 @@
+---
+ID: "b3f3e4aa-81bc-5caa-8f42-b596c70ffe3b"
+Parent: "ae0df0d8-a205-54ac-978e-76bb21361027"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/cards/travel-card"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "700"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{1E34718A-AB4B-5A4A-B2DB-C468A9491063}\" p:before=\"*\" s:ds=\"{8F40646E-6FDB-56FB-AA92-D81F39AB954F}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{00B067D6-BED5-5F5A-AEF1-D4A944CCE115}\" p:after=\"r[@uid='{1E34718A-AB4B-5A4A-B2DB-C468A9491063}']\" s:ds=\"{C7C894C5-B074-5634-8CA8-F17183BBB48A}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{4BCC239A-836F-5F70-B07F-37FD6B0FAA36}\" p:after=\"r[@uid='{00B067D6-BED5-5F5A-AEF1-D4A944CCE115}']\" s:ds=\"{FB7684B1-7B66-5C2F-9521-E09A9DAFC26E}\" s:id=\"{07534F35-6421-58B6-8E12-0DD752171B81}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier=facts&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{29EB6314-2C02-505E-8192-A64CD41F5CD3}\" p:after=\"r[@uid='{4BCC239A-836F-5F70-B07F-37FD6B0FAA36}']\" s:ds=\"{2E4EE4E9-A01E-5B1E-9868-B934AC67B29E}\" s:id=\"{1AFDBEE0-CC4E-57C7-AD7C-27F10C2386D8}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{E24FA638-4592-5E06-9B2A-DF43CA0BDCC4}\" p:after=\"r[@uid='{29EB6314-2C02-505E-8192-A64CD41F5CD3}']\" s:ds=\"{1438B832-6D80-5D0B-801F-727043BE9229}\" s:id=\"{7F6B74BD-A784-50EE-B8F0-B032863780BA}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{90BEF0B3-BFE9-53EA-9E1E-74AAA7463AFE}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Travel card | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Travel card"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Travel card | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Double points on flights and four lounge visits a year. Example figures."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{90BEF0B3-BFE9-53EA-9E1E-74AAA7463AFE}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "بطاقة السفر | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "بطاقة السفر"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "بطاقة السفر | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "نقاط مضاعفة على الرحلات وأربع زيارات سنويًا لصالات المطارات. أرقام توضيحية."

@@ -1,0 +1,36 @@
+---
+ID: "8caeeb75-935c-530c-a7e2-4173f7cbfdef"
+Parent: "02837442-ff26-5262-b54c-b31d65e94958"
+Template: "e5551fd2-c5cc-565b-8fa5-e34f4b22fff5"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/cashback-card/Facts"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "791b8502-25ad-5729-b1dd-f55cbedaab78"
+      Hint: Note
+      Value: "All figures are examples."
+    - ID: "a3088058-a59d-571b-b3e2-1989ba2bd60e"
+      Hint: Title
+      Value: "Fees and benefits"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "791b8502-25ad-5729-b1dd-f55cbedaab78"
+      Hint: Note
+      Value: "كل الأرقام أمثلة."
+    - ID: "a3088058-a59d-571b-b3e2-1989ba2bd60e"
+      Hint: Title
+      Value: "الرسوم والمزايا"

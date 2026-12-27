@@ -1,0 +1,48 @@
+---
+ID: "8208d1e8-088a-5908-91b2-a81605a6075c"
+Parent: "cd887ac6-8a36-5de1-abf2-a2c8941d2be0"
+Template: "c9cf8f46-bffc-5836-8b30-d585047c76c2"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Shared/Theme"
+SharedFields:
+- ID: "13c3d059-6b2f-5a96-9ac9-b048e37d5bd5"
+  Hint: Loans
+  Value: "{C78C7CD0-E957-5C27-BCA7-9109D441396A}"
+- ID: "14d4f436-9214-55df-bd56-fc21417066b4"
+  Hint: Disc
+  Value: "#141BA6"
+- ID: "193f5ecd-55ab-5b88-9bd7-4956d2498a25"
+  Hint: Blue
+  Value: "#1A23C9"
+- ID: "28e26503-6d99-575c-b17a-969f026b478a"
+  Hint: Cards
+  Value: "{4A628BC5-B9A9-5306-9ED6-C9A2830D5256}"
+- ID: "3c19e144-11ef-5e7d-99ae-1cbaf0aa9af0"
+  Hint: Navy
+  Value: "#0E1166"
+- ID: "4b542d04-b69c-5f80-b438-9aa02a64e7a7"
+  Hint: Lilac
+  Value: "#E4E6FF"
+- ID: "51868891-edf6-56cf-8e13-ea2d68afe9a2"
+  Hint: Periwinkle
+  Value: "#B9BEFF"
+- ID: "650d4b15-df2f-5f2e-aeff-45649e47cf19"
+  Hint: Peach
+  Value: "#FFC2A3"
+- ID: "f02a5373-94cf-5bdd-be04-d87c86e85260"
+  Hint: PreviewDate
+  Value: "2027-02-15"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

@@ -1,0 +1,13 @@
+---
+ID: "abd95805-df96-5f63-a764-3fbef97fc43d"
+Parent: "4e95a360-2188-5d03-8104-990799c738c2"
+Template: "4e95a360-2188-5d03-8104-990799c738c2"
+Path: "/sitecore/templates/Project/industry-verticals/Components/DEB/DEB Question/__Standard Values"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"

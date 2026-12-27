@@ -1,0 +1,17 @@
+---
+ID: "941cd34a-3217-5039-90b4-d6db18c963e7"
+Parent: "95c6ffcc-d091-5a16-86dc-b9ea9cf66e3b"
+Template: "4d50cdae-c2d9-4de8-b080-8f992bfb1b55"
+Path: "/sitecore/content/industry-verticals/deb/Presentation/Headless Variants/RichText/Default"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{DF1847D5-271E-47E0-8630-8E9BEAFE60B3}"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261224T130520Z"

@@ -1,0 +1,33 @@
+---
+ID: "c1b9b1dc-e42a-52bf-8eef-ecba703654b6"
+Parent: "ab2dbc4b-04f6-58f5-b201-6e7e4a30f609"
+Template: "a9d4e0a3-0448-5f65-8df3-bb3b8bf2846a"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/premium-card/Features"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "200"
+- ID: "fa811f0d-e706-5c18-99a2-091039a2731a"
+  Hint: Tone
+  Value: "lilac"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "What you get"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "bbff187c-dde5-5cf5-a40e-1318bcbbfc92"
+      Hint: Title
+      Value: "ما تحصل عليه"

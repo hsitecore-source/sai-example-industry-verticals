@@ -1,0 +1,42 @@
+---
+ID: "67dc802b-a3b7-5782-adad-51cdf8b2af32"
+Parent: "4fd7ea90-aaa0-5e82-b4f9-8eb2c1b0dd48"
+Template: "9dab31d6-855f-5600-9164-c203b5961116"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Transactions/Pottery class"
+SharedFields:
+- ID: "44b43a20-82aa-5a4d-b989-7cdb82101cc4"
+  Hint: Key
+  Value: "pottery"
+- ID: "aeb40c90-a50a-5043-882c-c8d4e9ef64df"
+  Hint: Category
+  Value: "other"
+- ID: "b02cb585-9861-5693-97de-f909b0747847"
+  Hint: Day
+  Value: "21"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "900"
+- ID: "e5332c97-84b6-5438-a7c8-fd37482040b5"
+  Hint: Amount
+  Value: "-500"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "acebd5bd-f36a-5f5e-ab20-aa6e1294189d"
+      Hint: Name
+      Value: "Pottery class"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "acebd5bd-f36a-5f5e-ab20-aa6e1294189d"
+      Hint: Name
+      Value: "دورة فخار"

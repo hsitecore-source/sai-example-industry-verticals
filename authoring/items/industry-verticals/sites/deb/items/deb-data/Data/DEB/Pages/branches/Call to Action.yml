@@ -1,0 +1,42 @@
+---
+ID: "30c64d77-62e9-5ad2-96e7-1ca43b5aa52e"
+Parent: "08a42b19-fda6-5612-a183-722751ab03b1"
+Template: "30a6670e-f869-5de1-b2b3-015fbda01687"
+Path: "/sitecore/content/industry-verticals/deb/Data/DEB/Pages/branches/Call to Action"
+SharedFields:
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "300"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "Most things take a minute online."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"Open the sample dashboard\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "Prefer to stay home?"
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "008a1f75-e1e6-581c-899b-7ed578655ff6"
+      Hint: Text
+      Value: "معظم الأمور تستغرق دقيقة عبر الإنترنت."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "657d0077-9251-5b5f-9501-195056f5b3f5"
+      Hint: PrimaryLink
+      Value: "<link text=\"افتح اللوحة التوضيحية\" linktype=\"internal\" anchor=\"dashboard\" querystring=\"\" target=\"\" id=\"{49ACA4F5-DB2A-575C-A6B2-A3970AFA1C4F}\" url=\"/e-services\" />"
+    - ID: "fe76b390-bb44-5f6c-9b6c-c2cfc83e66ba"
+      Hint: Headline
+      Value: "تفضّل البقاء في المنزل؟"

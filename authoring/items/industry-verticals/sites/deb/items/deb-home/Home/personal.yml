@@ -1,0 +1,60 @@
+---
+ID: "d701649c-4666-579b-a495-1677eb57ed44"
+Parent: "08f3b5bd-4d10-5713-835c-e1eaa9aa07f1"
+Template: "98e60957-0783-4a9a-85cc-77dad30e9711"
+Path: "/sitecore/content/industry-verticals/deb/Home/personal"
+SharedFields:
+- ID: "24171bf1-c0e1-480e-be76-4c0a1876f916"
+  Hint: Page Design
+  Value: "{F678B234-0DC4-5102-98A0-3D51D4C395B9}"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: "<r xmlns:p=\"p\" xmlns:s=\"s\" p:p=\"1\"><d id=\"{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}\"><r uid=\"{913E5E9E-DB8A-5CA2-AF26-A5EBC1A996A1}\" p:before=\"*\" s:ds=\"{2D7720A0-0171-5C05-8DB4-6006AB1D646E}\" s:id=\"{87561E76-4915-5F70-BFF8-D8F336E1F517}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1\" s:ph=\"headless-main\" /><r uid=\"{736CC4A2-12BF-56CE-B8ED-6C58EC8CB29F}\" p:after=\"r[@uid='{913E5E9E-DB8A-5CA2-AF26-A5EBC1A996A1}']\" s:ds=\"{5EF2583F-E5AE-5A4B-AEBA-30979DF2EE42}\" s:id=\"{B56039F6-88CC-51DB-A69F-CBC6E3216E1F}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2\" s:ph=\"headless-main\" /><r uid=\"{63736C3F-1089-52CA-9C50-5382AF5175B2}\" p:after=\"r[@uid='{736CC4A2-12BF-56CE-B8ED-6C58EC8CB29F}']\" s:ds=\"{A27A2001-AF72-587B-AAC7-7C0CAFA8C9E0}\" s:id=\"{97F6A8EA-8EB1-5574-949A-452E8643F85A}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=3\" s:ph=\"headless-main\" /><r uid=\"{612E9F6A-4D6C-5F5E-AABF-6E76DE8C0079}\" p:after=\"r[@uid='{63736C3F-1089-52CA-9C50-5382AF5175B2}']\" s:ds=\"{9CF87B55-4C15-528C-B8A7-41F12C7CA41F}\" s:id=\"{CD7F7EBF-5D76-558C-B68E-17B0495E2048}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=4\" s:ph=\"headless-main\" /><r uid=\"{617D6ED2-8821-5D9B-BE16-20959689A3B9}\" p:after=\"r[@uid='{612E9F6A-4D6C-5F5E-AABF-6E76DE8C0079}']\" s:ds=\"{73A0813C-7DDC-5346-BA17-6E609AE7CABA}\" s:id=\"{AA3519DD-DA71-5279-8677-E0FCA5E48327}\" s:par=\"GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=5\" s:ph=\"headless-main\" /></d></r>"
+Languages:
+- Language: "en"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{B3FC47B6-08DA-5A0F-AD6A-FCA2B7B69B43}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "Personal banking | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Personal"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "Personal banking | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "Accounts, cards, loans and savings for everyday life. Fictional bank, example figures."
+- Language: "ar-SA"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20270101T080000Z"
+    - ID: "25f9b35b-0c2c-4f43-ae2f-1d30eb1f2b6b"
+      Hint: ogImage
+      Value: "<image mediaid=\"{B3FC47B6-08DA-5A0F-AD6A-FCA2B7B69B43}\" alt=\"\" />"
+    - ID: "32c603c2-c858-4138-8fcb-8e18a5ad8240"
+      Hint: metadataTitle
+      Value: "خدمات الأفراد | DEB"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "الأفراد"
+    - ID: "4ff91248-33ab-4254-b6f7-2618fd0aebae"
+      Hint: Title
+      Value: "خدمات الأفراد | DEB"
+    - ID: "6b43d550-6d5f-46ce-ac84-3d9493c45bc6"
+      Hint: metadataDescription
+      Value: "حسابات وبطاقات وقروض وتوفير لحياتك اليومية. بنك تخيّلي وأرقام توضيحية."
