@@ -1127,6 +1127,19 @@
   width: 44px;
 }
 
+/* Small phones: the ministry name gives way, so both buttons stay on its line */
+@media (max-width: 767.98px) {
+  .sitecorenation .sn-header__bar .sn-brand {
+    flex: 1 1 0;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .sitecorenation .sn-brand__mark {
+    flex: none;
+  }
+}
+
 .sitecorenation .sn-find-button:hover {
   background: var(--sn-bg);
 }
