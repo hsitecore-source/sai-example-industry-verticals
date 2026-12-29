@@ -1555,7 +1555,7 @@ header:has(.deb-header) {
   }
 }
 /* tighter gaps make room for the search button */
-@media (min-width: 1181px) and (max-width: 1439px) {
+@media (min-width: 1181px) and (max-width: 1520px) {
   .deb-header,
   .deb-header__menu {
     gap: 12px 18px;
