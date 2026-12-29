@@ -236,11 +236,24 @@ export const useSiteSearch = (searchIndexId: string, filters: Filters, pageSize:
     enabled,
     keepPreviousData: true,
   });
-  const counts = (key: keyof typeof FACETS): Record<string, number> =>
-    Object.fromEntries(
+  // A result pinned by the editor ignores the filters and is missing from the counts
+  const matches = (hit: SnSearchHit): boolean =>
+    (!type || hit.Kind === type) &&
+    (!sector || hit.Sector === sector) &&
+    (!audience || hit.Audience === audience);
+  const results = search.results.filter(matches);
+  const total = Math.max(0, search.total - (search.results.length - results.length));
+  const counts = (key: keyof typeof FACETS): Record<string, number> => {
+    const all: Record<string, number> = Object.fromEntries(
       (search.facets || [])
         .find((item) => item.name === FACETS[key])
         ?.value.map((option) => [String(option.text), option.count]) || []
     );
-  return { ...search, enabled, counts };
+    search.results.forEach((hit) => {
+      const value = hit[FACETS[key]];
+      if (value && !all[value]) all[value] = 1;
+    });
+    return all;
+  };
+  return { ...search, results, total, enabled, counts };
 };
