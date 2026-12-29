@@ -84,12 +84,13 @@ export const Default = (props: SitecoreNationSiteSearchProps): JSX.Element => {
   const { enabled, total, isLoading, isSuccess, isError, counts } = search;
   const recommended = pickedHits(profile?.recommended);
   const isRecommended = (key: string) => recommended.some((item) => item.Key === key);
-  // Recommended entries move up only when they match the search; a leading alert keeps its place
+  // Recommended entries move up only when they match the search, best match first;
+  // a leading alert keeps its place
   const lead = search.results[0]?.Kind === 'alert' ? 1 : 0;
   const rest = search.results.slice(lead);
   const results = [
     ...search.results.slice(0, lead),
-    ...recommended.flatMap((item) => rest.filter((hit) => hit.Key === item.Key)),
+    ...rest.filter((hit) => isRecommended(hit.Key)),
     ...rest.filter((hit) => !isRecommended(hit.Key)),
   ];
   const kinds = counts('type');
