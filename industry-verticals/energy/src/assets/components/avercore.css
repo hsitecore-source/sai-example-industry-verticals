@@ -1255,6 +1255,26 @@
   }
 }
 
+/* native Sitecore form: its shared submit button is transparent, so give it the Avercore look */
+.avercore .av-native-form .submit-button.submit-button.submit-button {
+  justify-content: center;
+  min-height: 48px;
+  padding: 10px 24px;
+  border-radius: var(--av-radius-button);
+  background: var(--av-action);
+  color: var(--av-on-action);
+  font-family: var(--av-font);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.avercore .av-native-form .submit-button:hover {
+  filter: brightness(0.9);
+}
+.avercore .av-native-form .submit-button:focus-visible {
+  outline: 3px solid var(--av-teal-light);
+  outline-offset: 3px;
+}
+
 /* footer, consent */
 .av-footer .av-container {
   display: grid;
