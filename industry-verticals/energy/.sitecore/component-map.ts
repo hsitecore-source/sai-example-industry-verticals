@@ -12,6 +12,7 @@ import * as ThemeEditor from 'src/components/theme-editor/ThemeEditor';
 import * as SocialFollow from 'src/components/social-follow/SocialFollow';
 import * as SitecoreNationTransportMap from 'src/components/sitecorenation-transport-map/SitecoreNationTransportMap';
 import * as SitecoreNationSteps from 'src/components/sitecorenation-steps/SitecoreNationSteps';
+import * as SitecoreNationSiteSearch from 'src/components/sitecorenation-site-search/SitecoreNationSiteSearch';
 import * as SitecoreNationServiceSearch from 'src/components/sitecorenation-service-search/SitecoreNationServiceSearch';
 import * as SitecoreNationServiceCard from 'src/components/sitecorenation-service-card/SitecoreNationServiceCard';
 import * as SitecoreNationSectorServices from 'src/components/sitecorenation-sector-services/SitecoreNationSectorServices';
@@ -162,6 +163,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['SocialFollow', { ...SocialFollow }],
   ['SitecoreNationTransportMap', { ...SitecoreNationTransportMap }],
   ['SitecoreNationSteps', { ...SitecoreNationSteps }],
+  ['SitecoreNationSiteSearch', { ...SitecoreNationSiteSearch }],
   ['SitecoreNationServiceSearch', { ...SitecoreNationServiceSearch }],
   ['SitecoreNationServiceCard', { ...SitecoreNationServiceCard }],
   ['SitecoreNationSectorServices', { ...SitecoreNationSectorServices }],

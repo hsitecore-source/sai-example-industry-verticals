@@ -16,8 +16,14 @@ import {
   useRoute,
   useT,
 } from '../non-sitecore/sitecorenationShared';
+import {
+  SearchIcon,
+  SnQuickSearch,
+  SnSearchSettings,
+  sourceId,
+} from '../non-sitecore/sitecorenationSearch';
 
-type SiteSettings = {
+type SiteSettings = SnSearchSettings & {
   siteName: SnField;
   logo: SnField<ImageField>;
   navLinks: SnTargets<SnLink>;
@@ -73,6 +79,8 @@ export const Default = (props: SitecoreNationHeaderProps): JSX.Element => {
   const [open, setOpen] = useState(false);
   const trigger = useRef<HTMLButtonElement>(null);
   const menu = useRef<HTMLDivElement>(null);
+  const [finding, setFinding] = useState(false);
+  const findTrigger = useRef<HTMLButtonElement>(null);
 
   const close = () => {
     setOpen(false);
@@ -91,6 +99,18 @@ export const Default = (props: SitecoreNationHeaderProps): JSX.Element => {
     document.addEventListener('keydown', onKeyDown);
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [open]);
+
+  useEffect(() => {
+    if (!finding) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setFinding(false);
+        findTrigger.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', onKeyDown);
+    return () => document.removeEventListener('keydown', onKeyDown);
+  }, [finding]);
 
   if (!settings) return <SnEmptyHint name="SitecoreNation Header" />;
 
@@ -119,6 +139,22 @@ export const Default = (props: SitecoreNationHeaderProps): JSX.Element => {
           <SnImage field={settings.logo} className="sn-brand__mark" sizes="55px" priority />
           <ContentSdkText tag="span" field={settings.siteName?.jsonValue} />
         </SnAnchor>
+        {sourceId(settings) && (
+          <button
+            ref={findTrigger}
+            type="button"
+            className="sn-find-button"
+            aria-expanded={finding}
+            aria-controls="sn-find-panel"
+            aria-label={t(finding ? 'find.close' : 'find.open')}
+            onClick={() => {
+              setOpen(false);
+              setFinding(!finding);
+            }}
+          >
+            <SearchIcon />
+          </button>
+        )}
         <button
           ref={trigger}
           type="button"
@@ -126,7 +162,11 @@ export const Default = (props: SitecoreNationHeaderProps): JSX.Element => {
           aria-expanded={open}
           aria-controls="sn-menu"
           aria-label={t(open ? 'nav.closeMenu' : 'nav.menu')}
-          onClick={() => (open ? close() : setOpen(true))}
+          onClick={() => {
+            setFinding(false);
+            if (open) close();
+            else setOpen(true);
+          }}
         >
           <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
             <path
@@ -161,6 +201,9 @@ export const Default = (props: SitecoreNationHeaderProps): JSX.Element => {
           </nav>
           <LanguageSwitch />
         </div>
+      </div>
+      <div id="sn-find-panel" className="sn-find-panel" hidden={!finding}>
+        {finding && <SnQuickSearch settings={settings} onClose={() => setFinding(false)} />}
       </div>
     </div>
   );
