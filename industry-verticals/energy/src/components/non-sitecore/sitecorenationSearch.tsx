@@ -83,6 +83,9 @@ export const SearchIcon = (): JSX.Element => (
   </svg>
 );
 
+/** The media library scales the picture: about 20 KB instead of 400 KB */
+const thumbnail = (src: string): string => `${src.split('?')[0]}?mw=384`;
+
 /** Result card. The pictures repeat the title, so they are decorative */
 export const SnSearchCard = ({
   hit,
@@ -107,7 +110,7 @@ export const SnSearchCard = ({
     >
       {hit.Image && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={hit.Image} alt="" className="sn-hit__photo" loading="lazy" />
+        <img src={thumbnail(hit.Image)} alt="" className="sn-hit__photo" loading="lazy" />
       )}
       <div className="sn-hit__text">
         <p className="sn-hit__meta">
