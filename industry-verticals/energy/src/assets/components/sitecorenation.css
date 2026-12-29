@@ -1271,6 +1271,35 @@
   margin-top: 4px;
 }
 
+.sitecorenation .sn-hit__for-you {
+  background: var(--sn-action);
+  border-radius: 999px;
+  color: var(--sn-white);
+  font-weight: 700;
+  padding-inline: 10px;
+}
+
+.sn-find__recommended {
+  margin-bottom: 32px;
+}
+
+.sitecorenation .sn-find__recommended h2,
+.sitecorenation.sn-related h2 {
+  margin-bottom: 16px;
+}
+
+.sn-related {
+  background: var(--sn-bg);
+  padding-block: 40px;
+}
+
+@media (min-width: 1024px) {
+  .sn-find__recommended .sn-find__hits,
+  .sn-related .sn-find__hits {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .sn-popular {
   margin-top: 16px;
 }

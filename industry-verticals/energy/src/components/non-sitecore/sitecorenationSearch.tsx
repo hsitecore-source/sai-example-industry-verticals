@@ -1,7 +1,16 @@
 import { FormEvent, JSX, useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/router';
 import { useSearch, useSuggest } from '@sitecore-content-sdk/nextjs/search';
-import { SnAnchor, SnArrow, SnValue, useRoute, useT } from './sitecorenationShared';
+import { ImageField } from '@sitecore-content-sdk/nextjs';
+import {
+  SnAnchor,
+  SnArrow,
+  SnField,
+  SnTargets,
+  SnValue,
+  useRoute,
+  useT,
+} from './sitecorenationShared';
 
 /** One record of the search source (template SitecoreNation Search Entry) */
 export type SnSearchHit = {
@@ -17,6 +26,31 @@ export type SnSearchHit = {
 
 /** Search settings, read from the Site Settings item */
 export type SnSearchSettings = { searchSource?: SnValue; popular?: SnValue };
+
+/** A Search Entry picked by an editor, as it comes from a ComponentQuery */
+export type SnPick = {
+  key: SnValue;
+  title: SnValue;
+  summary: SnValue;
+  url: SnValue;
+  kind: SnValue;
+  sector: SnValue;
+  audience: SnValue;
+  image: SnField<ImageField>;
+};
+export const pickedHits = (picks: SnTargets<SnPick>): SnSearchHit[] =>
+  (picks?.targetItems || [])
+    .filter((item) => item?.key?.value && item.title?.value)
+    .map((item) => ({
+      Key: item.key?.value || '',
+      Title: item.title?.value || '',
+      Summary: item.summary?.value || '',
+      Url: item.url?.value || '',
+      Kind: item.kind?.value || '',
+      Sector: item.sector?.value || '',
+      Audience: item.audience?.value || '',
+      Image: (item.image?.jsonValue?.value?.src as string) || '',
+    }));
 
 export const KINDS = ['service', 'news', 'sector', 'place', 'alert'];
 export const sourceId = (settings?: SnSearchSettings | null): string =>
@@ -53,14 +87,20 @@ export const SearchIcon = (): JSX.Element => (
 export const SnSearchCard = ({
   hit,
   compact,
+  level = 2,
+  recommended,
   onFollow,
 }: {
   hit: SnSearchHit;
   compact?: boolean;
+  /** Heading level of the title */
+  level?: 2 | 3;
+  /** Moved up for this visitor */
+  recommended?: boolean;
   onFollow?: () => void;
 }): JSX.Element => {
   const t = useT();
-  const Title = compact ? 'p' : 'h2';
+  const Title = compact ? 'p' : (`h${level}` as 'h2' | 'h3');
   return (
     <article
       className={`sn-hit ${compact ? 'sn-hit--compact' : ''} ${hit.Kind === 'alert' ? 'is-alert' : ''}`}
@@ -71,6 +111,7 @@ export const SnSearchCard = ({
       )}
       <div className="sn-hit__text">
         <p className="sn-hit__meta">
+          {recommended && <span className="sn-hit__for-you">{t('find.recommended')}</span>}
           <span className="sn-hit__kind">{t(`find.kind.${hit.Kind}`)}</span>
           {!compact && hit.Sector && <span>{t(`sector.${hit.Sector}`)}</span>}
         </p>

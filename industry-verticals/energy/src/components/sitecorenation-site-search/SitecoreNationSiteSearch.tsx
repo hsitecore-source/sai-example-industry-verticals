@@ -1,10 +1,12 @@
 import { FormEvent, JSX, useEffect, useState } from 'react';
 import { useRouter } from 'next/router';
 import { ComponentProps } from 'lib/component-props';
-import { SnDatasource, SnEmptyHint, useEditing, useT } from '../non-sitecore/sitecorenationShared';
+import { SnEmptyHint, SnTargets, useEditing, useT } from '../non-sitecore/sitecorenationShared';
 import {
   KINDS,
+  pickedHits,
   popularSearches,
+  SnPick,
   SnPopular,
   SnSearchCard,
   SnSearchSettings,
@@ -13,8 +15,14 @@ import {
 } from '../non-sitecore/sitecorenationSearch';
 
 export type SitecoreNationSiteSearchProps = ComponentProps & {
-  /** Datasource: the Site Settings item, which holds the search source and the popular searches */
-  fields: SnDatasource<SnSearchSettings>;
+  fields: {
+    data?: {
+      /** Search Profile, which personalisation can swap: popular searches and recommended entries */
+      datasource?: (SnSearchSettings & { recommended?: SnTargets<SnPick> }) | null;
+      /** Site Settings, which holds the search source */
+      settings?: SnSearchSettings | null;
+    };
+  };
 };
 
 const EMPTY = { q: '', type: '', sector: '', audience: '' };
@@ -32,8 +40,8 @@ const readAddress = (): Filters => {
 /** Search over services, news, sectors, places and alerts; the state lives in the address */
 export const Default = (props: SitecoreNationSiteSearchProps): JSX.Element => {
   const { styles, RenderingIdentifier: id } = props.params;
-  const settings = props.fields?.data?.datasource;
-  const searchIndexId = sourceId(settings);
+  const profile = props.fields?.data?.datasource;
+  const searchIndexId = sourceId(props.fields?.data?.settings) || sourceId(profile);
   const t = useT();
   const editing = useEditing();
   const { asPath } = useRouter();
@@ -73,7 +81,17 @@ export const Default = (props: SitecoreNationSiteSearchProps): JSX.Element => {
     update({ ...filters, q: text.trim() });
   };
 
-  const { enabled, results, total, isLoading, isSuccess, isError, counts } = search;
+  const { enabled, total, isLoading, isSuccess, isError, counts } = search;
+  const recommended = pickedHits(profile?.recommended);
+  const isRecommended = (key: string) => recommended.some((item) => item.Key === key);
+  // Recommended entries move up only when they match the search; a leading alert keeps its place
+  const lead = search.results[0]?.Kind === 'alert' ? 1 : 0;
+  const rest = search.results.slice(lead);
+  const results = [
+    ...search.results.slice(0, lead),
+    ...recommended.flatMap((item) => rest.filter((hit) => hit.Key === item.Key)),
+    ...rest.filter((hit) => !isRecommended(hit.Key)),
+  ];
   const kinds = counts('type');
   const none = enabled && isSuccess && !total;
   const option = (key: string, label: string, all: Record<string, number>) => (
@@ -170,13 +188,25 @@ export const Default = (props: SitecoreNationSiteSearchProps): JSX.Element => {
         </p>
 
         {none && <p className="sn-find__tip">{t('find.tip')}</p>}
-        {(!enabled || none) && <SnPopular terms={popularSearches(settings)} onPick={pick} />}
+        {!enabled && recommended.length > 0 && (
+          <div className="sn-find__recommended">
+            <h2>{t('find.recommended')}</h2>
+            <ul className="sn-find__hits">
+              {recommended.map((hit) => (
+                <li key={hit.Key}>
+                  <SnSearchCard hit={hit} level={3} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {(!enabled || none) && <SnPopular terms={popularSearches(profile)} onPick={pick} />}
 
         {enabled && results.length > 0 && (
           <ul className="sn-find__hits" aria-busy={isLoading}>
             {results.map((hit) => (
               <li key={hit.Key}>
-                <SnSearchCard hit={hit} />
+                <SnSearchCard hit={hit} recommended={isRecommended(hit.Key)} />
               </li>
             ))}
           </ul>
