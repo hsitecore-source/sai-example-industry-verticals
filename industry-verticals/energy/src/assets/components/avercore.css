@@ -1255,6 +1255,35 @@
   }
 }
 
+/* native Sitecore form: brand font, and one column where its own fixed columns get too narrow */
+.avercore .av-native-form {
+  container-type: inline-size;
+}
+.avercore .av-native-form :is(.main-form-wrapper, form, .form-page) {
+  width: 100%;
+}
+.avercore .av-native-form :is(input, select, textarea, label, p, div, span:not(.mdi)),
+.avercore .av-native-form input::placeholder {
+  font-family: var(--av-font) !important;
+}
+.avercore .av-native-form .global-input-label.global-input-label.global-input-label {
+  color: var(--av-text);
+  font-weight: 600;
+}
+@container (max-width: 520px) {
+  .avercore .av-native-form .row-slot-wrapper.row-slot-wrapper {
+    flex-direction: column;
+  }
+  .avercore .av-native-form .landing-page-slot.landing-page-slot {
+    flex: none;
+    width: 100% !important;
+    max-width: none;
+  }
+  .avercore .av-native-form .border-wrapper.border-wrapper {
+    padding-inline: 0 !important;
+  }
+}
+
 /* native Sitecore form: its shared submit button is transparent, so give it the Avercore look */
 .avercore .av-native-form .submit-button.submit-button.submit-button {
   justify-content: center;
