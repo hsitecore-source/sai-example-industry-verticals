@@ -17,6 +17,9 @@ const nextConfig = {
     // This is the locale that will be used when visiting a non-locale
     // prefixed path e.g. `/about`.
     defaultLocale: process.env.DEFAULT_LANGUAGE || process.env.NEXT_PUBLIC_DEFAULT_LANGUAGE || 'en',
+    // The visitor chooses the language. With detection on, `/` redirects by browser language: an English
+    // browser can never return to a site whose default is Arabic, and unused locales end in a 404.
+    localeDetection: false,
   },
 
   // Enable React Strict Mode
