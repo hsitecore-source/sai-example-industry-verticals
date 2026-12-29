@@ -1534,3 +1534,150 @@ header:has(.deb-header) {
   --vp-focus: #ffc2a3;
   --vp-font: 'Rubik', 'Segoe UI', sans-serif;
 }
+
+/* site search: button and panel in the header, results on /search */
+.deb-finder {
+  display: inline-flex;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 22px;
+  background: var(--deb-navy);
+  color: #fff;
+  cursor: pointer;
+}
+@media (max-width: 1180px) {
+  .deb-finder {
+    margin-inline-start: auto;
+  }
+}
+/* tighter gaps make room for the search button */
+@media (min-width: 1181px) and (max-width: 1439px) {
+  .deb-header,
+  .deb-header__menu {
+    gap: 12px 18px;
+  }
+  .deb-header__menu ul {
+    gap: 0 18px;
+  }
+  .deb-header__tools {
+    gap: 10px;
+  }
+  .deb-header .deb-switch button {
+    padding: 0 10px;
+  }
+  .deb-header .deb-button {
+    padding: 6px 16px;
+  }
+}
+.deb-finder[aria-expanded='true'] {
+  background: #fff;
+  color: var(--deb-navy);
+}
+.deb-quick {
+  padding: 24px var(--deb-side) 32px;
+  background: var(--deb-lilac);
+}
+.deb-quick > * {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+.deb-quick > .deb-link {
+  display: flex;
+  margin-top: 12px;
+}
+.deb-find__form {
+  display: grid;
+  gap: 12px;
+}
+.deb-find__form .deb-field {
+  margin-top: 0;
+}
+.deb .deb-find__status:not(:empty) {
+  margin-top: 16px;
+}
+.deb .deb-popular > p {
+  margin: 20px 0 10px;
+}
+.deb-quick__hits {
+  display: grid;
+  gap: 12px;
+}
+.deb .deb-quick__hits {
+  margin-top: 20px;
+}
+.deb-hit {
+  position: relative;
+  height: 100%;
+  padding: 24px;
+  border: 2px solid var(--deb-periwinkle);
+  border-radius: 24px;
+  background: #fff;
+}
+.deb-hit.is-compact {
+  padding: 14px 20px;
+  border-color: transparent;
+}
+.deb-hit:hover,
+.deb-hit:focus-within {
+  border-color: var(--deb-blue);
+}
+.deb .deb-hit__kind {
+  color: var(--deb-blue);
+  font-size: 14px;
+}
+.deb .deb-hit__title {
+  font-weight: 500;
+}
+.deb .deb-hit__title a {
+  color: inherit;
+  text-decoration: none;
+}
+.deb-hit__title a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 24px;
+}
+.deb .deb-hit > p + p,
+.deb .deb-hit > h3 + p {
+  margin-top: 6px;
+}
+.deb .deb-hit__figures {
+  font-size: 16px;
+}
+.deb-hit__figures bdi {
+  white-space: nowrap;
+}
+.deb .deb-hit__figures strong {
+  color: var(--deb-blue);
+  font-weight: 500;
+}
+.deb-find__group {
+  margin-top: 40px;
+}
+.deb .deb-find__group h2 {
+  margin-bottom: 16px;
+  font-size: clamp(26px, 2.6vw, 36px);
+}
+.deb-find__group ul {
+  display: grid;
+  gap: 16px;
+}
+@media (min-width: 700px) {
+  .deb-find__form {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  .deb-find__group ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  .deb-find__group ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

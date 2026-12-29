@@ -89,6 +89,7 @@ import * as DebTheme from 'src/components/deb-theme/DebTheme';
 import * as DebStoryPanel from 'src/components/deb-story-panel/DebStoryPanel';
 import * as DebSteps from 'src/components/deb-steps/DebSteps';
 import * as DebSampleDashboard from 'src/components/deb-sample-dashboard/DebSampleDashboard';
+import * as DebSiteSearch from 'src/components/deb-site-search/DebSiteSearch';
 import * as DebQuestions from 'src/components/deb-questions/DebQuestions';
 import * as DebProductFacts from 'src/components/deb-product-facts/DebProductFacts';
 import * as DebPersonalisedBanner from 'src/components/deb-personalised-banner/DebPersonalisedBanner';
@@ -241,6 +242,7 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['DebStoryPanel', { ...DebStoryPanel }],
   ['DebSteps', { ...DebSteps }],
   ['DebSampleDashboard', { ...DebSampleDashboard }],
+  ['DebSiteSearch', { ...DebSiteSearch }],
   ['DebQuestions', { ...DebQuestions }],
   ['DebProductFacts', { ...DebProductFacts }],
   ['DebPersonalisedBanner', { ...DebPersonalisedBanner }],

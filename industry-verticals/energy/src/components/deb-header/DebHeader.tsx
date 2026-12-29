@@ -18,8 +18,9 @@ import {
   useRoute,
   useT,
 } from '../non-sitecore/debShared';
+import { DebQuickSearch, DebSearchSettings, SearchIcon, sourceId } from '../non-sitecore/debSearch';
 
-type HeaderFields = {
+type HeaderFields = DebSearchSettings & {
   logo?: DebImage;
   cta?: { jsonValue?: LinkField };
   children?: DebList<DebLinkItem>;
@@ -73,6 +74,8 @@ export const Default = (props: DebHeaderProps): JSX.Element => {
   const { current } = useRoute();
   const [open, setOpen] = useState(false);
   const burger = useRef<HTMLButtonElement>(null);
+  const [finding, setFinding] = useState(false);
+  const finder = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!open) return;
@@ -84,6 +87,17 @@ export const Default = (props: DebHeaderProps): JSX.Element => {
     document.addEventListener('keydown', close);
     return () => document.removeEventListener('keydown', close);
   }, [open]);
+
+  useEffect(() => {
+    if (!finding) return;
+    const close = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape') return;
+      setFinding(false);
+      finder.current?.focus();
+    };
+    document.addEventListener('keydown', close);
+    return () => document.removeEventListener('keydown', close);
+  }, [finding]);
 
   if (!header) return <Hint name="DEB Header" />;
   const shut = () => setOpen(false);
@@ -130,6 +144,22 @@ export const Default = (props: DebHeaderProps): JSX.Element => {
             </span>
           </div>
         </div>
+        {sourceId(header) && (
+          <button
+            ref={finder}
+            type="button"
+            className="deb-finder"
+            aria-label={t(finding ? 'findClose' : 'findOpen')}
+            aria-expanded={finding}
+            aria-controls="deb-quick"
+            onClick={() => {
+              setOpen(false);
+              setFinding(!finding);
+            }}
+          >
+            <SearchIcon />
+          </button>
+        )}
         <button
           ref={burger}
           type="button"
@@ -137,13 +167,17 @@ export const Default = (props: DebHeaderProps): JSX.Element => {
           aria-label={t(open ? 'closeMenu' : 'openMenu')}
           aria-expanded={open}
           aria-controls="deb-menu"
-          onClick={() => setOpen(!open)}
+          onClick={() => {
+            setFinding(false);
+            setOpen(!open);
+          }}
         >
           <svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true">
             <path d="M0 1h20M0 7h20M0 13h20" stroke="currentColor" strokeWidth="2" />
           </svg>
         </button>
       </div>
+      {finding && <DebQuickSearch settings={header} onClose={() => setFinding(false)} />}
     </div>
   );
 };
